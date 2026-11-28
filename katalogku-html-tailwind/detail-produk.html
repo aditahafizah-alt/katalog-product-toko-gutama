@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kursi Rotan Lipat · Katalogku</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: { extend: {
+      fontFamily: { sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'] },
+      colors: {
+        ink: '#17191C', muted: '#5B6068', body: '#3F444B', line: '#E4E2DC', field: '#D5D2CA', paper: '#F6F5F1',
+        brand: { DEFAULT: '#1E6B55', dark: '#154D3D', soft: '#E3EFEA' }, photo: '#6B6458'
+      }
+    } }
+  }
+</script>
+<style>
+  :focus-visible { outline: 2px solid #1E6B55; outline-offset: 2px; }
+  summary::-webkit-details-marker { display: none; }
+</style>
+</head>
+<body class="bg-paper font-sans text-ink antialiased">
+
+<header class="bg-white border-b border-line">
+  <div class="max-w-[1200px] mx-auto px-6 py-2 flex flex-wrap items-center gap-x-6 gap-y-2">
+    <a href="index.html" class="flex items-center gap-2 min-h-11 font-semibold text-xl">
+      <span aria-hidden="true" class="w-8 h-8 rounded-lg bg-brand text-white flex items-center justify-center text-base">K</span>Katalogku
+    </a>
+    <details class="md:hidden ml-auto relative">
+      <summary class="list-none h-11 px-4 flex items-center border border-field rounded-lg text-sm font-medium cursor-pointer">Buka menu</summary>
+      <nav aria-label="Utama (seluler)" class="absolute right-0 mt-2 w-60 bg-white border border-line rounded-lg p-2 flex flex-col z-20 text-sm font-medium">
+        <a href="index.html" class="h-11 px-3 flex items-center rounded-md hover:bg-paper">Beranda</a>
+        <a href="katalog.html" aria-current="page" class="h-11 px-3 flex items-center rounded-md text-brand">Katalog</a>
+        <a href="index.html#kontak" class="h-11 px-3 flex items-center rounded-md hover:bg-paper">Kontak</a>
+        <a href="admin/login.html" class="h-11 px-3 flex items-center rounded-md text-muted hover:bg-paper">Masuk admin</a>
+      </nav>
+    </details>
+    <nav aria-label="Utama" class="hidden md:flex gap-6 font-medium">
+      <a href="index.html" class="py-3 hover:text-brand">Beranda</a>
+      <a href="katalog.html" aria-current="page" class="py-3 text-brand">Katalog</a>
+      <a href="index.html#kontak" class="py-3 hover:text-brand">Kontak</a>
+      <a href="admin/login.html" class="py-3 text-muted hover:text-brand">Masuk admin</a>
+    </nav>
+    <form role="search" action="katalog.html" class="flex-1 basis-[280px] flex items-center gap-2 bg-paper border border-field rounded-lg pl-3 pr-0.5 h-12 focus-within:ring-2 focus-within:ring-brand">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5B6068" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input aria-label="Cari produk" type="search" name="q" placeholder="Kursi rotan" class="flex-1 min-w-0 bg-transparent border-0 text-sm placeholder:text-muted focus:outline-none">
+      <button type="submit" class="h-11 px-4 rounded-md bg-ink text-white text-sm font-medium">Cari</button>
+    </form>
+  </div>
+</header>
+
+<nav aria-label="Breadcrumb" class="max-w-[1200px] mx-auto px-6 pt-6 text-sm text-muted">
+  <a href="index.html" class="hover:text-brand">Beranda</a> / <a href="katalog.html" class="hover:text-brand">Katalog</a> / <a href="katalog.html" class="hover:text-brand">Kursi</a> / <span class="text-ink">Kursi Rotan Lipat</span>
+</nav>
+
+<section class="max-w-[1200px] mx-auto p-6 flex flex-wrap gap-10 items-start">
+  <!-- Galeri -->
+  <div class="flex-1 basis-[440px] flex flex-col gap-4">
+    <div class="h-[480px] rounded-2xl bg-[#E7E1D6] flex flex-col items-center justify-center gap-2 text-photo">
+      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg>
+      <span class="text-sm font-medium">Foto utama produk</span>
+    </div>
+    <div class="grid grid-cols-4 gap-4">
+      <button type="button" aria-label="Lihat foto 1" aria-pressed="true" class="group relative h-24 rounded-lg bg-[#E7E1D6] border-2 border-brand">
+        <span role="tooltip" class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Lihat foto 1</span>
+      </button>
+      <button type="button" aria-label="Lihat foto 2" class="group relative h-24 rounded-lg bg-[#DDE6E1] border border-line">
+        <span role="tooltip" class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Lihat foto 2</span>
+      </button>
+      <button type="button" aria-label="Lihat foto 3" class="group relative h-24 rounded-lg bg-[#EAE3DA] border border-line">
+        <span role="tooltip" class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Lihat foto 3</span>
+      </button>
+      <button type="button" aria-label="Lihat foto 4" class="group relative h-24 rounded-lg bg-[#E2E4E8] border border-line">
+        <span role="tooltip" class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Lihat foto 4</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Info produk -->
+  <form action="https://wa.me/[NOMOR-WA]" class="flex-1 basis-[420px] flex flex-col gap-6">
+    <div class="flex flex-col gap-2">
+      <span class="text-xs text-muted font-medium uppercase tracking-[0.06em]">Kursi · SKU KR-0012</span>
+      <h1 class="text-[40px] leading-[1.15] font-semibold tracking-tight">Kursi Rotan Lipat</h1>
+      <div class="flex flex-wrap items-baseline gap-4">
+        <span class="text-[32px] leading-tight font-semibold">Rp 850.000</span>
+        <span class="text-sm font-medium text-brand">Stok tersedia · 14</span>
+      </div>
+    </div>
+    <p class="leading-relaxed text-body max-w-[65ch]">Kursi lipat dari rotan alami dengan rangka kayu mahoni. Ringan dipindahkan, cocok untuk teras, ruang makan, maupun kafe. Dianyam tangan oleh pengrajin lokal.</p>
+
+    <!-- Pilihan warna: radio bawaan HTML, tanpa JavaScript -->
+    <fieldset class="flex flex-col gap-2">
+      <legend class="text-sm font-semibold mb-2">Warna</legend>
+      <div class="flex flex-wrap gap-2">
+        <label class="cursor-pointer"><input type="radio" name="warna" value="Natural" checked class="peer sr-only"><span class="h-11 px-4 inline-flex items-center rounded-lg border border-field bg-white text-sm font-medium peer-checked:border-2 peer-checked:border-brand peer-checked:bg-brand-soft peer-focus-visible:ring-2 peer-focus-visible:ring-brand">Natural</span></label>
+        <label class="cursor-pointer"><input type="radio" name="warna" value="Cokelat tua" class="peer sr-only"><span class="h-11 px-4 inline-flex items-center rounded-lg border border-field bg-white text-sm font-medium peer-checked:border-2 peer-checked:border-brand peer-checked:bg-brand-soft peer-focus-visible:ring-2 peer-focus-visible:ring-brand">Cokelat tua</span></label>
+        <label class="cursor-pointer"><input type="radio" name="warna" value="Hitam" class="peer sr-only"><span class="h-11 px-4 inline-flex items-center rounded-lg border border-field bg-white text-sm font-medium peer-checked:border-2 peer-checked:border-brand peer-checked:bg-brand-soft peer-focus-visible:ring-2 peer-focus-visible:ring-brand">Hitam</span></label>
+      </div>
+    </fieldset>
+
+    <div class="flex flex-col gap-2">
+      <label for="jumlah" class="text-sm font-semibold">Jumlah</label>
+      <input id="jumlah" name="jumlah" type="number" min="1" max="14" value="1" class="w-28 h-11 border border-field rounded-lg px-3 bg-white focus:outline-none focus:ring-2 focus:ring-brand">
+    </div>
+
+    <div class="flex flex-wrap gap-4">
+      <a href="https://wa.me/[NOMOR-WA]" class="flex-1 basis-[240px] h-12 inline-flex items-center justify-center gap-2 rounded-lg bg-brand text-white font-medium hover:bg-brand-dark">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg>Pesan via WhatsApp
+      </a>
+      <button type="button" aria-label="Bagikan produk" class="group relative w-12 h-12 border border-field bg-white rounded-lg flex items-center justify-center">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#17191C" stroke-width="2" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+        <span role="tooltip" class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Bagikan produk</span>
+      </button>
+    </div>
+
+    <div class="bg-white border border-line rounded-xl p-6">
+      <h2 class="text-lg font-semibold leading-tight mb-4">Spesifikasi</h2>
+      <dl class="grid grid-cols-[136px_1fr] gap-x-4 gap-y-2 text-sm leading-normal">
+        <dt class="text-muted">Material</dt><dd>Rotan alami, kayu mahoni</dd>
+        <dt class="text-muted">Dimensi</dt><dd>45 × 52 × 82 cm</dd>
+        <dt class="text-muted">Berat</dt><dd>4,2 kg</dd>
+        <dt class="text-muted">Finishing</dt><dd>Natural doff, tahan lembap</dd>
+        <dt class="text-muted">Garansi</dt><dd>[KETENTUAN GARANSI]</dd>
+      </dl>
+    </div>
+  </form>
+</section>
+
+<section class="max-w-[1200px] mx-auto p-6">
+  <h2 class="text-2xl leading-tight font-semibold mb-6">Produk terkait</h2>
+  <div class="grid grid-cols-[repeat(auto-fill,minmax(240px,1fr))] gap-6">
+    <a href="detail-produk.html" class="bg-white border border-line hover:border-[#A9A59B] rounded-xl overflow-hidden flex flex-col"><span class="h-40 bg-[#DDE6E1]"></span><span class="p-4 flex flex-col gap-1"><span class="font-medium leading-normal">Kursi Bar Rotan</span><span class="font-semibold">Rp 890.000</span></span></a>
+    <a href="detail-produk.html" class="bg-white border border-line hover:border-[#A9A59B] rounded-xl overflow-hidden flex flex-col"><span class="h-40 bg-[#EAE3DA]"></span><span class="p-4 flex flex-col gap-1"><span class="font-medium leading-normal">Kursi Santai Anyam</span><span class="font-semibold">Rp 1.250.000</span></span></a>
+    <a href="detail-produk.html" class="bg-white border border-line hover:border-[#A9A59B] rounded-xl overflow-hidden flex flex-col"><span class="h-40 bg-[#E2E4E8]"></span><span class="p-4 flex flex-col gap-1"><span class="font-medium leading-normal">Kursi Goyang Rotan</span><span class="font-semibold">Rp 1.600.000</span></span></a>
+    <a href="detail-produk.html" class="bg-white border border-line hover:border-[#A9A59B] rounded-xl overflow-hidden flex flex-col"><span class="h-40 bg-[#E7E1D6]"></span><span class="p-4 flex flex-col gap-1"><span class="font-medium leading-normal">Ottoman Pandan</span><span class="font-semibold">Rp 420.000</span></span></a>
+  </div>
+</section>
+
+<footer class="bg-white border-t border-line mt-8 p-6 text-center text-xs text-muted">© 2026 Katalogku · WhatsApp: [NOMOR WA]</footer>
+
+</body>
+</html>
