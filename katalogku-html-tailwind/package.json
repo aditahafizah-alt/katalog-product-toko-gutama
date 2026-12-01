@@ -1,0 +1,12 @@
+{
+  "name": "gutama-katalog",
+  "private": true,
+  "description": "Katalog produk Toko Gutama (HTML + Tailwind CSS)",
+  "scripts": {
+    "build:css": "tailwindcss -i ./assets/src/app.css -o ./assets/app.css --minify",
+    "watch:css": "tailwindcss -i ./assets/src/app.css -o ./assets/app.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

@@ -3,333 +3,194 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Katalogku · Perabot &amp; dekorasi buatan pengrajin</title>
+<title>Gutama · Kaus kaki, tali sepatu, sepatu, hijab</title>
+<meta name="description" content="Kaus kaki, tali sepatu, sepatu, hijab, dan aksesoris. Pesan langsung lewat WhatsApp.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-  tailwind.config = {
-    theme: { extend: {
-      fontFamily: { sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'], serif: ['Fraunces', 'Georgia', 'serif'] },
-      colors: {
-        ink: '#17191C', muted: '#5B6068', body: '#3F444B', line: '#E4E2DC', field: '#D5D2CA', paper: '#F6F5F1', panel: '#F3F4F2',
-        brand: { DEFAULT: '#1E6B55', dark: '#154D3D', soft: '#E3EFEA' },
-        danger: { DEFAULT: '#A3361F', line: '#F0CFC6' }, warn: '#8A4B0F',
-        forest: { DEFAULT: '#1F3D33', line: '#3B5F52', mist: '#C9D3CC', edge: '#6F9385' },
-        cream: { DEFAULT: '#F7F3EC', text: '#F5F1E8' },
-        sand: { DEFAULT: '#EFE7DA', line: '#E2D5BF', ink: '#4A3E2B', label: '#6B5A3F' },
-        terra: { DEFAULT: '#C56A45', dark: '#A9552F' }, wood: '#7A5636'
-      }
-    } }
-  }
-</script>
-<style>
-  :focus-visible { outline: 2px solid #1E6B55; outline-offset: 2px; }
-  summary::-webkit-details-marker { display: none; }
-</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.pexels.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/app.js" defer></script>
 </head>
-<body class="bg-cream font-sans text-ink antialiased">
-
-<!-- Header -->
-<header class="bg-forest text-cream-text border-b border-[#2E5245]">
-  <div class="max-w-[1200px] mx-auto px-6 py-2 flex flex-wrap items-center gap-x-8 gap-y-2">
-    <a href="index.html" class="flex items-center gap-2 min-h-11">
-      <span aria-hidden="true" class="w-8 h-8 rounded-lg bg-cream-text text-forest flex items-center justify-center font-serif font-medium text-lg">K</span>
-      <span class="font-serif font-medium text-[22px] tracking-tight">Katalogku</span>
-    </a>
-
-    <details class="md:hidden ml-auto relative">
-      <summary class="list-none h-11 px-4 flex items-center border border-[#4E7466] rounded-lg text-sm font-medium cursor-pointer">Buka menu</summary>
-      <nav aria-label="Utama (seluler)" class="absolute right-0 mt-2 w-60 bg-white text-ink border border-line rounded-lg p-2 flex flex-col z-20 text-sm font-medium">
-        <a href="index.html" aria-current="page" class="h-11 px-3 flex items-center rounded-md text-brand">Beranda</a>
-        <a href="katalog.html" class="h-11 px-3 flex items-center rounded-md hover:bg-paper">Katalog</a>
-        <a href="#cara-pesan" class="h-11 px-3 flex items-center rounded-md hover:bg-paper">Cara pesan</a>
-        <a href="#kontak" class="h-11 px-3 flex items-center rounded-md hover:bg-paper">Kontak</a>
-        <a href="admin/login.html" class="h-11 px-3 flex items-center rounded-md text-muted hover:bg-paper">Masuk admin</a>
-      </nav>
-    </details>
-
-    <nav aria-label="Utama" class="hidden md:flex gap-6 font-medium">
-      <a href="index.html" aria-current="page" class="py-3 shadow-[inset_0_-2px_0_#F5F1E8]">Beranda</a>
-      <a href="katalog.html" class="py-3 text-forest-mist hover:text-cream-text">Katalog</a>
-      <a href="#cara-pesan" class="py-3 text-forest-mist hover:text-cream-text">Cara pesan</a>
-      <a href="#kontak" class="py-3 text-forest-mist hover:text-cream-text">Kontak</a>
-    </nav>
-
-    <form role="search" action="katalog.html" class="flex-1 basis-[260px] flex items-center gap-2 bg-cream-text rounded-lg pl-3 pr-0.5 h-12 focus-within:ring-2 focus-within:ring-brand">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5B6068" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-      <input aria-label="Cari produk" type="search" name="q" placeholder="Kursi rotan" class="flex-1 min-w-0 bg-transparent border-0 text-sm text-ink placeholder:text-muted focus:outline-none">
-      <button type="submit" class="h-11 px-4 rounded-md bg-forest text-cream-text text-sm font-medium">Cari</button>
-    </form>
-
-    <a href="admin/login.html" class="hidden md:flex items-center min-h-11 text-sm text-forest-mist hover:text-cream-text">Masuk admin</a>
-  </div>
-</header>
-
-<!-- Hero -->
-<section class="bg-forest text-cream-text">
-  <div class="max-w-[1200px] mx-auto px-6 pt-16 pb-20 flex flex-wrap gap-14 items-center">
-    <div class="flex-1 basis-[460px] flex flex-col gap-6">
-      <span class="text-xs font-semibold uppercase tracking-[0.12em] text-forest-mist">Koleksi musim hujan · 2026</span>
-      <h1 class="font-serif font-medium tracking-tight text-[44px] md:text-[68px] leading-[1.1]">Rumah yang hangat, dibuat oleh tangan pengrajin.</h1>
-      <p class="text-lg leading-relaxed text-forest-mist max-w-[46ch]">Kursi rotan, meja jati, lampu bambu, dan dekorasi buatan tangan. Pilih dari katalog, lalu pesan langsung lewat WhatsApp.</p>
-      <div class="flex flex-wrap gap-4 mt-2">
-        <a href="katalog.html" class="h-14 px-7 inline-flex items-center gap-3 rounded-lg bg-cream-text text-forest font-semibold">Jelajahi katalog <span aria-hidden="true">→</span></a>
-        <a href="#cara-pesan" class="h-14 px-6 inline-flex items-center rounded-lg border border-forest-edge font-medium">Cara memesan</a>
-      </div>
-      <ul class="mt-4 pt-6 border-t border-forest-line flex flex-wrap gap-x-10 gap-y-4">
-        <li class="flex flex-col gap-1"><span class="font-serif font-medium text-[28px] leading-tight">120+</span><span class="text-sm text-forest-mist">produk di katalog</span></li>
-        <li class="flex flex-col gap-1"><span class="font-serif font-medium text-[28px] leading-tight">6</span><span class="text-sm text-forest-mist">kategori</span></li>
-        <li class="flex flex-col gap-1"><span class="font-serif font-medium text-[28px] leading-tight">0</span><span class="text-sm text-forest-mist">akun yang perlu dibuat</span></li>
-      </ul>
-    </div>
-
-    <div class="flex-1 basis-[440px] relative max-w-[520px] mx-auto">
-      <svg viewBox="0 0 480 520" role="img" aria-label="Ilustrasi ruang tamu: kursi rotan, lampu gantung bambu, tanaman, dan vas di meja samping" class="w-full h-auto block">
-        <defs><clipPath id="arch-hero"><path d="M0 520V240C0 107 107 0 240 0s240 107 240 240v280z"/></clipPath></defs>
-        <g clip-path="url(#arch-hero)">
-          <rect width="480" height="520" fill="#EFE7DA"/>
-          <rect x="300" y="70" width="128" height="196" rx="4" fill="#F9F6F0"/>
-          <path d="M364 70v196M300 168h128" stroke="#E2D5BF" stroke-width="6"/>
-          <rect y="424" width="480" height="96" fill="#E2D5BF"/>
-          <path d="M200 0v124" stroke="#3A3A3A" stroke-width="2"/>
-          <path d="M144 180a56 56 0 0 1 112 0z" fill="#C56A45"/>
-          <path d="M150 180h100" stroke="#A9552F" stroke-width="4" stroke-linecap="round"/>
-          <path d="M164 160h72M172 142h56" stroke="#A9552F" stroke-width="2" opacity=".5"/>
-          <circle cx="200" cy="190" r="9" fill="#F6D9A0"/>
-          <path d="M38 424l10-66h64l10 66z" fill="#C56A45"/>
-          <path d="M38 368h84" stroke="#A9552F" stroke-width="4"/>
-          <ellipse cx="60" cy="316" rx="14" ry="44" transform="rotate(-28 60 316)" fill="#4F7A5E"/>
-          <ellipse cx="102" cy="308" rx="14" ry="46" transform="rotate(24 102 308)" fill="#5E8C6D"/>
-          <ellipse cx="80" cy="296" rx="12" ry="52" fill="#3F6B51"/>
-          <path d="M156 414l-16 62M302 414l16 62" stroke="#7A5636" stroke-width="9" stroke-linecap="round"/>
-          <path d="M164 406L140 270Q138 252 156 252H300Q318 252 316 270L292 406Z" fill="#D2A86E"/>
-          <path d="M150 292h156M153 320h150M157 348h142M161 376h134" stroke="#B98A55" stroke-width="3"/>
-          <path d="M180 262v140M204 258v146M228 256v150M252 258v146M276 262v140" stroke="#B98A55" stroke-width="2" opacity=".55"/>
-          <rect x="140" y="386" width="176" height="34" rx="16" fill="#F7F3EC"/>
-          <rect x="130" y="410" width="196" height="14" rx="7" fill="#B98A55"/>
-          <rect x="346" y="356" width="100" height="12" rx="6" fill="#7A5636"/>
-          <path d="M362 368l-8 104M430 368l8 104" stroke="#7A5636" stroke-width="6" stroke-linecap="round"/>
-          <path d="M382 356c-12-22-6-46 6-58h20c12 12 18 36 6 58z" fill="#3E5A4C"/>
-          <path d="M398 298c-4-30-20-52-40-64M398 298c4-26 18-44 38-54M398 298c0-24 2-44 2-62" stroke="#4F7A5E" stroke-width="2.5" fill="none"/>
-          <ellipse cx="360" cy="236" rx="6" ry="13" transform="rotate(-50 360 236)" fill="#5E8C6D"/>
-          <ellipse cx="434" cy="246" rx="6" ry="13" transform="rotate(50 434 246)" fill="#5E8C6D"/>
-          <ellipse cx="400" cy="234" rx="5" ry="12" fill="#4F7A5E"/>
-        </g>
-      </svg>
-      <a href="detail-produk.html" class="absolute -left-4 bottom-8 min-w-[240px] bg-white text-ink rounded-xl p-4 flex gap-4 items-center border border-sand-line shadow-[0_4px_24px_rgba(0,0,0,0.06)]">
-        <span aria-hidden="true" class="w-12 h-12 rounded-lg bg-sand shrink-0 flex items-center justify-center">
-          <svg width="32" height="32" viewBox="0 0 64 64" fill="none" stroke="#7A5636" stroke-width="2.4" stroke-linecap="round"><path d="M18 30h28M20 30l-2 22M44 30l2 22M22 30V14c0-2 2-4 4-4h12c2 0 4 2 4 4v16M18 40h28"/></svg>
-        </span>
-        <span class="flex flex-col gap-0.5">
-          <span class="text-xs text-muted">Terlaris bulan ini</span>
-          <span class="font-semibold">Kursi Rotan Lipat</span>
-          <span class="text-sm">Rp 850.000 <span class="text-brand font-medium">· Lihat →</span></span>
-        </span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- Kategori (bento) -->
-<section class="max-w-[1200px] mx-auto px-6 pt-20 pb-16">
-  <div class="flex flex-wrap justify-between items-end gap-4 mb-8">
-    <div class="flex flex-col gap-2">
-      <span class="text-xs font-semibold uppercase tracking-[0.12em] text-wood">Kategori</span>
-      <h2 class="font-serif font-medium tracking-tight text-[32px] md:text-[44px] leading-[1.15]">Temukan yang pas untuk tiap sudut</h2>
-    </div>
-    <a href="katalog.html" class="py-3 font-medium text-brand hover:text-brand-dark">Lihat semua kategori →</a>
-  </div>
-
-  <div class="grid grid-cols-2 md:grid-cols-4 auto-rows-[232px] gap-4">
-    <a href="katalog.html" class="col-span-2 bg-sand border border-sand-line hover:border-[#B9AA8E] rounded-2xl p-6 flex justify-between gap-4 overflow-hidden">
-      <span class="flex flex-col justify-between"><span class="font-serif font-medium text-[32px] leading-tight">Kursi</span><span class="text-sm text-[#5B5240]">24 produk · Lihat →</span></span>
-      <svg viewBox="0 0 160 160" width="184" height="184" aria-hidden="true" class="shrink-0 self-end -mb-6"><path d="M50 110l-10 44M112 110l10 44" stroke="#7A5636" stroke-width="7" stroke-linecap="round"/><path d="M54 106L38 30Q37 18 50 18H112Q125 18 124 30L108 106Z" fill="#D2A86E"/><path d="M44 46h74M46 66h70M49 86h64" stroke="#B98A55" stroke-width="3"/><rect x="34" y="96" width="94" height="22" rx="10" fill="#F7F3EC"/><rect x="30" y="112" width="102" height="10" rx="5" fill="#B98A55"/></svg>
-    </a>
-
-    <a href="katalog.html" class="bg-[#E3EBE5] border border-[#CFDDD3] hover:border-[#9FB8A8] rounded-2xl p-6 flex flex-col justify-between overflow-hidden">
-      <svg viewBox="0 0 120 90" width="120" height="90" aria-hidden="true" class="self-center"><path d="M60 0v26" stroke="#3A3A3A" stroke-width="1.5"/><path d="M24 64a36 36 0 0 1 72 0z" fill="#C56A45"/><path d="M28 64h64" stroke="#A9552F" stroke-width="3" stroke-linecap="round"/><circle cx="60" cy="70" r="6" fill="#F6D9A0"/></svg>
-      <span class="flex justify-between items-baseline"><span class="font-serif font-medium text-2xl">Lampu</span><span class="text-sm text-[#3E5A4C]">12</span></span>
-    </a>
-
-    <a href="katalog.html" class="bg-[#F2E2D6] border border-[#E6CFBE] hover:border-[#CFA88E] rounded-2xl p-6 flex flex-col justify-between overflow-hidden">
-      <svg viewBox="0 0 120 90" width="120" height="90" aria-hidden="true" class="self-center"><rect x="14" y="34" width="92" height="8" rx="4" fill="#7A5636"/><path d="M24 42l-6 46M96 42l6 46" stroke="#7A5636" stroke-width="5" stroke-linecap="round"/><path d="M52 34c-8-14-4-28 4-36h12c8 8 12 22 4 36z" fill="#C56A45"/></svg>
-      <span class="flex justify-between items-baseline"><span class="font-serif font-medium text-2xl">Meja</span><span class="text-sm text-[#7A5440]">18</span></span>
-    </a>
-
-    <a href="katalog.html" class="bg-[#E9E6DF] border border-[#D9D4CA] hover:border-[#B5AE9F] rounded-2xl p-6 flex flex-col justify-between overflow-hidden">
-      <svg viewBox="0 0 120 90" width="120" height="90" aria-hidden="true" class="self-center"><rect x="20" y="4" width="80" height="84" rx="4" fill="#B98A55"/><rect x="26" y="10" width="68" height="22" fill="#F7F3EC"/><rect x="26" y="36" width="68" height="22" fill="#F7F3EC"/><rect x="26" y="62" width="68" height="20" fill="#F7F3EC"/><rect x="32" y="16" width="10" height="16" fill="#4F7A5E"/><rect x="44" y="20" width="8" height="12" fill="#C56A45"/><circle cx="78" cy="50" r="7" fill="#3E5A4C"/><rect x="34" y="68" width="24" height="14" fill="#D2A86E"/></svg>
-      <span class="flex justify-between items-baseline"><span class="font-serif font-medium text-2xl">Rak &amp; lemari</span><span class="text-sm text-[#4A4F57]">15</span></span>
-    </a>
-
-    <a href="katalog.html" class="bg-[#F2E2D6] border border-[#E6CFBE] hover:border-[#CFA88E] rounded-2xl p-6 flex flex-col justify-between overflow-hidden">
-      <svg viewBox="0 0 120 90" width="120" height="90" aria-hidden="true" class="self-center"><path d="M48 88c-14-10-18-30-10-46 4-8 6-14 6-22h32c0 8 2 14 6 22 8 16 4 36-10 46z" fill="#3E5A4C"/><rect x="42" y="14" width="36" height="8" rx="3" fill="#2F4A3D"/><path d="M44 52h32" stroke="#5E8C6D" stroke-width="3"/></svg>
-      <span class="flex justify-between items-baseline"><span class="font-serif font-medium text-2xl">Dekorasi</span><span class="text-sm text-[#7A5440]">31</span></span>
-    </a>
-
-    <a href="katalog.html" class="col-span-2 bg-[#E3EBE5] border border-[#CFDDD3] hover:border-[#9FB8A8] rounded-2xl p-6 flex justify-between gap-4 overflow-hidden">
-      <span class="flex flex-col justify-between"><span class="font-serif font-medium text-[32px] leading-tight">Anyaman</span><span class="text-sm text-[#3E5A4C]">20 produk · Lihat →</span></span>
-      <svg viewBox="0 0 200 140" width="220" height="154" aria-hidden="true" class="shrink-0 self-end -mb-6"><path d="M20 60h96l-12 76H32z" fill="#D2A86E"/><path d="M24 82h88M27 104h82M30 126h76" stroke="#B98A55" stroke-width="4"/><path d="M44 60c0-24 12-40 24-40s24 16 24 40" stroke="#B98A55" stroke-width="5" fill="none"/><path d="M120 92h64l-8 44h-48z" fill="#C9A26A"/><path d="M124 106h56M126 120h52" stroke="#A9834F" stroke-width="3"/></svg>
-    </a>
-  </div>
-</section>
-
-<!-- Pilihan bulan ini -->
-<section class="bg-sand border-y border-sand-line">
-  <div class="max-w-[1200px] mx-auto px-6 py-20 flex flex-wrap gap-16 items-center">
-    <div class="flex-1 basis-[420px] max-w-[480px] mx-auto">
-      <svg viewBox="0 0 440 480" role="img" aria-label="Ilustrasi meja kopi jati bulat dengan vas dan buku" class="w-full h-auto block">
-        <defs><clipPath id="arch-spot"><path d="M0 480V220C0 98 98 0 220 0s220 98 220 220v260z"/></clipPath></defs>
-        <g clip-path="url(#arch-spot)">
-          <rect width="440" height="480" fill="#1F3D33"/>
-          <rect y="380" width="440" height="100" fill="#2A4E42"/>
-          <ellipse cx="220" cy="300" rx="150" ry="30" fill="#8A6240"/>
-          <rect x="70" y="292" width="300" height="20" fill="#8A6240"/>
-          <ellipse cx="220" cy="292" rx="150" ry="30" fill="#B07D52"/>
-          <path d="M120 296c40 10 160 10 200 0" stroke="#9A6B44" stroke-width="2" fill="none"/>
-          <path d="M150 318l-14 104M290 318l14 104M220 322v104" stroke="#7A5636" stroke-width="10" stroke-linecap="round"/>
-          <path d="M196 284c-14-26-8-54 6-68h24c14 14 20 42 6 68z" fill="#C56A45"/>
-          <path d="M214 216c-6-36-24-62-48-76M214 216c6-32 22-54 46-66M214 216c0-30 2-54 2-76" stroke="#8FB59D" stroke-width="3" fill="none"/>
-          <rect x="250" y="270" width="64" height="12" rx="2" fill="#E8DCC6"/>
-          <rect x="256" y="258" width="54" height="12" rx="2" fill="#4F7A5E"/>
-        </g>
-      </svg>
-    </div>
-    <div class="flex-1 basis-[400px] flex flex-col gap-4">
-      <span class="text-xs font-semibold uppercase tracking-[0.12em] text-wood">Pilihan bulan ini</span>
-      <h2 class="font-serif font-medium tracking-tight text-[32px] md:text-[52px] leading-[1.1]">Meja Kopi Jati Bulat</h2>
-      <p class="text-lg leading-relaxed text-sand-ink max-w-[46ch]">Satu potong jati solid dengan serat yang dibiarkan terlihat. Dilapis minyak alami, jadi warnanya makin dalam seiring waktu.</p>
-      <dl class="my-2 grid grid-cols-3 gap-4 py-4 border-y border-[#D8C9AE]">
-        <div class="flex flex-col gap-1"><dt class="text-xs text-sand-label">Dimensi</dt><dd class="font-medium">Ø 80 × 42 cm</dd></div>
-        <div class="flex flex-col gap-1"><dt class="text-xs text-sand-label">Material</dt><dd class="font-medium">Jati solid</dd></div>
-        <div class="flex flex-col gap-1"><dt class="text-xs text-sand-label">Stok</dt><dd class="font-medium">Tersisa 3</dd></div>
-      </dl>
-      <div class="flex flex-wrap items-center gap-6">
-        <span class="font-serif font-medium text-4xl leading-tight">Rp 1.450.000</span>
-        <div class="flex flex-wrap gap-4">
-          <a href="detail-produk.html" class="h-[52px] px-6 inline-flex items-center rounded-lg bg-forest text-cream-text font-medium">Lihat detail</a>
-          <a href="https://wa.me/[NOMOR-WA]" class="h-[52px] px-6 inline-flex items-center rounded-lg border border-[#A9997C] font-medium">Pesan via WhatsApp</a>
+<body class="bg-white font-sans text-ink antialiased">
+<a href="#isi" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 bg-white px-4 py-3 rounded-md font-medium">Langsung ke isi</a>
+<header data-cari="false" data-transparan data-solid="true" class="group/hdr group/nav fixed top-0 inset-x-0 z-40 border-b border-transparent text-white transition-colors duration-200 data-[solid=true]:bg-white data-[solid=true]:text-ink data-[solid=true]:border-line">
+  <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-10 h-16 flex items-center gap-8">
+    <a href="index.html" class="font-semibold text-[18px] tracking-[0.32em] leading-none shrink-0 py-3 group-data-[cari=true]/hdr:hidden sm:group-data-[cari=true]/hdr:inline" aria-label="Gutama, ke beranda">GUTAMA</a>
+    <nav aria-label="Kategori" class="hidden xl:flex xl:group-data-[cari=true]/hdr:hidden items-center gap-7 text-[15px] whitespace-nowrap"><a href="katalog.html?kategori=hijab" class="py-2 underline-offset-[10px] decoration-2 hover:underline">Hijab</a><a href="katalog.html?kategori=aksesoris" class="py-2 underline-offset-[10px] decoration-2 hover:underline">Aksesoris</a><a href="katalog.html?kategori=kaus-kaki" class="py-2 underline-offset-[10px] decoration-2 hover:underline">Kaus kaki</a><a href="katalog.html?kategori=tali-sepatu" class="py-2 underline-offset-[10px] decoration-2 hover:underline">Tali sepatu</a><a href="katalog.html?kategori=sepatu" class="py-2 underline-offset-[10px] decoration-2 hover:underline">Sepatu</a></nav>
+    <div class="ml-auto flex group-data-[cari=true]/hdr:hidden items-center gap-1 sm:gap-6 text-[15px]">
+      <a href="katalog.html" id="buka-cari" aria-expanded="false" aria-controls="form-cari" class="min-h-11 inline-flex items-center gap-2 px-1 hover:underline underline-offset-[10px] decoration-2 min-w-11 justify-center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span class="sr-only sm:not-sr-only">Cari</span></a>
+      <a href="https://wa.me/[NOMOR-WA]" class="hidden sm:inline-flex min-h-11 inline-flex items-center gap-2 px-1 hover:underline underline-offset-[10px] decoration-2"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg>Tanya admin</a>
+      <details class="xl:hidden">
+        <summary class="min-h-11 inline-flex items-center gap-2 px-1 hover:underline underline-offset-[10px] decoration-2"><span class="ikon-buka"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span><span class="ikon-tutup"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span>Menu</summary>
+        <div class="absolute left-0 right-0 top-full bg-white text-ink border-b border-line shadow-[0_12px_24px_-12px_rgba(24,24,27,.25)] max-h-[calc(100dvh-80px)] overflow-y-auto">
+          <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-10 py-4 flex flex-col gap-4">
+            <nav aria-label="Kategori (seluler)" class="flex flex-col text-[17px]"><p class="text-sm text-muted pb-1">Dari kepala sampai kaki</p><a href="katalog.html?kategori=hijab" class="min-h-12 flex items-center justify-between border-b border-line py-2 hover:bg-paper active:bg-line"><span>Hijab</span><span class="text-sm text-muted">3 produk</span></a><a href="katalog.html?kategori=aksesoris" class="min-h-12 flex items-center justify-between border-b border-line py-2 hover:bg-paper active:bg-line"><span>Aksesoris</span><span class="text-sm text-muted">2 produk</span></a><a href="katalog.html?kategori=kaus-kaki" class="min-h-12 flex items-center justify-between border-b border-line py-2 hover:bg-paper active:bg-line"><span>Kaus kaki</span><span class="text-sm text-muted">6 produk</span></a><a href="katalog.html?kategori=tali-sepatu" class="min-h-12 flex items-center justify-between border-b border-line py-2 hover:bg-paper active:bg-line"><span>Tali sepatu</span><span class="text-sm text-muted">3 produk</span></a><a href="katalog.html?kategori=sepatu" class="min-h-12 flex items-center justify-between border-b border-line py-2 hover:bg-paper active:bg-line"><span>Sepatu</span><span class="text-sm text-muted">3 produk</span></a></nav>
+            <div class="flex flex-col text-[15px]">
+              <a href="katalog.html" class="min-h-11 flex items-center hover:underline underline-offset-4">Semua produk</a>
+              <a href="index.html#cara-pesan" class="min-h-11 flex items-center hover:underline underline-offset-4">Cara pesan</a>
+              <a href="admin/login.html" class="min-h-11 flex items-center text-muted hover:underline underline-offset-4">Masuk admin</a>
+            </div>
+            <a href="https://wa.me/[NOMOR-WA]" class="sm:hidden h-12 rounded-full bg-wa text-white font-medium flex items-center justify-center gap-2 hover:bg-wa-dark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg>Tanya admin di WhatsApp</a>
+          </div>
         </div>
-      </div>
+      </details>
+    </div>
+    <form id="form-cari" role="search" action="katalog.html" autocomplete="off" class="hidden group-data-[cari=true]/hdr:flex flex-1 min-w-0 items-center gap-3 relative">
+      <label for="cari-atas" class="inline-flex items-center gap-2 text-[15px] shrink-0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>Cari</label>
+      <input id="cari-atas" type="search" name="q" placeholder="hijab, kaus kaki" aria-describedby="info-cari" class="flex-1 min-w-0 h-11 bg-transparent border-b border-field text-[17px] placeholder:text-muted focus:outline-none focus:border-ink [&::-webkit-search-cancel-button]:hidden">
+      <button type="button" id="tutup-cari" aria-label="Tutup pencarian" class="w-11 h-11 shrink-0 inline-flex items-center justify-center rounded-md hover:bg-paper active:bg-line"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <p id="info-cari" class="sr-only" aria-live="polite"></p>
+      <div id="hasil-cari" hidden class="absolute left-0 right-0 sm:right-auto sm:w-[min(560px,100%)] top-full mt-3 bg-white text-ink border border-line shadow-[0_16px_32px_-12px_rgba(24,24,27,.25)] max-h-[min(70vh,520px)] overflow-y-auto"></div>
+    </form>
+  </div>
+  <script type="application/json" id="data-cari">[{"n": "Hijab Segi Empat Voal", "k": "Hijab", "h": "Rp65.000", "u": "produk/hijab-voal-motif.html", "f": "https://images.pexels.com/photos/322920/pexels-photo-322920.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Pashmina Ceruty Babydoll", "k": "Hijab", "h": "Rp55.000", "u": "produk/pashmina-ceruty.html", "f": "https://images.pexels.com/photos/8155035/pexels-photo-8155035.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Hijab Instan Jersey", "k": "Hijab", "h": "Rp59.000", "u": "produk/hijab-segi-empat-garis.html", "f": "https://images.pexels.com/photos/8070478/pexels-photo-8070478.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Kupluk Rajut", "k": "Aksesoris", "h": "Rp15.000", "u": "produk/ciput-rajut.html", "f": "https://images.pexels.com/photos/2460527/pexels-photo-2460527.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Bros Mutiara", "k": "Aksesoris", "h": "Rp20.000", "u": "produk/bros-mutiara.html", "f": "https://images.pexels.com/photos/4532678/pexels-photo-4532678.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Kaus Kaki Crew Polos", "k": "Kaus kaki", "h": "Rp25.000", "u": "produk/kaus-kaki-crew-cream.html", "f": "https://images.pexels.com/photos/8187640/pexels-photo-8187640.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Kaus Kaki Ankle isi 3", "k": "Kaus kaki", "h": "Rp45.000", "u": "produk/kaus-kaki-ankle-isi-3.html", "f": "https://images.pexels.com/photos/9594142/pexels-photo-9594142.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Kaus Kaki Garis Retro", "k": "Kaus kaki", "h": "Rp29.000", "u": "produk/kaus-kaki-garis-retro.html", "f": "https://images.pexels.com/photos/5809648/pexels-photo-5809648.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Kaus Kaki Motif Ceria", "k": "Kaus kaki", "h": "Rp27.000", "u": "produk/kaus-kaki-polkadot.html", "f": "https://images.pexels.com/photos/15195233/pexels-photo-15195233.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Kaus Kaki Kado isi 2", "k": "Kaus kaki", "h": "Rp49.000", "u": "produk/kaus-kaki-muslimah.html", "f": "https://images.pexels.com/photos/9594145/pexels-photo-9594145.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Kaus Kaki Rajut Wol", "k": "Kaus kaki", "h": "Rp39.000", "u": "produk/kaus-kaki-wol.html", "f": "https://images.pexels.com/photos/8187635/pexels-photo-8187635.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Tali Sepatu Flat 120 cm", "k": "Tali sepatu", "h": "Rp15.000", "u": "produk/tali-flat-putih.html", "f": "https://images.pexels.com/photos/8813317/pexels-photo-8813317.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Tali Sepatu Bulat Warna", "k": "Tali sepatu", "h": "Rp18.000", "u": "produk/tali-bulat-warna.html", "f": "https://images.pexels.com/photos/7880010/pexels-photo-7880010.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Tali Sepatu Waxed", "k": "Tali sepatu", "h": "Rp22.000", "u": "produk/tali-waxed-cokelat.html", "f": "https://images.pexels.com/photos/8968694/pexels-photo-8968694.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Sneakers Kanvas Classic", "k": "Sepatu", "h": "Rp189.000", "u": "detail-produk.html", "f": "https://images.pexels.com/photos/267326/pexels-photo-267326.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Slip-On Kanvas", "k": "Sepatu", "h": "Rp159.000", "u": "produk/slip-on-hitam.html", "f": "https://images.pexels.com/photos/1963279/pexels-photo-1963279.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Sepatu Lari Ringan", "k": "Sepatu", "h": "Rp249.000", "u": "produk/sepatu-lari-ringan.html", "f": "https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=160"}]</script>
+</header>
+<script>document.querySelector('header[data-transparan]').dataset.solid = 'false'</script>
+
+<main id="isi">
+
+<!-- Pembuka: satu foto penuh layar, judul di atas foto -->
+<section data-hero aria-labelledby="judul-utama" class="relative bg-ink text-white overflow-hidden">
+  <img src="https://images.pexels.com/photos/20404749/pexels-photo-20404749.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" srcset="https://images.pexels.com/photos/20404749/pexels-photo-20404749.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800 800w, https://images.pexels.com/photos/20404749/pexels-photo-20404749.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1400 1400w, https://images.pexels.com/photos/20404749/pexels-photo-20404749.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2000 2000w" sizes="100vw" alt="Perempuan memakai hijab hitam di depan latar merah tua" width="2000" height="1250" fetchpriority="high" class="absolute inset-0 w-full h-full object-cover object-[50%_22%]" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'">
+  <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/65 via-50% to-ink/0 to-[85%]"></div>
+  <div aria-hidden="true" class="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-ink/60 to-ink/0"></div>
+  <div class="relative max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-10 min-h-[max(560px,min(86svh,860px))] flex flex-col justify-end pt-40 pb-12 sm:pb-16">
+    <h1 id="judul-utama" class="max-w-[13ch] text-[46px] sm:text-[72px] lg:text-[92px] font-medium leading-[0.98] tracking-[-0.02em]">Nyaman dari ujung kaki sampai kepala.</h1>
+    <p class="mt-5 max-w-[44ch] text-lg leading-relaxed">Kaus kaki, tali sepatu, sepatu, hijab, dan aksesoris mulai Rp15.000. Pilih dari katalog, lalu pesan langsung ke admin lewat WhatsApp.</p>
+    <div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+      <a href="katalog.html" class="inline-flex items-center justify-center gap-2 rounded-full font-medium uppercase tracking-[0.12em] text-[13px] transition-colors h-14 px-8 bg-white text-ink hover:bg-paper active:bg-line">Lihat 17 produk</a>
+      <a href="#cara-pesan" class="min-h-11 inline-flex items-center text-[15px] underline underline-offset-4 hover:no-underline">Cara pesan lewat WhatsApp</a>
     </div>
   </div>
 </section>
 
-<!-- Baru masuk -->
-<section class="max-w-[1200px] mx-auto px-6 py-20">
-  <div class="flex flex-wrap justify-between items-end gap-4 mb-8">
-    <div class="flex flex-col gap-2">
-      <span class="text-xs font-semibold uppercase tracking-[0.12em] text-wood">Baru masuk</span>
-      <h2 class="font-serif font-medium tracking-tight text-[32px] md:text-[44px] leading-[1.15]">Segar dari bengkel pengrajin</h2>
-    </div>
-    <a href="katalog.html" class="py-3 font-medium text-brand hover:text-brand-dark">Lihat semua produk →</a>
+<!-- Kategori dari kepala sampai kaki, tepat di bawah foto -->
+<nav aria-labelledby="judul-indeks" class="border-b border-line">
+  <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-10 lg:grid lg:grid-cols-[150px_1fr] lg:items-center">
+    <p id="judul-indeks" class="pt-4 lg:pt-0 text-sm text-muted">Dari kepala<br class="hidden lg:block"> sampai kaki</p>
+    <ul class="-mx-4 px-4 sm:mx-0 sm:px-0 flex lg:grid lg:grid-cols-5 gap-2 overflow-x-auto snap-x scroll-px-4 sm:scroll-px-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+        <li class="shrink-0 snap-start whitespace-nowrap pr-4 lg:pr-0"><a href="katalog.html?kategori=hijab" class="group flex items-center gap-3 min-h-11 py-4 pr-3 hover:bg-paper active:bg-line">
+          <span class="relative block w-12 h-12 shrink-0 bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/322920/pexels-photo-322920.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=120" alt="" width="48" height="48" class="absolute inset-0 w-full h-full object-cover" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+          <span class="min-w-0"><span class="block text-[17px] leading-tight group-hover:underline underline-offset-4">Hijab</span><span class="block text-sm text-muted mt-0.5">mulai Rp55.000</span></span>
+        </a></li>
+        <li class="shrink-0 snap-start whitespace-nowrap pr-4 lg:pr-0"><a href="katalog.html?kategori=aksesoris" class="group flex items-center gap-3 min-h-11 py-4 pr-3 hover:bg-paper active:bg-line">
+          <span class="relative block w-12 h-12 shrink-0 bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/4532678/pexels-photo-4532678.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=120" alt="" width="48" height="48" class="absolute inset-0 w-full h-full object-cover" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+          <span class="min-w-0"><span class="block text-[17px] leading-tight group-hover:underline underline-offset-4">Aksesoris</span><span class="block text-sm text-muted mt-0.5">mulai Rp15.000</span></span>
+        </a></li>
+        <li class="shrink-0 snap-start whitespace-nowrap pr-4 lg:pr-0"><a href="katalog.html?kategori=kaus-kaki" class="group flex items-center gap-3 min-h-11 py-4 pr-3 hover:bg-paper active:bg-line">
+          <span class="relative block w-12 h-12 shrink-0 bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/7760809/pexels-photo-7760809.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=120" alt="" width="48" height="48" class="absolute inset-0 w-full h-full object-cover" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+          <span class="min-w-0"><span class="block text-[17px] leading-tight group-hover:underline underline-offset-4">Kaus kaki</span><span class="block text-sm text-muted mt-0.5">mulai Rp25.000</span></span>
+        </a></li>
+        <li class="shrink-0 snap-start whitespace-nowrap pr-4 lg:pr-0"><a href="katalog.html?kategori=tali-sepatu" class="group flex items-center gap-3 min-h-11 py-4 pr-3 hover:bg-paper active:bg-line">
+          <span class="relative block w-12 h-12 shrink-0 bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/8813317/pexels-photo-8813317.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=120" alt="" width="48" height="48" class="absolute inset-0 w-full h-full object-cover" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+          <span class="min-w-0"><span class="block text-[17px] leading-tight group-hover:underline underline-offset-4">Tali sepatu</span><span class="block text-sm text-muted mt-0.5">mulai Rp15.000</span></span>
+        </a></li>
+        <li class="shrink-0 snap-start whitespace-nowrap pr-4 lg:pr-0"><a href="katalog.html?kategori=sepatu" class="group flex items-center gap-3 min-h-11 py-4 pr-3 hover:bg-paper active:bg-line">
+          <span class="relative block w-12 h-12 shrink-0 bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=120" alt="" width="48" height="48" class="absolute inset-0 w-full h-full object-cover" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+          <span class="min-w-0"><span class="block text-[17px] leading-tight group-hover:underline underline-offset-4">Sepatu</span><span class="block text-sm text-muted mt-0.5">mulai Rp159.000</span></span>
+        </a></li>
+    </ul>
   </div>
+</nav>
 
-  <div class="grid grid-cols-[repeat(auto-fill,minmax(256px,1fr))] gap-6">
-    <a href="detail-produk.html" class="group flex flex-col gap-4 rounded-2xl">
-      <span class="h-[300px] bg-[#F2E2D6] rounded-2xl flex items-center justify-center group-hover:ring-1 group-hover:ring-[#CFA88E]">
-        <svg viewBox="0 0 120 160" width="108" height="144" aria-hidden="true"><path d="M44 156c-20-14-26-44-14-68 6-12 8-22 8-34h44c0 12 2 22 8 34 12 24 6 54-14 68z" fill="#C56A45"/><rect x="36" y="44" width="48" height="10" rx="4" fill="#A9552F"/><path d="M60 44c-4-20-14-34-28-42M60 44c4-18 12-30 26-38" stroke="#4F7A5E" stroke-width="3" fill="none"/><path d="M34 104h52" stroke="#E08A63" stroke-width="4"/></svg>
-      </span>
-      <span class="flex flex-col gap-1 px-1 pb-1">
-        <span class="text-xs text-muted font-medium uppercase tracking-[0.06em]">Dekorasi</span>
-        <span class="text-lg font-medium leading-snug">Vas Keramik Gerabah</span>
-        <span class="font-semibold">Rp 120.000</span>
-      </span>
-    </a>
-
-    <a href="detail-produk.html" class="group flex flex-col gap-4 rounded-2xl">
-      <span class="h-[300px] bg-[#E3EBE5] rounded-2xl flex items-start justify-center overflow-hidden group-hover:ring-1 group-hover:ring-[#9FB8A8]">
-        <svg viewBox="0 0 140 180" width="140" height="180" aria-hidden="true"><path d="M70 0v86" stroke="#3A3A3A" stroke-width="1.5"/><path d="M22 140c0-30 22-54 48-54s48 24 48 54z" fill="#D2A86E"/><path d="M30 120h80M26 132h88M40 104h60" stroke="#B98A55" stroke-width="3"/><path d="M20 140h100" stroke="#B98A55" stroke-width="4" stroke-linecap="round"/><circle cx="70" cy="148" r="8" fill="#F6D9A0"/></svg>
-      </span>
-      <span class="flex flex-col gap-1 px-1 pb-1">
-        <span class="text-xs text-muted font-medium uppercase tracking-[0.06em]">Lampu</span>
-        <span class="text-lg font-medium leading-snug">Lampu Gantung Bambu</span>
-        <span class="font-semibold">Rp 375.000</span>
-      </span>
-    </a>
-
-    <a href="detail-produk.html" class="group flex flex-col gap-4 rounded-2xl">
-      <span class="h-[300px] bg-sand rounded-2xl flex items-center justify-center group-hover:ring-1 group-hover:ring-[#B9AA8E]">
-        <svg viewBox="0 0 120 170" width="112" height="160" aria-hidden="true"><path d="M60 4c30 0 52 26 52 62v100H8V66C8 30 30 4 60 4z" fill="#D2A86E"/><path d="M60 18c22 0 38 20 38 48v88H22V66c0-28 16-48 38-48z" fill="#DCE7EA"/><path d="M40 40l34 60M58 30l30 52" stroke="#F4F8F9" stroke-width="5" stroke-linecap="round"/></svg>
-      </span>
-      <span class="flex flex-col gap-1 px-1 pb-1">
-        <span class="text-xs text-muted font-medium uppercase tracking-[0.06em]">Dekorasi</span>
-        <span class="text-lg font-medium leading-snug">Cermin Bingkai Rotan</span>
-        <span class="font-semibold">Rp 420.000</span>
-      </span>
-    </a>
-
-    <a href="detail-produk.html" class="group flex flex-col gap-4 rounded-2xl">
-      <span class="h-[300px] bg-[#E9E6DF] rounded-2xl flex items-center justify-center group-hover:ring-1 group-hover:ring-[#B5AE9F]">
-        <svg viewBox="0 0 200 120" width="200" height="120" aria-hidden="true"><rect x="10" y="40" width="180" height="18" rx="4" fill="#B07D52"/><path d="M20 49h160" stroke="#9A6B44" stroke-width="2"/><path d="M28 58l-6 56M172 58l6 56" stroke="#7A5636" stroke-width="8" stroke-linecap="round"/><path d="M28 92h144" stroke="#7A5636" stroke-width="5"/></svg>
-      </span>
-      <span class="flex flex-col gap-1 px-1 pb-1">
-        <span class="text-xs text-muted font-medium uppercase tracking-[0.06em]">Kursi</span>
-        <span class="text-lg font-medium leading-snug">Bangku Kayu Mahoni</span>
-        <span class="font-semibold">Rp 650.000</span>
-      </span>
-    </a>
+<!-- Pilihan -->
+<section class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-10 pt-16 sm:pt-24">
+  <div class="flex flex-wrap items-baseline justify-between gap-3 mb-8">
+    <h2 class="text-[30px] sm:text-[40px] font-medium leading-tight tracking-[-0.01em]">Pilihan dari tiap kategori</h2>
+    <a href="katalog.html" class="min-h-11 inline-flex items-center text-[15px] underline underline-offset-4 hover:no-underline">Lihat semua produk</a>
   </div>
-</section>
-
-<!-- Pernyataan brand -->
-<section class="bg-forest text-cream-text">
-  <div class="max-w-[1200px] mx-auto px-6 py-24 flex flex-col gap-12">
-    <p class="font-serif font-medium tracking-tight text-[32px] md:text-5xl leading-[1.2] max-w-[22ch]">“Dibuat pelan-pelan, supaya bisa dipakai bertahun-tahun.”</p>
-    <div class="grid grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-8 pt-8 border-t border-forest-line">
-      <div class="flex flex-col gap-2"><span class="text-lg font-semibold">Buatan tangan</span><span class="leading-relaxed text-forest-mist">Dianyam dan diamplas oleh pengrajin di [DAERAH PENGRAJIN]. Tiap produk sedikit berbeda, dan itu bagian dari pesonanya.</span></div>
-      <div class="flex flex-col gap-2"><span class="text-lg font-semibold">Bahan alami</span><span class="leading-relaxed text-forest-mist">Rotan, bambu, jati, mahoni, pandan, dan gerabah. Finishing berbasis minyak dan lilin alami.</span></div>
-      <div class="flex flex-col gap-2"><span class="text-lg font-semibold">Bisa pesan khusus</span><span class="leading-relaxed text-forest-mist">Butuh ukuran atau warna lain? Tanyakan lewat WhatsApp, kami cek langsung ke pengrajin.</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- Cara memesan + CTA -->
-<section id="cara-pesan" class="max-w-[1200px] mx-auto px-6 pt-24 pb-20">
-  <div class="flex flex-col gap-2 mb-10">
-    <span class="text-xs font-semibold uppercase tracking-[0.12em] text-wood">Cara memesan</span>
-    <h2 class="font-serif font-medium tracking-tight text-[32px] md:text-[44px] leading-[1.15]">Tiga langkah, tanpa akun</h2>
-  </div>
-  <ol class="grid grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-6">
-    <li class="border-t-2 border-ink pt-6 flex flex-col gap-2"><span class="font-serif font-medium text-[40px] leading-tight text-terra-dark">01</span><span class="text-xl font-semibold">Pilih produk</span><span class="leading-relaxed text-[#4A4F57]">Telusuri katalog dan buka detail produk yang Anda suka.</span></li>
-    <li class="border-t-2 border-ink pt-6 flex flex-col gap-2"><span class="font-serif font-medium text-[40px] leading-tight text-terra-dark">02</span><span class="text-xl font-semibold">Klik "Pesan via WhatsApp"</span><span class="leading-relaxed text-[#4A4F57]">Pesan otomatis terisi nama produk, varian, dan jumlah.</span></li>
-    <li class="border-t-2 border-ink pt-6 flex flex-col gap-2"><span class="font-serif font-medium text-[40px] leading-tight text-terra-dark">03</span><span class="text-xl font-semibold">Konfirmasi &amp; bayar</span><span class="leading-relaxed text-[#4A4F57]">Admin membalas dengan total harga dan ongkir ke alamat Anda.</span></li>
-  </ol>
-
-  <div class="mt-16 bg-sand border border-sand-line rounded-2xl p-10 flex flex-wrap gap-6 items-center justify-between">
-    <div class="flex flex-col gap-2">
-      <h2 class="font-serif font-medium tracking-tight text-[32px] leading-tight">Sudah menemukan yang Anda suka?</h2>
-      <p class="leading-relaxed text-sand-ink">Jelajahi 120+ produk, atau tanya admin kami langsung.</p>
-    </div>
-    <div class="flex flex-wrap gap-4">
-      <a href="katalog.html" class="h-14 px-7 inline-flex items-center gap-3 rounded-lg bg-forest text-cream-text font-semibold">Jelajahi katalog <span aria-hidden="true">→</span></a>
-      <a href="https://wa.me/[NOMOR-WA]" class="h-14 px-6 inline-flex items-center rounded-lg border border-[#A9997C] font-medium">Chat admin di WhatsApp</a>
-    </div>
+  <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-3 sm:gap-x-5 gap-y-10">
+      <a href="produk/hijab-voal-motif.html" class="group block">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><span class="absolute z-10 top-2 left-2 px-2 py-1 bg-white text-ink text-xs font-medium">Baru</span><img src="https://images.pexels.com/photos/322920/pexels-photo-322920.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Hijab Segi Empat Voal</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp65.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">3 warna</span></span></span>
+      </a>
+      <a href="produk/pashmina-ceruty.html" class="group block">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/8155035/pexels-photo-8155035.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Pashmina Ceruty Babydoll</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp55.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">4 warna</span></span></span>
+      </a>
+      <a href="produk/bros-mutiara.html" class="group block">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/4532678/pexels-photo-4532678.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Bros Mutiara</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp20.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">Putih</span></span></span>
+      </a>
+      <a href="produk/kaus-kaki-crew-cream.html" class="group block">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/8187640/pexels-photo-8187640.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Kaus Kaki Crew Polos</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp25.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">4 warna</span></span></span>
+      </a>
+      <a href="produk/kaus-kaki-garis-retro.html" class="group block">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><span class="absolute z-10 top-2 left-2 px-2 py-1 bg-white text-ink text-xs font-medium">Baru</span><img src="https://images.pexels.com/photos/5809648/pexels-photo-5809648.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Kaus Kaki Garis Retro</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp29.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">Putih</span></span></span>
+      </a>
+      <a href="produk/tali-bulat-warna.html" class="group block">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/7880010/pexels-photo-7880010.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Tali Sepatu Bulat Warna</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp18.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">3 warna</span></span></span>
+      </a>
+      <a href="detail-produk.html" class="group block">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/267326/pexels-photo-267326.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Sneakers Kanvas Classic</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp189.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">3 warna</span></span></span>
+      </a>
+      <a href="produk/sepatu-lari-ringan.html" class="group block">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><span class="absolute z-10 top-2 left-2 px-2 py-1 bg-white text-ink text-xs font-medium">Baru</span><img src="https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Sepatu Lari Ringan</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp249.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">2 warna</span></span></span>
+      </a>
   </div>
 </section>
 
-<!-- Footer -->
-<footer id="kontak" class="bg-white border-t border-sand-line">
-  <div class="max-w-[1200px] mx-auto px-6 pt-14 pb-10 flex flex-wrap gap-10 justify-between">
-    <div class="flex-1 basis-[280px] flex flex-col gap-3">
-      <span class="font-serif font-medium text-[28px]">Katalogku</span>
-      <span class="text-sm leading-relaxed text-muted max-w-[36ch]">Perabot dan dekorasi buatan pengrajin lokal.<br>[ALAMAT TOKO] · Senin–Sabtu, 09.00–17.00 WIB</span>
+<!-- Promo: satu-satunya blok berwarna aksen -->
+<section class="mt-24 sm:mt-32 bg-bata text-white grid md:grid-cols-2">
+    <div class="px-4 sm:px-6 lg:px-10 min-[1320px]:pl-[calc((100vw-1320px)/2+2.5rem)] py-14 md:py-20 md:pr-16 flex flex-col gap-5 justify-center">
+      <p class="text-[15px]">Paket hemat</p>
+      <h2 class="text-[34px] sm:text-[48px] font-medium leading-[1.05] tracking-[-0.01em]">Kaus Kaki Ankle isi 3, Rp45.000</h2>
+      <p class="text-lg">Harga normal <s>Rp55.000</s>. Tiga pasang dalam satu paket: khaki, biru muda, dan ungu muda.</p>
+      <a href="produk/kaus-kaki-ankle-isi-3.html" class="inline-flex items-center justify-center gap-2 rounded-full font-medium uppercase tracking-[0.12em] text-[13px] transition-colors self-start h-14 px-8 bg-white text-ink hover:bg-paper active:bg-line">Lihat paketnya</a>
     </div>
-    <div class="flex flex-col gap-2 text-sm leading-normal">
-      <span class="font-semibold">Kontak</span>
-      <span class="text-muted">WhatsApp: [NOMOR WA]</span>
-      <span class="text-muted">Email: [EMAIL TOKO]</span>
-      <span class="text-muted">Instagram: [@AKUN]</span>
+    <a href="produk/kaus-kaki-ankle-isi-3.html" class="relative block aspect-[4/3] md:aspect-auto md:min-h-[440px] bg-paper overflow-hidden" tabindex="-1" aria-hidden="true"><img src="https://images.pexels.com/photos/9594142/pexels-photo-9594142.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="" width="1000" height="750" class="absolute inset-0 w-full h-full object-cover" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></a>
+</section>
+
+<!-- Cara pesan: tunjukkan pesan yang benar-benar terkirim -->
+<section id="cara-pesan" class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-10 pt-24 sm:pt-32 grid lg:grid-cols-[1fr_1fr] gap-12 lg:gap-20 items-start">
+  <div class="flex flex-col gap-6">
+    <h2 class="text-[30px] sm:text-[40px] font-medium leading-tight tracking-[-0.01em]">Pesan lewat WhatsApp, tanpa akun</h2>
+    <ol class="flex flex-col text-[17px] leading-relaxed">
+      <li class="grid grid-cols-[2rem_1fr] gap-2 py-4 border-t border-line"><span class="text-muted">1.</span><span>Buka halaman produk, pilih warna, ukuran, dan jumlah.</span></li>
+      <li class="grid grid-cols-[2rem_1fr] gap-2 py-4 border-t border-line"><span class="text-muted">2.</span><span>Tekan <strong class="font-medium">Pesan via WhatsApp</strong>. Pesannya sudah terisi, tinggal kirim.</span></li>
+      <li class="grid grid-cols-[2rem_1fr] gap-2 py-4 border-y border-line"><span class="text-muted">3.</span><span>Admin membalas dengan total harga dan ongkos kirim ke alamat Anda, lalu Anda bayar.</span></li>
+    </ol>
+    <p class="text-body">Ragu soal ukuran atau stok? <a href="https://wa.me/[NOMOR-WA]" class="underline underline-offset-4 hover:no-underline">Tanya admin dulu</a>, tidak harus langsung membeli.</p>
+  </div>
+  <figure class="bg-paper p-6 sm:p-10 flex flex-col gap-4">
+    <div class="self-end max-w-[340px] bg-[#DCF1E3] px-4 py-3 text-[15px] leading-relaxed whitespace-pre-line rounded-lg rounded-tr-none">Halo admin Gutama, saya mau pesan:
+Sneakers Kanvas Classic (SP-0003)
+Warna: Putih
+Ukuran: 40
+Jumlah: 1</div>
+    <figcaption class="text-sm text-muted">Contoh pesan yang terisi otomatis dari halaman Sneakers Kanvas Classic.</figcaption>
+  </figure>
+</section>
+
+</main>
+<footer id="kontak" class="border-t border-line mt-24">
+  <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-10 py-14 grid gap-10 md:grid-cols-[1.3fr_1fr_1fr]">
+    <div class="flex flex-col gap-4 max-w-[34ch]">
+      <span class="font-semibold text-[18px] tracking-[0.32em] leading-none">GUTAMA</span>
+      <p class="text-body leading-relaxed">Kaus kaki, tali sepatu, sepatu, hijab, dan aksesoris. Semua pesanan dibalas admin lewat WhatsApp.</p>
     </div>
-    <nav aria-label="Footer" class="flex flex-col text-sm">
-      <span class="font-semibold mb-1">Menu</span>
-      <a href="katalog.html" class="py-3 text-muted hover:text-brand">Katalog</a>
-      <a href="#cara-pesan" class="py-3 text-muted hover:text-brand">Cara pesan</a>
-      <a href="admin/login.html" class="py-3 text-muted hover:text-brand">Masuk admin</a>
+    <nav aria-label="Kategori di footer">
+      <p class="text-sm text-muted mb-1">Dari kepala sampai kaki</p>
+      <ul class="text-[15px]"><li><a href="katalog.html?kategori=hijab" class="inline-flex min-h-11 items-center hover:underline underline-offset-4">Hijab</a></li><li><a href="katalog.html?kategori=aksesoris" class="inline-flex min-h-11 items-center hover:underline underline-offset-4">Aksesoris</a></li><li><a href="katalog.html?kategori=kaus-kaki" class="inline-flex min-h-11 items-center hover:underline underline-offset-4">Kaus kaki</a></li><li><a href="katalog.html?kategori=tali-sepatu" class="inline-flex min-h-11 items-center hover:underline underline-offset-4">Tali sepatu</a></li><li><a href="katalog.html?kategori=sepatu" class="inline-flex min-h-11 items-center hover:underline underline-offset-4">Sepatu</a></li></ul>
     </nav>
+    <div class="flex flex-col gap-1 text-[15px]">
+      <p class="text-sm text-muted mb-1">Kontak</p>
+      <p class="py-2">WhatsApp [NOMOR WA]</p>
+      <p class="py-2">Instagram [@AKUN]</p>
+      <p class="py-2">[ALAMAT TOKO]</p>
+      <a href="admin/login.html" class="inline-flex min-h-11 items-center text-muted hover:underline underline-offset-4">Masuk admin</a>
+    </div>
   </div>
-  <div class="max-w-[1200px] mx-auto px-6 pt-4 pb-6 text-xs text-muted border-t border-sand">© 2026 Katalogku</div>
+  <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-10 py-5 border-t border-line text-sm text-muted flex flex-wrap justify-between gap-2">
+    <span>© 2026 Gutama</span>
+    <span>Foto produk sementara dari <a href="https://www.pexels.com" class="underline underline-offset-2 hover:no-underline">Pexels</a></span>
+  </div>
 </footer>
-
 </body>
 </html>

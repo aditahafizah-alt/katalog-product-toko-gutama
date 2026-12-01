@@ -3,180 +3,184 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Katalog produk · Katalogku</title>
+<title>Katalog · Gutama</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-  tailwind.config = {
-    theme: { extend: {
-      fontFamily: { sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'] },
-      colors: {
-        ink: '#17191C', muted: '#5B6068', body: '#3F444B', line: '#E4E2DC', field: '#D5D2CA', paper: '#F6F5F1',
-        brand: { DEFAULT: '#1E6B55', dark: '#154D3D', soft: '#E3EFEA' }, warn: '#8A4B0F', photo: '#6B6458'
-      }
-    } }
-  }
-</script>
-<style>
-  :focus-visible { outline: 2px solid #1E6B55; outline-offset: 2px; }
-  summary::-webkit-details-marker { display: none; }
-</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.pexels.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/app.js" defer></script>
 </head>
-<body class="bg-paper font-sans text-ink antialiased">
-
-<header class="bg-white border-b border-line">
-  <div class="max-w-[1200px] mx-auto px-6 py-2 flex flex-wrap items-center gap-x-6 gap-y-2">
-    <a href="index.html" class="flex items-center gap-2 min-h-11 font-semibold text-xl">
-      <span aria-hidden="true" class="w-8 h-8 rounded-lg bg-brand text-white flex items-center justify-center text-base">K</span>Katalogku
-    </a>
-    <details class="md:hidden ml-auto relative">
-      <summary class="list-none h-11 px-4 flex items-center border border-field rounded-lg text-sm font-medium cursor-pointer">Buka menu</summary>
-      <nav aria-label="Utama (seluler)" class="absolute right-0 mt-2 w-60 bg-white border border-line rounded-lg p-2 flex flex-col z-20 text-sm font-medium">
-        <a href="index.html" class="h-11 px-3 flex items-center rounded-md hover:bg-paper">Beranda</a>
-        <a href="katalog.html" aria-current="page" class="h-11 px-3 flex items-center rounded-md text-brand">Katalog</a>
-        <a href="index.html#kontak" class="h-11 px-3 flex items-center rounded-md hover:bg-paper">Kontak</a>
-        <a href="admin/login.html" class="h-11 px-3 flex items-center rounded-md text-muted hover:bg-paper">Masuk admin</a>
-      </nav>
-    </details>
-    <nav aria-label="Utama" class="hidden md:flex gap-6 font-medium">
-      <a href="index.html" class="py-3 hover:text-brand">Beranda</a>
-      <a href="katalog.html" aria-current="page" class="py-3 text-brand">Katalog</a>
-      <a href="index.html#kontak" class="py-3 hover:text-brand">Kontak</a>
-      <a href="admin/login.html" class="py-3 text-muted hover:text-brand">Masuk admin</a>
-    </nav>
-    <form role="search" action="katalog.html" class="flex-1 basis-[280px] flex items-center gap-2 bg-paper border border-field rounded-lg pl-3 pr-0.5 h-12 focus-within:ring-2 focus-within:ring-brand">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5B6068" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-      <input aria-label="Cari produk" type="search" name="q" placeholder="Kursi rotan" class="flex-1 min-w-0 bg-transparent border-0 text-sm placeholder:text-muted focus:outline-none">
-      <button type="submit" class="h-11 px-4 rounded-md bg-ink text-white text-sm font-medium">Cari</button>
+<body class="bg-white font-sans text-ink antialiased">
+<a href="#isi" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 bg-white px-4 py-3 rounded-md font-medium">Langsung ke isi</a>
+<header data-cari="false" class="group/hdr sticky top-0 z-40 bg-white border-b border-line">
+  <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-10 h-16 flex items-center gap-8">
+    <a href="index.html" class="font-semibold text-[18px] tracking-[0.32em] leading-none shrink-0 py-3 group-data-[cari=true]/hdr:hidden sm:group-data-[cari=true]/hdr:inline" aria-label="Gutama, ke beranda">GUTAMA</a>
+    <nav aria-label="Kategori" class="hidden xl:flex xl:group-data-[cari=true]/hdr:hidden items-center gap-7 text-[15px] whitespace-nowrap"><a href="katalog.html?kategori=hijab" class="py-2 underline-offset-[10px] decoration-2 hover:underline">Hijab</a><a href="katalog.html?kategori=aksesoris" class="py-2 underline-offset-[10px] decoration-2 hover:underline">Aksesoris</a><a href="katalog.html?kategori=kaus-kaki" class="py-2 underline-offset-[10px] decoration-2 hover:underline">Kaus kaki</a><a href="katalog.html?kategori=tali-sepatu" class="py-2 underline-offset-[10px] decoration-2 hover:underline">Tali sepatu</a><a href="katalog.html?kategori=sepatu" class="py-2 underline-offset-[10px] decoration-2 hover:underline">Sepatu</a></nav>
+    <div class="ml-auto flex group-data-[cari=true]/hdr:hidden items-center gap-1 sm:gap-6 text-[15px]">
+      <a href="katalog.html" id="buka-cari" aria-expanded="false" aria-controls="form-cari" class="min-h-11 inline-flex items-center gap-2 px-1 hover:underline underline-offset-[10px] decoration-2 min-w-11 justify-center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span class="sr-only sm:not-sr-only">Cari</span></a>
+      <a href="https://wa.me/[NOMOR-WA]" class="hidden sm:inline-flex min-h-11 inline-flex items-center gap-2 px-1 hover:underline underline-offset-[10px] decoration-2"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg>Tanya admin</a>
+      <details class="xl:hidden">
+        <summary class="min-h-11 inline-flex items-center gap-2 px-1 hover:underline underline-offset-[10px] decoration-2"><span class="ikon-buka"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span><span class="ikon-tutup"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span>Menu</summary>
+        <div class="absolute left-0 right-0 top-full bg-white text-ink border-b border-line shadow-[0_12px_24px_-12px_rgba(24,24,27,.25)] max-h-[calc(100dvh-80px)] overflow-y-auto">
+          <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-10 py-4 flex flex-col gap-4">
+            <nav aria-label="Kategori (seluler)" class="flex flex-col text-[17px]"><p class="text-sm text-muted pb-1">Dari kepala sampai kaki</p><a href="katalog.html?kategori=hijab" class="min-h-12 flex items-center justify-between border-b border-line py-2 hover:bg-paper active:bg-line"><span>Hijab</span><span class="text-sm text-muted">3 produk</span></a><a href="katalog.html?kategori=aksesoris" class="min-h-12 flex items-center justify-between border-b border-line py-2 hover:bg-paper active:bg-line"><span>Aksesoris</span><span class="text-sm text-muted">2 produk</span></a><a href="katalog.html?kategori=kaus-kaki" class="min-h-12 flex items-center justify-between border-b border-line py-2 hover:bg-paper active:bg-line"><span>Kaus kaki</span><span class="text-sm text-muted">6 produk</span></a><a href="katalog.html?kategori=tali-sepatu" class="min-h-12 flex items-center justify-between border-b border-line py-2 hover:bg-paper active:bg-line"><span>Tali sepatu</span><span class="text-sm text-muted">3 produk</span></a><a href="katalog.html?kategori=sepatu" class="min-h-12 flex items-center justify-between border-b border-line py-2 hover:bg-paper active:bg-line"><span>Sepatu</span><span class="text-sm text-muted">3 produk</span></a></nav>
+            <div class="flex flex-col text-[15px]">
+              <a href="katalog.html" class="min-h-11 flex items-center hover:underline underline-offset-4">Semua produk</a>
+              <a href="index.html#cara-pesan" class="min-h-11 flex items-center hover:underline underline-offset-4">Cara pesan</a>
+              <a href="admin/login.html" class="min-h-11 flex items-center text-muted hover:underline underline-offset-4">Masuk admin</a>
+            </div>
+            <a href="https://wa.me/[NOMOR-WA]" class="sm:hidden h-12 rounded-full bg-wa text-white font-medium flex items-center justify-center gap-2 hover:bg-wa-dark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg>Tanya admin di WhatsApp</a>
+          </div>
+        </div>
+      </details>
+    </div>
+    <form id="form-cari" role="search" action="katalog.html" autocomplete="off" class="hidden group-data-[cari=true]/hdr:flex flex-1 min-w-0 items-center gap-3 relative">
+      <label for="cari-atas" class="inline-flex items-center gap-2 text-[15px] shrink-0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>Cari</label>
+      <input id="cari-atas" type="search" name="q" placeholder="hijab, kaus kaki" aria-describedby="info-cari" class="flex-1 min-w-0 h-11 bg-transparent border-b border-field text-[17px] placeholder:text-muted focus:outline-none focus:border-ink [&::-webkit-search-cancel-button]:hidden">
+      <button type="button" id="tutup-cari" aria-label="Tutup pencarian" class="w-11 h-11 shrink-0 inline-flex items-center justify-center rounded-md hover:bg-paper active:bg-line"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <p id="info-cari" class="sr-only" aria-live="polite"></p>
+      <div id="hasil-cari" hidden class="absolute left-0 right-0 sm:right-auto sm:w-[min(560px,100%)] top-full mt-3 bg-white text-ink border border-line shadow-[0_16px_32px_-12px_rgba(24,24,27,.25)] max-h-[min(70vh,520px)] overflow-y-auto"></div>
     </form>
   </div>
+  <script type="application/json" id="data-cari">[{"n": "Hijab Segi Empat Voal", "k": "Hijab", "h": "Rp65.000", "u": "produk/hijab-voal-motif.html", "f": "https://images.pexels.com/photos/322920/pexels-photo-322920.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Pashmina Ceruty Babydoll", "k": "Hijab", "h": "Rp55.000", "u": "produk/pashmina-ceruty.html", "f": "https://images.pexels.com/photos/8155035/pexels-photo-8155035.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Hijab Instan Jersey", "k": "Hijab", "h": "Rp59.000", "u": "produk/hijab-segi-empat-garis.html", "f": "https://images.pexels.com/photos/8070478/pexels-photo-8070478.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Kupluk Rajut", "k": "Aksesoris", "h": "Rp15.000", "u": "produk/ciput-rajut.html", "f": "https://images.pexels.com/photos/2460527/pexels-photo-2460527.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Bros Mutiara", "k": "Aksesoris", "h": "Rp20.000", "u": "produk/bros-mutiara.html", "f": "https://images.pexels.com/photos/4532678/pexels-photo-4532678.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Kaus Kaki Crew Polos", "k": "Kaus kaki", "h": "Rp25.000", "u": "produk/kaus-kaki-crew-cream.html", "f": "https://images.pexels.com/photos/8187640/pexels-photo-8187640.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Kaus Kaki Ankle isi 3", "k": "Kaus kaki", "h": "Rp45.000", "u": "produk/kaus-kaki-ankle-isi-3.html", "f": "https://images.pexels.com/photos/9594142/pexels-photo-9594142.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Kaus Kaki Garis Retro", "k": "Kaus kaki", "h": "Rp29.000", "u": "produk/kaus-kaki-garis-retro.html", "f": "https://images.pexels.com/photos/5809648/pexels-photo-5809648.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Kaus Kaki Motif Ceria", "k": "Kaus kaki", "h": "Rp27.000", "u": "produk/kaus-kaki-polkadot.html", "f": "https://images.pexels.com/photos/15195233/pexels-photo-15195233.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Kaus Kaki Kado isi 2", "k": "Kaus kaki", "h": "Rp49.000", "u": "produk/kaus-kaki-muslimah.html", "f": "https://images.pexels.com/photos/9594145/pexels-photo-9594145.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Kaus Kaki Rajut Wol", "k": "Kaus kaki", "h": "Rp39.000", "u": "produk/kaus-kaki-wol.html", "f": "https://images.pexels.com/photos/8187635/pexels-photo-8187635.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Tali Sepatu Flat 120 cm", "k": "Tali sepatu", "h": "Rp15.000", "u": "produk/tali-flat-putih.html", "f": "https://images.pexels.com/photos/8813317/pexels-photo-8813317.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Tali Sepatu Bulat Warna", "k": "Tali sepatu", "h": "Rp18.000", "u": "produk/tali-bulat-warna.html", "f": "https://images.pexels.com/photos/7880010/pexels-photo-7880010.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Tali Sepatu Waxed", "k": "Tali sepatu", "h": "Rp22.000", "u": "produk/tali-waxed-cokelat.html", "f": "https://images.pexels.com/photos/8968694/pexels-photo-8968694.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Sneakers Kanvas Classic", "k": "Sepatu", "h": "Rp189.000", "u": "detail-produk.html", "f": "https://images.pexels.com/photos/267326/pexels-photo-267326.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Slip-On Kanvas", "k": "Sepatu", "h": "Rp159.000", "u": "produk/slip-on-hitam.html", "f": "https://images.pexels.com/photos/1963279/pexels-photo-1963279.jpeg?auto=compress&cs=tinysrgb&w=160"}, {"n": "Sepatu Lari Ringan", "k": "Sepatu", "h": "Rp249.000", "u": "produk/sepatu-lari-ringan.html", "f": "https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=160"}]</script>
 </header>
 
-<div class="max-w-[1200px] mx-auto px-6 pt-8 pb-2 flex flex-col gap-2">
-  <nav aria-label="Breadcrumb" class="text-sm text-muted"><a href="index.html" class="hover:text-brand">Beranda</a> / <span class="text-ink">Katalog</span></nav>
-  <h1 class="text-[32px] leading-tight font-semibold tracking-tight">Katalog produk</h1>
-  <p class="text-muted leading-normal">Menampilkan 12 dari 24 produk di kategori Kursi</p>
+<main id="isi">
+
+<div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-10 pt-8 sm:pt-12 pb-6 flex flex-wrap items-end justify-between gap-3">
+  <div>
+    <nav aria-label="Breadcrumb" class="text-sm text-muted mb-3"><a href="index.html" class="hover:underline underline-offset-4">Beranda</a> / <span class="text-ink">Katalog</span></nav>
+    <h1 id="judul-katalog" class="text-[36px] sm:text-[52px] font-medium leading-[1.05] tracking-[-0.02em]">Semua produk</h1>
+  </div>
+  <p class="text-body pb-2" aria-live="polite"><span id="jumlah-hasil">17</span> produk</p>
 </div>
 
-<div class="max-w-[1200px] mx-auto p-6 flex flex-wrap gap-8 items-start">
-
-  <!-- Filter -->
-  <aside aria-label="Filter" class="flex-1 basis-[240px] max-w-full bg-white border border-line rounded-xl p-6 flex flex-col gap-6">
-    <form action="katalog.html" class="flex flex-col gap-6">
-      <div class="flex justify-between items-center">
-        <h2 class="text-lg font-semibold leading-tight">Filter</h2>
-        <button type="reset" class="min-h-11 px-1 text-sm font-medium text-brand">Atur ulang</button>
-      </div>
-
-      <fieldset class="flex flex-col">
-        <legend class="text-sm font-semibold mb-2">Kategori</legend>
-        <label class="flex items-center gap-3 text-sm min-h-11 cursor-pointer"><input type="checkbox" name="kategori" value="kursi" checked class="w-5 h-5 accent-brand"><span class="flex-1">Kursi</span><span class="text-xs text-muted">24</span></label>
-        <label class="flex items-center gap-3 text-sm min-h-11 cursor-pointer"><input type="checkbox" name="kategori" value="meja" class="w-5 h-5 accent-brand"><span class="flex-1">Meja</span><span class="text-xs text-muted">18</span></label>
-        <label class="flex items-center gap-3 text-sm min-h-11 cursor-pointer"><input type="checkbox" name="kategori" value="lampu" class="w-5 h-5 accent-brand"><span class="flex-1">Lampu</span><span class="text-xs text-muted">12</span></label>
-        <label class="flex items-center gap-3 text-sm min-h-11 cursor-pointer"><input type="checkbox" name="kategori" value="rak-lemari" class="w-5 h-5 accent-brand"><span class="flex-1">Rak &amp; lemari</span><span class="text-xs text-muted">15</span></label>
-        <label class="flex items-center gap-3 text-sm min-h-11 cursor-pointer"><input type="checkbox" name="kategori" value="dekorasi" class="w-5 h-5 accent-brand"><span class="flex-1">Dekorasi</span><span class="text-xs text-muted">31</span></label>
-        <label class="flex items-center gap-3 text-sm min-h-11 cursor-pointer"><input type="checkbox" name="kategori" value="anyaman" class="w-5 h-5 accent-brand"><span class="flex-1">Anyaman</span><span class="text-xs text-muted">20</span></label>
-      </fieldset>
-
-      <fieldset class="flex flex-col gap-2">
-        <legend class="text-sm font-semibold mb-2">Rentang harga (Rp)</legend>
-        <div class="flex gap-2 items-end">
-          <label class="flex-1 min-w-0 flex flex-col gap-1 text-xs text-muted">Minimum
-            <input name="min" inputmode="numeric" placeholder="100.000" class="w-full h-11 border border-field rounded-lg px-3 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-brand">
-          </label>
-          <label class="flex-1 min-w-0 flex flex-col gap-1 text-xs text-muted">Maksimum
-            <input name="max" inputmode="numeric" placeholder="2.000.000" class="w-full h-11 border border-field rounded-lg px-3 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-brand">
-          </label>
-        </div>
-      </fieldset>
-
-      <fieldset class="flex flex-col">
-        <legend class="text-sm font-semibold mb-2">Ketersediaan</legend>
-        <label class="flex items-center gap-3 text-sm min-h-11"><input type="checkbox" name="stok" value="tersedia" checked class="w-5 h-5 accent-brand">Tersedia</label>
-        <label class="flex items-center gap-3 text-sm min-h-11"><input type="checkbox" name="stok" value="preorder" class="w-5 h-5 accent-brand">Pre-order</label>
-      </fieldset>
-
-      <button type="submit" class="h-11 rounded-lg bg-brand text-white text-sm font-medium hover:bg-brand-dark">Terapkan filter</button>
-    </form>
+<div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-10 flex flex-col lg:flex-row gap-6 lg:gap-12 items-start">
+  <aside aria-label="Filter produk" class="w-full lg:w-60 shrink-0 lg:sticky lg:top-24">
+    <details id="panel-filter" open class="group">
+      <summary class="lg:hidden h-12 px-4 flex items-center justify-between rounded-md border border-field hover:bg-paper"><span>Filter <span id="jumlah-filter" class="text-muted"></span></span><span class="transition-transform group-open:rotate-180"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+      <form id="form-filter" class="pt-2 lg:pt-0 text-[15px]">
+        <fieldset class="py-4 border-t border-line"><legend class="sr-only">Kategori</legend><p class="text-sm text-muted pb-1" aria-hidden="true">Kategori</p><label class="flex items-center gap-3 min-h-11"><input type="checkbox" name="kategori" value="hijab" data-label="Hijab" class="w-5 h-5 accent-ink"><span class="flex-1">Hijab</span><span class="text-sm text-muted">3</span></label><label class="flex items-center gap-3 min-h-11"><input type="checkbox" name="kategori" value="aksesoris" data-label="Aksesoris" class="w-5 h-5 accent-ink"><span class="flex-1">Aksesoris</span><span class="text-sm text-muted">2</span></label><label class="flex items-center gap-3 min-h-11"><input type="checkbox" name="kategori" value="kaus-kaki" data-label="Kaus kaki" class="w-5 h-5 accent-ink"><span class="flex-1">Kaus kaki</span><span class="text-sm text-muted">6</span></label><label class="flex items-center gap-3 min-h-11"><input type="checkbox" name="kategori" value="tali-sepatu" data-label="Tali sepatu" class="w-5 h-5 accent-ink"><span class="flex-1">Tali sepatu</span><span class="text-sm text-muted">3</span></label><label class="flex items-center gap-3 min-h-11"><input type="checkbox" name="kategori" value="sepatu" data-label="Sepatu" class="w-5 h-5 accent-ink"><span class="flex-1">Sepatu</span><span class="text-sm text-muted">3</span></label></fieldset>
+        <fieldset class="py-4 border-t border-line"><legend class="sr-only">Harga</legend><p class="text-sm text-muted pb-1" aria-hidden="true">Harga</p><label class="flex items-center gap-3 min-h-11"><input type="radio" name="harga" value="semua" data-label="Semua harga" checked class="w-5 h-5 accent-ink">Semua harga</label><label class="flex items-center gap-3 min-h-11"><input type="radio" name="harga" value="murah" data-label="Di bawah Rp25.000" class="w-5 h-5 accent-ink">Di bawah Rp25.000</label><label class="flex items-center gap-3 min-h-11"><input type="radio" name="harga" value="sedang" data-label="Rp25.000 sampai Rp100.000" class="w-5 h-5 accent-ink">Rp25.000 sampai Rp100.000</label><label class="flex items-center gap-3 min-h-11"><input type="radio" name="harga" value="mahal" data-label="Di atas Rp100.000" class="w-5 h-5 accent-ink">Di atas Rp100.000</label></fieldset>
+        <fieldset class="py-4 border-t border-line"><legend class="sr-only">Penawaran</legend><p class="text-sm text-muted pb-1" aria-hidden="true">Penawaran</p><label class="flex items-center gap-3 min-h-11"><input type="checkbox" name="promo" class="w-5 h-5 accent-ink">Sedang promo</label></fieldset>
+        <button type="button" id="reset-filter" class="min-h-11 text-[15px] underline underline-offset-4 hover:no-underline">Atur ulang filter</button>
+      </form>
+    </details>
   </aside>
 
-  <main class="flex-[999_1_560px] min-w-0 flex flex-col gap-6">
-    <div class="flex flex-wrap gap-4 justify-between items-center">
-      <div class="flex flex-wrap gap-2 items-center">
-        <a href="katalog.html" aria-label="Hapus filter Kursi" class="h-11 px-3 inline-flex items-center gap-2 bg-white border border-field rounded-lg text-sm font-medium">Kursi <span aria-hidden="true" class="text-muted">✕</span></a>
-        <a href="katalog.html" aria-label="Hapus filter Tersedia" class="h-11 px-3 inline-flex items-center gap-2 bg-white border border-field rounded-lg text-sm font-medium">Tersedia <span aria-hidden="true" class="text-muted">✕</span></a>
-        <a href="katalog.html" class="h-11 px-2 inline-flex items-center text-sm font-medium text-brand">Hapus semua filter</a>
+  <section aria-label="Daftar produk" class="flex-1 min-w-0 w-full">
+    <div class="flex flex-wrap gap-3 justify-between items-center pb-6">
+      <div class="flex flex-wrap gap-2 items-center"><div id="filter-aktif" class="flex flex-wrap gap-2"></div><button type="button" id="hapus-semua" hidden class="min-h-9 px-1 text-sm underline underline-offset-4 hover:no-underline">Hapus semua</button></div>
+      <div class="flex items-center gap-2 text-[15px]"><label for="urut" class="text-muted">Urutkan</label>
+        <select id="urut" class="h-11 rounded-md border border-field bg-white pl-3 pr-8 text-[15px] focus:outline-none focus:border-ink focus:ring-1 focus:ring-ink">
+          <option value="awal">Urutan katalog</option><option value="murah">Harga terendah</option><option value="mahal">Harga tertinggi</option><option value="nama">Nama A sampai Z</option>
+        </select></div>
+    </div>
+    <div id="grid-produk" class="grid grid-cols-2 md:grid-cols-3 gap-x-3 sm:gap-x-5 gap-y-10">
+      <a href="produk/hijab-voal-motif.html" class="group block" data-produk data-i="0" data-kategori="hijab" data-harga="65000" data-nama="hijab segi empat voal" data-promo="0">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><span class="absolute z-10 top-2 left-2 px-2 py-1 bg-white text-ink text-xs font-medium">Baru</span><img src="https://images.pexels.com/photos/322920/pexels-photo-322920.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Hijab Segi Empat Voal</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp65.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">3 warna</span></span></span>
+      </a>
+      <a href="produk/pashmina-ceruty.html" class="group block" data-produk data-i="1" data-kategori="hijab" data-harga="55000" data-nama="pashmina ceruty babydoll" data-promo="0">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/8155035/pexels-photo-8155035.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Pashmina Ceruty Babydoll</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp55.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">4 warna</span></span></span>
+      </a>
+      <a href="produk/hijab-segi-empat-garis.html" class="group block" data-produk data-i="2" data-kategori="hijab" data-harga="59000" data-nama="hijab instan jersey" data-promo="0">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/8070478/pexels-photo-8070478.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Hijab Instan Jersey</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp59.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">2 warna</span></span></span>
+      </a>
+      <a href="produk/ciput-rajut.html" class="group block" data-produk data-i="3" data-kategori="aksesoris" data-harga="15000" data-nama="kupluk rajut" data-promo="0">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/2460527/pexels-photo-2460527.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Kupluk Rajut</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp15.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">3 warna</span></span></span>
+      </a>
+      <a href="produk/bros-mutiara.html" class="group block" data-produk data-i="4" data-kategori="aksesoris" data-harga="20000" data-nama="bros mutiara" data-promo="0">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/4532678/pexels-photo-4532678.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Bros Mutiara</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp20.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">Putih</span></span></span>
+      </a>
+      <a href="produk/kaus-kaki-crew-cream.html" class="group block" data-produk data-i="5" data-kategori="kaus-kaki" data-harga="25000" data-nama="kaus kaki crew polos" data-promo="0">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/8187640/pexels-photo-8187640.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Kaus Kaki Crew Polos</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp25.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">4 warna</span></span></span>
+      </a>
+      <a href="produk/kaus-kaki-ankle-isi-3.html" class="group block" data-produk data-i="6" data-kategori="kaus-kaki" data-harga="45000" data-nama="kaus kaki ankle isi 3" data-promo="1">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><span class="absolute z-10 top-2 left-2 px-2 py-1 bg-bata text-white text-xs font-medium">Hemat 18%</span><img src="https://images.pexels.com/photos/9594142/pexels-photo-9594142.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Kaus Kaki Ankle isi 3</span><span class="block mt-1"><span class="text-[15px] font-medium text-bata">Rp45.000</span> <s class="text-sm text-muted">Rp55.000</s></span><span class="block mt-0.5"><span class="text-sm text-muted">3 warna</span></span></span>
+      </a>
+      <a href="produk/kaus-kaki-garis-retro.html" class="group block" data-produk data-i="7" data-kategori="kaus-kaki" data-harga="29000" data-nama="kaus kaki garis retro" data-promo="0">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><span class="absolute z-10 top-2 left-2 px-2 py-1 bg-white text-ink text-xs font-medium">Baru</span><img src="https://images.pexels.com/photos/5809648/pexels-photo-5809648.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Kaus Kaki Garis Retro</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp29.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">Putih</span></span></span>
+      </a>
+      <a href="produk/kaus-kaki-polkadot.html" class="group block" data-produk data-i="8" data-kategori="kaus-kaki" data-harga="27000" data-nama="kaus kaki motif ceria" data-promo="0">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/15195233/pexels-photo-15195233.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Kaus Kaki Motif Ceria</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp27.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">2 warna</span></span></span>
+      </a>
+      <a href="produk/kaus-kaki-muslimah.html" class="group block" data-produk data-i="9" data-kategori="kaus-kaki" data-harga="49000" data-nama="kaus kaki kado isi 2" data-promo="0">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/9594145/pexels-photo-9594145.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Kaus Kaki Kado isi 2</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp49.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">Abu muda</span></span></span>
+      </a>
+      <a href="produk/kaus-kaki-wol.html" class="group block" data-produk data-i="10" data-kategori="kaus-kaki" data-harga="39000" data-nama="kaus kaki rajut wol" data-promo="0">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><span class="absolute z-10 top-2 left-2 px-2 py-1 bg-white text-ink text-xs font-medium">Baru</span><img src="https://images.pexels.com/photos/8187635/pexels-photo-8187635.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Kaus Kaki Rajut Wol</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp39.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">2 warna</span></span></span>
+      </a>
+      <a href="produk/tali-flat-putih.html" class="group block" data-produk data-i="11" data-kategori="tali-sepatu" data-harga="15000" data-nama="tali sepatu flat 120 cm" data-promo="0">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/8813317/pexels-photo-8813317.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Tali Sepatu Flat 120 cm</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp15.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">2 warna</span></span></span>
+      </a>
+      <a href="produk/tali-bulat-warna.html" class="group block" data-produk data-i="12" data-kategori="tali-sepatu" data-harga="18000" data-nama="tali sepatu bulat warna" data-promo="0">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/7880010/pexels-photo-7880010.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Tali Sepatu Bulat Warna</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp18.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">3 warna</span></span></span>
+      </a>
+      <a href="produk/tali-waxed-cokelat.html" class="group block" data-produk data-i="13" data-kategori="tali-sepatu" data-harga="22000" data-nama="tali sepatu waxed" data-promo="0">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/8968694/pexels-photo-8968694.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Tali Sepatu Waxed</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp22.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">2 warna</span></span></span>
+      </a>
+      <a href="detail-produk.html" class="group block" data-produk data-i="14" data-kategori="sepatu" data-harga="189000" data-nama="sneakers kanvas classic" data-promo="0">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/267326/pexels-photo-267326.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Sneakers Kanvas Classic</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp189.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">3 warna</span></span></span>
+      </a>
+      <a href="produk/slip-on-hitam.html" class="group block" data-produk data-i="15" data-kategori="sepatu" data-harga="159000" data-nama="slip-on kanvas" data-promo="0">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/1963279/pexels-photo-1963279.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Slip-On Kanvas</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp159.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">2 warna</span></span></span>
+      </a>
+      <a href="produk/sepatu-lari-ringan.html" class="group block" data-produk data-i="16" data-kategori="sepatu" data-harga="249000" data-nama="sepatu lari ringan" data-promo="0">
+        <span class="relative block aspect-[4/5] bg-paper overflow-hidden"><span class="absolute z-10 top-2 left-2 px-2 py-1 bg-white text-ink text-xs font-medium">Baru</span><img src="https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="block pt-3"><span class="block text-[15px] leading-snug group-hover:underline underline-offset-4">Sepatu Lari Ringan</span><span class="block mt-1"><span class="text-[15px] font-medium">Rp249.000</span></span><span class="block mt-0.5"><span class="text-sm text-muted">2 warna</span></span></span>
+      </a>
+    </div>
+    <div id="hasil-kosong" hidden class="py-16 border-t border-line flex flex-col items-start gap-3">
+      <h2 class="text-2xl font-medium">Belum ada produk yang cocok</h2>
+      <p class="text-body max-w-[48ch]">Coba hapus beberapa filter atau ganti kata pencarian. Kalau barang yang dicari belum ada di katalog, admin bisa bantu cek.</p>
+      <div class="flex flex-wrap gap-3 pt-2">
+        <button type="button" id="reset-kosong" class="inline-flex items-center justify-center gap-2 rounded-full font-medium uppercase tracking-[0.12em] text-[13px] transition-colors h-12 px-6 bg-ink text-white hover:bg-bata">Hapus semua filter</button>
+        <a href="https://wa.me/[NOMOR-WA]" class="h-12 px-6 inline-flex items-center gap-2 rounded-full border border-field hover:bg-paper"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg>Tanya admin</a>
       </div>
-      <label class="flex items-center gap-2 text-sm text-muted">Urutkan
-        <select name="urut" class="h-11 border border-field rounded-lg px-3 text-sm bg-white text-ink">
-          <option>Terbaru</option><option>Harga terendah</option><option>Harga tertinggi</option><option>Nama A–Z</option>
-        </select>
-      </label>
     </div>
-
-    <!-- Kartu produk: ulangi blok <a> ini untuk setiap produk -->
-    <div class="grid grid-cols-[repeat(auto-fill,minmax(240px,1fr))] gap-6">
-      <a href="detail-produk.html" class="bg-white border border-line hover:border-[#A9A59B] rounded-xl overflow-hidden flex flex-col">
-        <span class="h-[184px] bg-[#E7E1D6] flex items-center justify-center text-photo"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></span>
-        <span class="p-4 flex flex-col gap-1"><span class="text-xs text-muted font-medium uppercase tracking-[0.04em]">Kursi</span><span class="font-medium leading-normal">Kursi Rotan Lipat</span><span class="font-semibold">Rp 850.000</span></span>
-      </a>
-      <a href="detail-produk.html" class="bg-white border border-line hover:border-[#A9A59B] rounded-xl overflow-hidden flex flex-col">
-        <span class="h-[184px] bg-[#DDE6E1] flex items-center justify-center text-photo"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></span>
-        <span class="p-4 flex flex-col gap-1"><span class="text-xs text-muted font-medium uppercase tracking-[0.04em]">Kursi</span><span class="font-medium leading-normal">Bangku Kayu Mahoni</span><span class="font-semibold">Rp 650.000</span></span>
-      </a>
-      <a href="detail-produk.html" class="bg-white border border-line hover:border-[#A9A59B] rounded-xl overflow-hidden flex flex-col">
-        <span class="h-[184px] bg-[#EAE3DA] flex items-center justify-center text-photo"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></span>
-        <span class="p-4 flex flex-col gap-1"><span class="text-xs text-muted font-medium uppercase tracking-[0.04em]">Kursi<span class="text-warn"> · Pre-order</span></span><span class="font-medium leading-normal">Kursi Makan Jati</span><span class="font-semibold">Rp 975.000</span></span>
-      </a>
-      <a href="detail-produk.html" class="bg-white border border-line hover:border-[#A9A59B] rounded-xl overflow-hidden flex flex-col">
-        <span class="h-[184px] bg-[#E2E4E8] flex items-center justify-center text-photo"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></span>
-        <span class="p-4 flex flex-col gap-1"><span class="text-xs text-muted font-medium uppercase tracking-[0.04em]">Kursi</span><span class="font-medium leading-normal">Kursi Santai Anyam</span><span class="font-semibold">Rp 1.250.000</span></span>
-      </a>
-      <a href="detail-produk.html" class="bg-white border border-line hover:border-[#A9A59B] rounded-xl overflow-hidden flex flex-col">
-        <span class="h-[184px] bg-[#E7E1D6] flex items-center justify-center text-photo"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></span>
-        <span class="p-4 flex flex-col gap-1"><span class="text-xs text-muted font-medium uppercase tracking-[0.04em]">Kursi</span><span class="font-medium leading-normal">Stool Bulat Kayu</span><span class="font-semibold">Rp 310.000</span></span>
-      </a>
-      <a href="detail-produk.html" class="bg-white border border-line hover:border-[#A9A59B] rounded-xl overflow-hidden flex flex-col">
-        <span class="h-[184px] bg-[#DDE6E1] flex items-center justify-center text-photo"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></span>
-        <span class="p-4 flex flex-col gap-1"><span class="text-xs text-muted font-medium uppercase tracking-[0.04em]">Kursi</span><span class="font-medium leading-normal">Kursi Teras Besi</span><span class="font-semibold">Rp 780.000</span></span>
-      </a>
-      <a href="detail-produk.html" class="bg-white border border-line hover:border-[#A9A59B] rounded-xl overflow-hidden flex flex-col">
-        <span class="h-[184px] bg-[#EAE3DA] flex items-center justify-center text-photo"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></span>
-        <span class="p-4 flex flex-col gap-1"><span class="text-xs text-muted font-medium uppercase tracking-[0.04em]">Kursi<span class="text-warn"> · Pre-order</span></span><span class="font-medium leading-normal">Kursi Bar Rotan</span><span class="font-semibold">Rp 890.000</span></span>
-      </a>
-      <a href="detail-produk.html" class="bg-white border border-line hover:border-[#A9A59B] rounded-xl overflow-hidden flex flex-col">
-        <span class="h-[184px] bg-[#E2E4E8] flex items-center justify-center text-photo"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></span>
-        <span class="p-4 flex flex-col gap-1"><span class="text-xs text-muted font-medium uppercase tracking-[0.04em]">Kursi</span><span class="font-medium leading-normal">Bangku Panjang Jati</span><span class="font-semibold">Rp 1.150.000</span></span>
-      </a>
-      <a href="detail-produk.html" class="bg-white border border-line hover:border-[#A9A59B] rounded-xl overflow-hidden flex flex-col">
-        <span class="h-[184px] bg-[#E7E1D6] flex items-center justify-center text-photo"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></span>
-        <span class="p-4 flex flex-col gap-1"><span class="text-xs text-muted font-medium uppercase tracking-[0.04em]">Kursi</span><span class="font-medium leading-normal">Kursi Anak Kayu</span><span class="font-semibold">Rp 245.000</span></span>
-      </a>
-      <a href="detail-produk.html" class="bg-white border border-line hover:border-[#A9A59B] rounded-xl overflow-hidden flex flex-col">
-        <span class="h-[184px] bg-[#DDE6E1] flex items-center justify-center text-photo"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></span>
-        <span class="p-4 flex flex-col gap-1"><span class="text-xs text-muted font-medium uppercase tracking-[0.04em]">Kursi<span class="text-warn"> · Pre-order</span></span><span class="font-medium leading-normal">Kursi Goyang Rotan</span><span class="font-semibold">Rp 1.600.000</span></span>
-      </a>
-      <a href="detail-produk.html" class="bg-white border border-line hover:border-[#A9A59B] rounded-xl overflow-hidden flex flex-col">
-        <span class="h-[184px] bg-[#EAE3DA] flex items-center justify-center text-photo"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></span>
-        <span class="p-4 flex flex-col gap-1"><span class="text-xs text-muted font-medium uppercase tracking-[0.04em]">Kursi</span><span class="font-medium leading-normal">Kursi Lipat Bambu</span><span class="font-semibold">Rp 395.000</span></span>
-      </a>
-      <a href="detail-produk.html" class="bg-white border border-line hover:border-[#A9A59B] rounded-xl overflow-hidden flex flex-col">
-        <span class="h-[184px] bg-[#E2E4E8] flex items-center justify-center text-photo"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></span>
-        <span class="p-4 flex flex-col gap-1"><span class="text-xs text-muted font-medium uppercase tracking-[0.04em]">Kursi</span><span class="font-medium leading-normal">Ottoman Pandan</span><span class="font-semibold">Rp 420.000</span></span>
-      </a>
-    </div>
-
-    <nav aria-label="Halaman" class="flex flex-wrap gap-2 justify-center pt-2 text-sm">
-      <a href="#" class="h-11 px-4 inline-flex items-center rounded-lg border border-field bg-white">Sebelumnya</a>
-      <a href="#" aria-current="page" class="min-w-11 h-11 inline-flex items-center justify-center rounded-lg bg-brand text-white font-medium">1</a>
-      <a href="#" class="min-w-11 h-11 inline-flex items-center justify-center rounded-lg border border-field bg-white">2</a>
-      <a href="#" class="h-11 px-4 inline-flex items-center rounded-lg border border-field bg-white">Berikutnya</a>
-    </nav>
-  </main>
+  </section>
 </div>
 
-<footer class="bg-white border-t border-line mt-8 p-6 text-center text-xs text-muted">© 2026 Katalogku · WhatsApp: [NOMOR WA]</footer>
-
+</main>
+<footer id="kontak" class="border-t border-line mt-24">
+  <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-10 py-14 grid gap-10 md:grid-cols-[1.3fr_1fr_1fr]">
+    <div class="flex flex-col gap-4 max-w-[34ch]">
+      <span class="font-semibold text-[18px] tracking-[0.32em] leading-none">GUTAMA</span>
+      <p class="text-body leading-relaxed">Kaus kaki, tali sepatu, sepatu, hijab, dan aksesoris. Semua pesanan dibalas admin lewat WhatsApp.</p>
+    </div>
+    <nav aria-label="Kategori di footer">
+      <p class="text-sm text-muted mb-1">Dari kepala sampai kaki</p>
+      <ul class="text-[15px]"><li><a href="katalog.html?kategori=hijab" class="inline-flex min-h-11 items-center hover:underline underline-offset-4">Hijab</a></li><li><a href="katalog.html?kategori=aksesoris" class="inline-flex min-h-11 items-center hover:underline underline-offset-4">Aksesoris</a></li><li><a href="katalog.html?kategori=kaus-kaki" class="inline-flex min-h-11 items-center hover:underline underline-offset-4">Kaus kaki</a></li><li><a href="katalog.html?kategori=tali-sepatu" class="inline-flex min-h-11 items-center hover:underline underline-offset-4">Tali sepatu</a></li><li><a href="katalog.html?kategori=sepatu" class="inline-flex min-h-11 items-center hover:underline underline-offset-4">Sepatu</a></li></ul>
+    </nav>
+    <div class="flex flex-col gap-1 text-[15px]">
+      <p class="text-sm text-muted mb-1">Kontak</p>
+      <p class="py-2">WhatsApp [NOMOR WA]</p>
+      <p class="py-2">Instagram [@AKUN]</p>
+      <p class="py-2">[ALAMAT TOKO]</p>
+      <a href="admin/login.html" class="inline-flex min-h-11 items-center text-muted hover:underline underline-offset-4">Masuk admin</a>
+    </div>
+  </div>
+  <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-10 py-5 border-t border-line text-sm text-muted flex flex-wrap justify-between gap-2">
+    <span>© 2026 Gutama</span>
+    <span>Foto produk sementara dari <a href="https://www.pexels.com" class="underline underline-offset-2 hover:no-underline">Pexels</a></span>
+  </div>
+</footer>
 </body>
 </html>

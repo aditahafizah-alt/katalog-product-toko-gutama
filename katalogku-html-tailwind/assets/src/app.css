@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-padding-top: 120px; -webkit-tap-highlight-color: transparent; }
+  ::selection { background: #18181B; color: #fff; }
+  :focus-visible { outline: 2px solid #18181B; outline-offset: 3px; }
+  /* Navbar transparan di atas foto gelap: garis fokus putih supaya tetap terlihat */
+  header[data-solid="false"] :focus-visible { outline-color: #fff; }
+  summary { list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  [hidden] { display: none !important; }
+
+  /* Semua kontrol yang bisa dipakai menampilkan kursor tangan */
+  a[href], button:not(:disabled), summary, select, label[for],
+  label:has(> input:not(:disabled)), [role="button"], [role="switch"] { cursor: pointer; }
+  button:disabled, input:disabled, label:has(> input:disabled) { cursor: not-allowed; }
+}
+
+@layer components {
+  /* Ikon hamburger berubah jadi silang saat menu terbuka */
+  details[open] .ikon-buka, details:not([open]) .ikon-tutup { display: none; }
+
+  /* Foto gagal dimuat: tampilkan keterangan, bukan kotak kosong */
+  [data-gagal] { display: flex; align-items: center; justify-content: center; padding: 1rem; text-align: center; }
+  [data-gagal]::after { content: attr(data-gagal); font-size: .875rem; color: #66625C; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: .01ms !important; animation: none !important; scroll-behavior: auto !important; }
+}

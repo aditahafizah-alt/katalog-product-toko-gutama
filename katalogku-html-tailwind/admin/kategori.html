@@ -3,238 +3,141 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kategori · Admin Katalogku</title>
+<title>Kategori · Admin Gutama</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-  tailwind.config = {
-    theme: { extend: {
-      fontFamily: { sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'] },
-      colors: {
-        ink: '#17191C', muted: '#5B6068', body: '#3F444B', line: '#E4E2DC', hair: '#EEF0EE', field: '#D5D2CA', panel: '#F3F4F2', head: '#FAFAF8', dash: '#A9A59B',
-        brand: { DEFAULT: '#1E6B55', dark: '#154D3D', soft: '#E3EFEA', underline: '#B5D3C7' }, danger: { DEFAULT: '#A3361F', line: '#F0CFC6' }
-      }
-    } }
-  }
-</script>
-<style>
-  :focus-visible { outline: 2px solid #1E6B55; outline-offset: 2px; }
-  summary::-webkit-details-marker { display: none; }
-</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.pexels.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/app.css">
+<script src="../assets/app.js" defer></script>
 </head>
-<body class="bg-panel font-sans text-ink antialiased">
-<div class="min-h-screen md:flex">
-
-  <aside class="hidden md:flex w-60 shrink-0 flex-col gap-6 bg-white border-r border-line p-4">
-    <div class="flex items-center gap-2 min-h-11">
-      <span aria-hidden="true" class="w-8 h-8 rounded-lg bg-brand text-white flex items-center justify-center font-semibold">K</span>
-      <span class="font-semibold text-lg">Katalogku</span>
-    </div>
-    <nav aria-label="Admin" class="flex flex-col gap-1 text-sm font-medium">
-      <a href="dashboard.html" class="h-11 px-3 flex items-center gap-3 rounded-lg text-body hover:bg-panel">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>Dashboard</a>
-      <a href="produk.html" class="h-11 px-3 flex items-center gap-3 rounded-lg text-body hover:bg-panel">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/></svg>Produk</a>
-      <a href="kategori.html" aria-current="page" class="h-11 px-3 flex items-center gap-3 rounded-lg bg-brand-soft text-brand-dark">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h7l2 2h9v10H3z"/></svg>Kategori</a>
-      <a href="#" class="h-11 px-3 flex items-center gap-3 rounded-lg text-body hover:bg-panel">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>Pengaturan</a>
-    </nav>
-    <div class="mt-auto flex flex-col gap-1 text-sm font-medium border-t border-line pt-4">
-      <a href="../index.html" class="h-11 px-3 flex items-center text-body hover:text-brand">Lihat website ↗</a>
-      <a href="login.html" class="h-11 px-3 flex items-center text-danger">Keluar</a>
+<body class="bg-paper font-sans text-ink antialiased">
+<a href="#isi" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 bg-white px-4 py-3 rounded-md font-medium">Langsung ke isi</a>
+<div class="min-h-screen lg:flex">
+  <aside class="hidden lg:flex w-56 shrink-0 sticky top-0 h-screen flex-col gap-8 bg-white border-r border-line px-4 py-6">
+    <p class="px-3"><span class="font-semibold text-[18px] tracking-[0.32em] leading-none">GUTAMA</span><span class="block text-sm text-muted mt-2">Admin</span></p>
+    <nav aria-label="Admin" class="flex flex-col gap-1 text-[15px]"><a href="dashboard.html" class="min-h-11 px-3 flex items-center rounded-md hover:bg-paper active:bg-line">Ringkasan</a><a href="produk.html" class="min-h-11 px-3 flex items-center rounded-md hover:bg-paper active:bg-line">Produk</a><a href="kategori.html" aria-current="page" class="min-h-11 px-3 flex items-center rounded-md bg-ink text-white">Kategori</a></nav>
+    <div class="mt-auto flex flex-col gap-1 text-[15px]">
+      <a href="../index.html" class="min-h-11 px-3 flex items-center gap-2 rounded-md hover:bg-paper"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Lihat website</a>
+      <a href="login.html" class="min-h-11 px-3 flex items-center gap-2 rounded-md hover:bg-paper"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 16l-4-4 4-4M6 12h10"/></svg>Keluar</a>
     </div>
   </aside>
-
-  <div class="md:hidden bg-white border-b border-line px-4 py-2 flex items-center gap-2">
-    <span aria-hidden="true" class="w-8 h-8 rounded-lg bg-brand text-white flex items-center justify-center font-semibold">K</span>
-    <span class="font-semibold text-lg">Katalogku</span>
-    <details class="ml-auto relative">
-      <summary class="list-none h-11 px-4 flex items-center border border-field rounded-lg text-sm font-medium cursor-pointer">Buka menu</summary>
-      <nav aria-label="Admin (seluler)" class="absolute right-0 mt-2 w-60 bg-white border border-line rounded-lg p-2 flex flex-col z-20 text-sm font-medium">
-        <a href="dashboard.html" class="h-11 px-3 flex items-center rounded-md hover:bg-panel">Dashboard</a>
-        <a href="produk.html" class="h-11 px-3 flex items-center rounded-md hover:bg-panel">Produk</a>
-        <a href="kategori.html" aria-current="page" class="h-11 px-3 flex items-center rounded-md text-brand-dark bg-brand-soft">Kategori</a>
-        <a href="#" class="h-11 px-3 flex items-center rounded-md hover:bg-panel">Pengaturan</a>
-        <a href="../index.html" class="h-11 px-3 flex items-center rounded-md hover:bg-panel">Lihat website ↗</a>
-        <a href="login.html" class="h-11 px-3 flex items-center rounded-md text-danger">Keluar</a>
-      </nav>
-    </details>
-  </div>
-
-  <main class="flex-1 min-w-0 p-6 md:p-8 flex flex-col gap-6">
-    <div class="flex flex-wrap gap-4 items-center justify-between">
-      <div class="flex flex-col gap-1">
-        <h1 class="text-[32px] leading-tight font-semibold">Kategori</h1>
-        <p class="leading-normal text-muted">Atur pengelompokan produk dan urutan tampilnya di website.</p>
-      </div>
-      <a href="#tambah-kategori" class="h-11 px-4 inline-flex items-center rounded-lg bg-brand text-white text-sm font-medium hover:bg-brand-dark">+ Tambah kategori</a>
+  <header class="lg:hidden sticky top-0 z-30 bg-white border-b border-line">
+    <div class="px-4 h-16 flex items-center gap-3">
+      <span class="font-semibold text-[18px] tracking-[0.32em] leading-none">GUTAMA</span><span class="text-sm text-muted">Admin</span>
+      <details class="ml-auto">
+        <summary class="h-11 px-3 inline-flex items-center gap-2 rounded-md border border-field hover:bg-paper"><span class="ikon-buka"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span><span class="ikon-tutup"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span>Menu</summary>
+        <nav aria-label="Admin (seluler)" class="absolute left-0 right-0 top-full bg-white border-b border-line p-3 flex flex-col gap-1 text-[16px] shadow-[0_12px_24px_-12px_rgba(24,24,27,.25)]">
+          <a href="dashboard.html" class="min-h-12 px-3 flex items-center rounded-md hover:bg-paper">Ringkasan</a><a href="produk.html" class="min-h-12 px-3 flex items-center rounded-md hover:bg-paper">Produk</a><a href="kategori.html" aria-current="page" class="min-h-12 px-3 flex items-center rounded-md bg-paper font-medium">Kategori</a>
+          <a href="../index.html" class="min-h-12 px-3 flex items-center gap-2 rounded-md hover:bg-paper border-t border-line mt-1"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Lihat website</a>
+          <a href="login.html" class="min-h-12 px-3 flex items-center gap-2 rounded-md hover:bg-paper"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 16l-4-4 4-4M6 12h10"/></svg>Keluar</a>
+        </nav>
+      </details>
     </div>
-
-    <section aria-label="Daftar kategori" class="bg-white border border-line rounded-xl">
-      <div class="p-4 border-b border-hair">
-        <form role="search" action="kategori.html" class="max-w-[400px] flex items-center gap-2 border border-field rounded-lg pl-3 pr-0.5 h-12 focus-within:ring-2 focus-within:ring-brand">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5B6068" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-          <input aria-label="Cari kategori" type="search" name="q" placeholder="Anyaman" class="flex-1 min-w-0 border-0 text-sm focus:outline-none">
-          <button type="submit" class="h-11 px-4 rounded-md bg-ink text-white text-sm font-medium">Cari</button>
-        </form>
-      </div>
-
-      <div class="overflow-x-auto">
-        <table class="w-full min-w-[600px] border-collapse text-sm leading-normal">
-          <thead>
-            <tr class="text-left text-xs uppercase tracking-[0.04em] text-muted bg-head">
-              <th aria-sort="ascending" class="px-4 py-3 font-medium w-24 text-ink">Urutan ↑</th>
-              <th class="px-2 py-3 font-medium">Nama</th>
-              <th class="px-2 py-3 font-medium">Slug</th>
-              <th class="px-2 py-3 font-medium">Produk</th>
-              <th class="px-4 py-3 font-medium text-right">Aksi</th>
-            </tr>
-          </thead>
-          <tbody>
-            <!-- Baris kategori: ulangi <tr> ini. Tombol edit/hapus di backend mengarah ke panel/dialog berisi data baris tersebut. -->
-            <tr class="border-t border-hair">
-              <td class="px-4 py-1"><span class="flex items-center gap-1"><button type="button" aria-label="Ubah urutan Kursi" class="group relative w-11 h-11 text-muted cursor-grab">⋮⋮<span role="tooltip" class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Seret untuk urutkan</span></button>1</span></td>
-              <td class="p-2"><a href="#edit-kategori" class="inline-flex items-center min-h-11 font-medium text-brand-dark underline decoration-brand-underline underline-offset-4">Kursi</a></td>
-              <td class="p-2 font-mono text-muted">/kursi</td>
-              <td class="p-2">24</td>
-              <td class="px-4 py-2"><div class="flex gap-2 justify-end">
-                <a href="#edit-kategori" aria-label="Edit kategori Kursi" class="group relative w-11 h-11 border border-field bg-white rounded-lg flex items-center justify-center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/></svg><span role="tooltip" class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Edit kategori</span></a>
-                <a href="#hapus-kategori" aria-label="Hapus kategori Kursi" class="group relative w-11 h-11 border border-danger-line bg-white rounded-lg flex items-center justify-center text-danger"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg><span role="tooltip" class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Hapus kategori</span></a>
-              </div></td>
-            </tr>
-            <tr class="border-t border-hair">
-              <td class="px-4 py-1"><span class="flex items-center gap-1"><button type="button" aria-label="Ubah urutan Meja" class="group relative w-11 h-11 text-muted cursor-grab">⋮⋮<span role="tooltip" class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Seret untuk urutkan</span></button>2</span></td>
-              <td class="p-2"><a href="#edit-kategori" class="inline-flex items-center min-h-11 font-medium text-brand-dark underline decoration-brand-underline underline-offset-4">Meja</a></td>
-              <td class="p-2 font-mono text-muted">/meja</td>
-              <td class="p-2">18</td>
-              <td class="px-4 py-2"><div class="flex gap-2 justify-end">
-                <a href="#edit-kategori" aria-label="Edit kategori Meja" class="group relative w-11 h-11 border border-field bg-white rounded-lg flex items-center justify-center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/></svg><span role="tooltip" class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Edit kategori</span></a>
-                <a href="#hapus-kategori" aria-label="Hapus kategori Meja" class="group relative w-11 h-11 border border-danger-line bg-white rounded-lg flex items-center justify-center text-danger"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg><span role="tooltip" class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Hapus kategori</span></a>
-              </div></td>
-            </tr>
-            <tr class="border-t border-hair">
-              <td class="px-4 py-1"><span class="flex items-center gap-1"><button type="button" aria-label="Ubah urutan Lampu" class="group relative w-11 h-11 text-muted cursor-grab">⋮⋮<span role="tooltip" class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Seret untuk urutkan</span></button>3</span></td>
-              <td class="p-2"><a href="#edit-kategori" class="inline-flex items-center min-h-11 font-medium text-brand-dark underline decoration-brand-underline underline-offset-4">Lampu</a></td>
-              <td class="p-2 font-mono text-muted">/lampu</td>
-              <td class="p-2">12</td>
-              <td class="px-4 py-2"><div class="flex gap-2 justify-end">
-                <a href="#edit-kategori" aria-label="Edit kategori Lampu" class="group relative w-11 h-11 border border-field bg-white rounded-lg flex items-center justify-center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/></svg><span role="tooltip" class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Edit kategori</span></a>
-                <a href="#hapus-kategori" aria-label="Hapus kategori Lampu" class="group relative w-11 h-11 border border-danger-line bg-white rounded-lg flex items-center justify-center text-danger"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg><span role="tooltip" class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Hapus kategori</span></a>
-              </div></td>
-            </tr>
-            <tr class="border-t border-hair">
-              <td class="px-4 py-1"><span class="flex items-center gap-1"><button type="button" aria-label="Ubah urutan Rak &amp; lemari" class="group relative w-11 h-11 text-muted cursor-grab">⋮⋮<span role="tooltip" class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Seret untuk urutkan</span></button>4</span></td>
-              <td class="p-2"><a href="#edit-kategori" class="inline-flex items-center min-h-11 font-medium text-brand-dark underline decoration-brand-underline underline-offset-4">Rak &amp; lemari</a></td>
-              <td class="p-2 font-mono text-muted">/rak-lemari</td>
-              <td class="p-2">15</td>
-              <td class="px-4 py-2"><div class="flex gap-2 justify-end">
-                <a href="#edit-kategori" aria-label="Edit kategori Rak &amp; lemari" class="group relative w-11 h-11 border border-field bg-white rounded-lg flex items-center justify-center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/></svg><span role="tooltip" class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Edit kategori</span></a>
-                <a href="#hapus-kategori" aria-label="Hapus kategori Rak &amp; lemari" class="group relative w-11 h-11 border border-danger-line bg-white rounded-lg flex items-center justify-center text-danger"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg><span role="tooltip" class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Hapus kategori</span></a>
-              </div></td>
-            </tr>
-            <tr class="border-t border-hair">
-              <td class="px-4 py-1"><span class="flex items-center gap-1"><button type="button" aria-label="Ubah urutan Dekorasi" class="group relative w-11 h-11 text-muted cursor-grab">⋮⋮<span role="tooltip" class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Seret untuk urutkan</span></button>5</span></td>
-              <td class="p-2"><a href="#edit-kategori" class="inline-flex items-center min-h-11 font-medium text-brand-dark underline decoration-brand-underline underline-offset-4">Dekorasi</a></td>
-              <td class="p-2 font-mono text-muted">/dekorasi</td>
-              <td class="p-2">31</td>
-              <td class="px-4 py-2"><div class="flex gap-2 justify-end">
-                <a href="#edit-kategori" aria-label="Edit kategori Dekorasi" class="group relative w-11 h-11 border border-field bg-white rounded-lg flex items-center justify-center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/></svg><span role="tooltip" class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Edit kategori</span></a>
-                <a href="#hapus-kategori" aria-label="Hapus kategori Dekorasi" class="group relative w-11 h-11 border border-danger-line bg-white rounded-lg flex items-center justify-center text-danger"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg><span role="tooltip" class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Hapus kategori</span></a>
-              </div></td>
-            </tr>
-            <tr class="border-t border-hair">
-              <td class="px-4 py-1"><span class="flex items-center gap-1"><button type="button" aria-label="Ubah urutan Anyaman" class="group relative w-11 h-11 text-muted cursor-grab">⋮⋮<span role="tooltip" class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Seret untuk urutkan</span></button>6</span></td>
-              <td class="p-2"><a href="#edit-kategori" class="inline-flex items-center min-h-11 font-medium text-brand-dark underline decoration-brand-underline underline-offset-4">Anyaman</a></td>
-              <td class="p-2 font-mono text-muted">/anyaman</td>
-              <td class="p-2">20</td>
-              <td class="px-4 py-2"><div class="flex gap-2 justify-end">
-                <a href="#edit-kategori" aria-label="Edit kategori Anyaman" class="group relative w-11 h-11 border border-field bg-white rounded-lg flex items-center justify-center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/></svg><span role="tooltip" class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Edit kategori</span></a>
-                <a href="#hapus-kategori" aria-label="Hapus kategori Anyaman" class="group relative w-11 h-11 border border-danger-line bg-white rounded-lg flex items-center justify-center text-danger"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg><span role="tooltip" class="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Hapus kategori</span></a>
-              </div></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <nav aria-label="Halaman" class="p-4 border-t border-hair flex flex-wrap gap-4 justify-between items-center text-sm text-muted">
-        <span>Menampilkan 1–6 dari 6 · Seret ⋮⋮ untuk mengubah urutan di website</span>
-        <div class="flex gap-2">
-          <span aria-disabled="true" class="h-11 px-4 inline-flex items-center border border-line rounded-lg text-[#6B7078]">Sebelumnya</span>
-          <span aria-current="page" class="min-w-11 h-11 inline-flex items-center justify-center rounded-lg bg-brand text-white font-medium">1</span>
-          <span aria-disabled="true" class="h-11 px-4 inline-flex items-center border border-line rounded-lg text-[#6B7078]">Berikutnya</span>
-        </div>
-      </nav>
-    </section>
+  </header>
+  <main id="isi" class="flex-1 min-w-0">
+    <div class="max-w-[880px] px-4 sm:px-8 py-8 flex flex-col gap-6">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div class="flex flex-col gap-1"><h1 class="text-[30px] sm:text-[36px] font-medium leading-tight tracking-[-0.01em]">Kategori</h1><p class="text-body">Urutan di sini sama dengan urutan di website: dari kepala sampai kaki.</p></div>
+      <div class="flex flex-wrap gap-2"><a href="#tambah-kategori" class="h-11 px-4 inline-flex items-center gap-2 rounded-md text-[15px] font-medium transition-colors bg-ink text-white hover:bg-bata active:bg-bata-dark"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Tambah kategori</a></div>
+    </div>
+    <ul class="bg-white border border-line rounded-lg">
+      <li class="grid grid-cols-[2rem_56px_1fr_auto] items-center gap-4 px-4 sm:px-5 py-3 border-t border-line first:border-0">
+        <span class="text-muted">1.</span>
+        <span class="relative block w-14 h-14 shrink-0 bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/322920/pexels-photo-322920.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=120" alt="" width="44" height="44" class="absolute inset-0 w-full h-full object-cover" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="min-w-0"><span class="block text-[17px]">Hijab</span><span class="block text-sm text-muted">4 produk · /hijab</span></span>
+        <span class="flex gap-1">
+          <a href="#edit-kategori" data-edit-kategori='{"nama": "Hijab", "slug": "hijab", "desk": "Hijab segi empat, pashmina, dan hijab instan."}' class="min-h-11 px-3 inline-flex items-center gap-1.5 rounded-md hover:bg-paper"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/></svg>Edit<span class="sr-only"> Hijab</span></a>
+          <a href="#hapus-kategori" data-hapus="Hijab" data-info="4 produk di kategori ini akan menjadi tanpa kategori. Produknya tidak ikut terhapus." class="min-h-11 px-3 inline-flex items-center gap-1.5 rounded-md text-danger hover:bg-danger-soft"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>Hapus<span class="sr-only"> Hijab</span></a>
+        </span>
+      </li>
+      <li class="grid grid-cols-[2rem_56px_1fr_auto] items-center gap-4 px-4 sm:px-5 py-3 border-t border-line first:border-0">
+        <span class="text-muted">2.</span>
+        <span class="relative block w-14 h-14 shrink-0 bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/4532678/pexels-photo-4532678.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=120" alt="" width="44" height="44" class="absolute inset-0 w-full h-full object-cover" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="min-w-0"><span class="block text-[17px]">Aksesoris</span><span class="block text-sm text-muted">2 produk · /aksesoris</span></span>
+        <span class="flex gap-1">
+          <a href="#edit-kategori" data-edit-kategori='{"nama": "Aksesoris", "slug": "aksesoris", "desk": "Bros dan kupluk."}' class="min-h-11 px-3 inline-flex items-center gap-1.5 rounded-md hover:bg-paper"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/></svg>Edit<span class="sr-only"> Aksesoris</span></a>
+          <a href="#hapus-kategori" data-hapus="Aksesoris" data-info="2 produk di kategori ini akan menjadi tanpa kategori. Produknya tidak ikut terhapus." class="min-h-11 px-3 inline-flex items-center gap-1.5 rounded-md text-danger hover:bg-danger-soft"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>Hapus<span class="sr-only"> Aksesoris</span></a>
+        </span>
+      </li>
+      <li class="grid grid-cols-[2rem_56px_1fr_auto] items-center gap-4 px-4 sm:px-5 py-3 border-t border-line first:border-0">
+        <span class="text-muted">3.</span>
+        <span class="relative block w-14 h-14 shrink-0 bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/7760809/pexels-photo-7760809.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=120" alt="" width="44" height="44" class="absolute inset-0 w-full h-full object-cover" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="min-w-0"><span class="block text-[17px]">Kaus kaki</span><span class="block text-sm text-muted">6 produk · /kaus-kaki</span></span>
+        <span class="flex gap-1">
+          <a href="#edit-kategori" data-edit-kategori='{"nama": "Kaus kaki", "slug": "kaus-kaki", "desk": "Kaus kaki crew, ankle, dan paket."}' class="min-h-11 px-3 inline-flex items-center gap-1.5 rounded-md hover:bg-paper"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/></svg>Edit<span class="sr-only"> Kaus kaki</span></a>
+          <a href="#hapus-kategori" data-hapus="Kaus kaki" data-info="6 produk di kategori ini akan menjadi tanpa kategori. Produknya tidak ikut terhapus." class="min-h-11 px-3 inline-flex items-center gap-1.5 rounded-md text-danger hover:bg-danger-soft"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>Hapus<span class="sr-only"> Kaus kaki</span></a>
+        </span>
+      </li>
+      <li class="grid grid-cols-[2rem_56px_1fr_auto] items-center gap-4 px-4 sm:px-5 py-3 border-t border-line first:border-0">
+        <span class="text-muted">4.</span>
+        <span class="relative block w-14 h-14 shrink-0 bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/8813317/pexels-photo-8813317.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=120" alt="" width="44" height="44" class="absolute inset-0 w-full h-full object-cover" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="min-w-0"><span class="block text-[17px]">Tali sepatu</span><span class="block text-sm text-muted">3 produk · /tali-sepatu</span></span>
+        <span class="flex gap-1">
+          <a href="#edit-kategori" data-edit-kategori='{"nama": "Tali sepatu", "slug": "tali-sepatu", "desk": "Tali pipih, bulat, dan waxed."}' class="min-h-11 px-3 inline-flex items-center gap-1.5 rounded-md hover:bg-paper"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/></svg>Edit<span class="sr-only"> Tali sepatu</span></a>
+          <a href="#hapus-kategori" data-hapus="Tali sepatu" data-info="3 produk di kategori ini akan menjadi tanpa kategori. Produknya tidak ikut terhapus." class="min-h-11 px-3 inline-flex items-center gap-1.5 rounded-md text-danger hover:bg-danger-soft"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>Hapus<span class="sr-only"> Tali sepatu</span></a>
+        </span>
+      </li>
+      <li class="grid grid-cols-[2rem_56px_1fr_auto] items-center gap-4 px-4 sm:px-5 py-3 border-t border-line first:border-0">
+        <span class="text-muted">5.</span>
+        <span class="relative block w-14 h-14 shrink-0 bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=120" alt="" width="44" height="44" class="absolute inset-0 w-full h-full object-cover" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+        <span class="min-w-0"><span class="block text-[17px]">Sepatu</span><span class="block text-sm text-muted">3 produk · /sepatu</span></span>
+        <span class="flex gap-1">
+          <a href="#edit-kategori" data-edit-kategori='{"nama": "Sepatu", "slug": "sepatu", "desk": "Sneakers, slip-on, dan sepatu lari."}' class="min-h-11 px-3 inline-flex items-center gap-1.5 rounded-md hover:bg-paper"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/></svg>Edit<span class="sr-only"> Sepatu</span></a>
+          <a href="#hapus-kategori" data-hapus="Sepatu" data-info="3 produk di kategori ini akan menjadi tanpa kategori. Produknya tidak ikut terhapus." class="min-h-11 px-3 inline-flex items-center gap-1.5 rounded-md text-danger hover:bg-danger-soft"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>Hapus<span class="sr-only"> Sepatu</span></a>
+        </span>
+      </li>
+    </ul>
+    </div>
   </main>
 </div>
-
-<!-- Slide-over TAMBAH kategori: tampil saat URL berakhiran #tambah-kategori (CSS :target) -->
-<div id="tambah-kategori" class="hidden target:flex fixed inset-0 z-40 justify-end">
-  <a href="#" aria-label="Tutup panel" class="absolute inset-0 bg-[rgba(23,25,28,0.5)]"></a>
-  <form action="kategori.html" method="post" enctype="multipart/form-data" role="dialog" aria-modal="true" aria-labelledby="tambah-judul" class="relative w-[400px] max-w-full h-full bg-white border-l border-line flex flex-col">
-    <div class="p-6 border-b border-hair flex justify-between items-center gap-4">
-      <h2 id="tambah-judul" class="text-xl leading-tight font-semibold">Tambah kategori</h2>
-      <a href="#" aria-label="Tutup panel" class="group relative w-11 h-11 flex items-center justify-center text-lg text-muted">✕<span role="tooltip" class="pointer-events-none absolute top-full right-0 mt-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Tutup panel</span></a>
+<div id="tambah-kategori" class="dialog hidden target:flex fixed inset-0 z-40 justify-end">
+  <a href="#" data-tutup class="absolute inset-0 bg-ink/40" aria-label="Tutup panel"></a>
+  <form action="kategori.html" method="post" enctype="multipart/form-data" role="dialog" aria-modal="true" aria-labelledby="tambah-judul" class="relative w-[420px] max-w-full h-full bg-white flex flex-col">
+    <div class="px-6 h-16 border-b border-line flex justify-between items-center gap-4">
+      <h2 id="tambah-judul" class="text-xl font-medium">Tambah kategori</h2>
+      <a href="#" data-tutup class="w-11 h-11 rounded-md flex items-center justify-center hover:bg-paper" aria-label="Tutup panel"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
     </div>
-    <div class="p-6 flex flex-col gap-6 flex-1 overflow-y-auto">
-      <div class="flex flex-col gap-2"><label for="t-nama" class="text-sm font-medium">Nama kategori *</label>
-        <input id="t-nama" name="nama" required placeholder="Tekstil" class="h-11 w-full border border-field rounded-lg px-3 text-base focus:outline-none focus:ring-2 focus:ring-brand [&:user-invalid]:border-danger"></div>
-      <div class="flex flex-col gap-2"><label for="t-slug" class="text-sm font-medium">Slug URL *</label>
-        <input id="t-slug" name="slug" required placeholder="tekstil" aria-describedby="t-slug-help" class="h-11 w-full border border-field rounded-lg px-3 text-base focus:outline-none focus:ring-2 focus:ring-brand">
-        <span id="t-slug-help" class="text-xs leading-snug text-muted">Muncul di alamat halaman kategori.</span></div>
-      <div class="flex flex-col gap-2"><label for="t-desk" class="text-sm font-medium">Deskripsi singkat (opsional)</label>
-        <textarea id="t-desk" name="deskripsi" rows="3" aria-describedby="t-desk-help" class="w-full border border-field rounded-lg p-3 text-base leading-normal resize-y focus:outline-none focus:ring-2 focus:ring-brand"></textarea>
-        <span id="t-desk-help" class="text-xs leading-snug text-muted">Tampil di bagian atas halaman kategori.</span></div>
-      <div class="flex flex-col gap-2"><span class="text-sm font-medium">Gambar kategori (opsional)</span>
-        <label class="h-24 border-2 border-dashed border-dash bg-white rounded-lg flex items-center justify-center text-sm font-medium cursor-pointer focus-within:ring-2 focus-within:ring-brand">Unggah gambar<input type="file" name="gambar" accept="image/*" class="sr-only"></label></div>
+    <div class="p-6 flex flex-col gap-5 flex-1 overflow-y-auto">
+      <div class="flex flex-col gap-2"><label for="tambah-nama" class="text-[15px]">Nama kategori</label><input id="tambah-nama" name="nama" required value="" class="h-11 w-full rounded-md border border-field bg-white px-3 text-base focus:outline-none focus:border-ink focus:ring-1 focus:ring-ink [&:user-invalid]:border-danger"></div>
+      <div class="flex flex-col gap-2"><label for="tambah-slug" class="text-[15px]">Alamat halaman</label><input id="tambah-slug" name="slug" required value="" aria-describedby="tambah-slug-bantu" class="h-11 w-full rounded-md border border-field bg-white px-3 text-base focus:outline-none focus:border-ink focus:ring-1 focus:ring-ink"><span id="tambah-slug-bantu" class="text-sm text-muted">Huruf kecil dan tanda hubung, contoh: kaus-kaki</span></div>
+      <div class="flex flex-col gap-2"><label for="tambah-desk" class="text-[15px]">Deskripsi singkat (opsional)</label><textarea id="tambah-desk" name="deskripsi" rows="3" class="w-full rounded-md border border-field p-3 text-base focus:outline-none focus:border-ink focus:ring-1 focus:ring-ink"></textarea></div>
+      <div class="flex flex-col gap-2"><label for="tambah-gambar" class="text-[15px]">Foto kategori (opsional)</label><input id="tambah-gambar" type="file" name="gambar" accept="image/jpeg,image/png" class="text-[15px] file:mr-3 file:h-11 file:px-4 file:rounded-md file:border file:border-field file:bg-white file:text-[15px] hover:file:bg-paper"><span class="text-sm text-muted">JPG atau PNG, maksimal 2 MB</span></div>
     </div>
-    <div class="px-6 py-4 border-t border-hair flex gap-2 justify-end">
-      <a href="#" class="h-11 px-4 inline-flex items-center border border-field bg-white rounded-lg text-sm font-medium">Batal</a>
-      <button type="submit" class="h-11 px-4 rounded-lg bg-brand text-white text-sm font-medium hover:bg-brand-dark">Simpan kategori</button>
+    <div class="px-6 py-4 border-t border-line flex gap-2 justify-end">
+      <a href="#" data-tutup class="h-11 px-4 inline-flex items-center gap-2 rounded-md text-[15px] font-medium transition-colors border border-field bg-white hover:bg-paper active:bg-line">Batal</a>
+      <button type="submit" class="h-11 px-4 inline-flex items-center gap-2 rounded-md text-[15px] font-medium transition-colors bg-ink text-white hover:bg-bata active:bg-bata-dark">Simpan kategori</button>
     </div>
   </form>
 </div>
-
-<!-- Slide-over EDIT kategori (contoh terisi data "Kursi") -->
-<div id="edit-kategori" class="hidden target:flex fixed inset-0 z-40 justify-end">
-  <a href="#" aria-label="Tutup panel" class="absolute inset-0 bg-[rgba(23,25,28,0.5)]"></a>
-  <form action="kategori.html" method="post" enctype="multipart/form-data" role="dialog" aria-modal="true" aria-labelledby="edit-judul" class="relative w-[400px] max-w-full h-full bg-white border-l border-line flex flex-col">
-    <div class="p-6 border-b border-hair flex justify-between items-center gap-4">
-      <h2 id="edit-judul" class="text-xl leading-tight font-semibold">Edit kategori “Kursi”</h2>
-      <a href="#" aria-label="Tutup panel" class="group relative w-11 h-11 flex items-center justify-center text-lg text-muted">✕<span role="tooltip" class="pointer-events-none absolute top-full right-0 mt-2 whitespace-nowrap rounded bg-ink px-2 py-1 text-xs font-medium text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100">Tutup panel</span></a>
+<div id="edit-kategori" class="dialog hidden target:flex fixed inset-0 z-40 justify-end">
+  <a href="#" data-tutup class="absolute inset-0 bg-ink/40" aria-label="Tutup panel"></a>
+  <form action="kategori.html" method="post" enctype="multipart/form-data" role="dialog" aria-modal="true" aria-labelledby="edit-judul" class="relative w-[420px] max-w-full h-full bg-white flex flex-col">
+    <div class="px-6 h-16 border-b border-line flex justify-between items-center gap-4">
+      <h2 id="edit-judul" class="text-xl font-medium">Edit kategori</h2>
+      <a href="#" data-tutup class="w-11 h-11 rounded-md flex items-center justify-center hover:bg-paper" aria-label="Tutup panel"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
     </div>
-    <div class="p-6 flex flex-col gap-6 flex-1 overflow-y-auto">
-      <div class="flex flex-col gap-2"><label for="e-nama" class="text-sm font-medium">Nama kategori *</label>
-        <input id="e-nama" name="nama" required value="Kursi" class="h-11 w-full border border-field rounded-lg px-3 text-base focus:outline-none focus:ring-2 focus:ring-brand [&:user-invalid]:border-danger"></div>
-      <div class="flex flex-col gap-2"><label for="e-slug" class="text-sm font-medium">Slug URL *</label>
-        <input id="e-slug" name="slug" required value="kursi" aria-describedby="e-slug-help" class="h-11 w-full border border-field rounded-lg px-3 text-base focus:outline-none focus:ring-2 focus:ring-brand">
-        <span id="e-slug-help" class="text-xs leading-snug text-muted">Muncul di alamat halaman kategori.</span></div>
-      <div class="flex flex-col gap-2"><label for="e-desk" class="text-sm font-medium">Deskripsi singkat (opsional)</label>
-        <textarea id="e-desk" name="deskripsi" rows="3" aria-describedby="e-desk-help" class="w-full border border-field rounded-lg p-3 text-base leading-normal resize-y focus:outline-none focus:ring-2 focus:ring-brand"></textarea>
-        <span id="e-desk-help" class="text-xs leading-snug text-muted">Tampil di bagian atas halaman kategori.</span></div>
-      <div class="flex flex-col gap-2"><span class="text-sm font-medium">Gambar kategori (opsional)</span>
-        <label class="h-24 border-2 border-dashed border-dash bg-white rounded-lg flex items-center justify-center text-sm font-medium cursor-pointer focus-within:ring-2 focus-within:ring-brand">Unggah gambar<input type="file" name="gambar" accept="image/*" class="sr-only"></label></div>
+    <div class="p-6 flex flex-col gap-5 flex-1 overflow-y-auto">
+      <div class="flex flex-col gap-2"><label for="edit-nama" class="text-[15px]">Nama kategori</label><input id="edit-nama" name="nama" required value="Hijab" class="h-11 w-full rounded-md border border-field bg-white px-3 text-base focus:outline-none focus:border-ink focus:ring-1 focus:ring-ink [&:user-invalid]:border-danger"></div>
+      <div class="flex flex-col gap-2"><label for="edit-slug" class="text-[15px]">Alamat halaman</label><input id="edit-slug" name="slug" required value="hijab" aria-describedby="edit-slug-bantu" class="h-11 w-full rounded-md border border-field bg-white px-3 text-base focus:outline-none focus:border-ink focus:ring-1 focus:ring-ink"><span id="edit-slug-bantu" class="text-sm text-muted">Huruf kecil dan tanda hubung, contoh: kaus-kaki</span></div>
+      <div class="flex flex-col gap-2"><label for="edit-desk" class="text-[15px]">Deskripsi singkat (opsional)</label><textarea id="edit-desk" name="deskripsi" rows="3" class="w-full rounded-md border border-field p-3 text-base focus:outline-none focus:border-ink focus:ring-1 focus:ring-ink">Hijab segi empat, pashmina, dan hijab instan.</textarea></div>
+      <div class="flex flex-col gap-2"><label for="edit-gambar" class="text-[15px]">Foto kategori (opsional)</label><input id="edit-gambar" type="file" name="gambar" accept="image/jpeg,image/png" class="text-[15px] file:mr-3 file:h-11 file:px-4 file:rounded-md file:border file:border-field file:bg-white file:text-[15px] hover:file:bg-paper"><span class="text-sm text-muted">JPG atau PNG, maksimal 2 MB</span></div>
     </div>
-    <div class="px-6 py-4 border-t border-hair flex gap-2 justify-end">
-      <a href="#" class="h-11 px-4 inline-flex items-center border border-field bg-white rounded-lg text-sm font-medium">Batal</a>
-      <button type="submit" class="h-11 px-4 rounded-lg bg-brand text-white text-sm font-medium hover:bg-brand-dark">Simpan kategori</button>
+    <div class="px-6 py-4 border-t border-line flex gap-2 justify-end">
+      <a href="#" data-tutup class="h-11 px-4 inline-flex items-center gap-2 rounded-md text-[15px] font-medium transition-colors border border-field bg-white hover:bg-paper active:bg-line">Batal</a>
+      <button type="submit" class="h-11 px-4 inline-flex items-center gap-2 rounded-md text-[15px] font-medium transition-colors bg-ink text-white hover:bg-bata active:bg-bata-dark">Simpan kategori</button>
     </div>
   </form>
 </div>
-
-<!-- Dialog konfirmasi hapus kategori (contoh "Kursi") -->
-<div id="hapus-kategori" class="hidden target:flex fixed inset-0 z-50 bg-[rgba(23,25,28,0.6)] items-start justify-center pt-48 px-4">
-  <div role="alertdialog" aria-modal="true" aria-labelledby="hk-judul" aria-describedby="hk-desc" class="w-full max-w-[440px] bg-white border border-line rounded-xl p-6 flex flex-col gap-4">
-    <h2 id="hk-judul" class="text-xl leading-tight font-semibold">Hapus kategori “Kursi”?</h2>
-    <p id="hk-desc" class="text-sm leading-relaxed text-body">24 produk di kategori ini akan menjadi tanpa kategori. Produknya sendiri tidak ikut terhapus.</p>
+<div id="hapus-kategori" class="dialog hidden target:flex fixed inset-0 z-50 bg-ink/50 items-start justify-center pt-32 px-4">
+  <div role="alertdialog" aria-modal="true" aria-labelledby="hapus-kategori-judul" aria-describedby="hapus-kategori-info" class="w-full max-w-[440px] bg-white rounded-lg p-6 flex flex-col gap-4">
+    <h2 id="hapus-kategori-judul" class="text-xl font-medium">Hapus “<span data-judul>kategori ini</span>”?</h2>
+    <p id="hapus-kategori-info" data-info class="text-[15px] leading-relaxed text-body">Produk di kategori ini akan menjadi tanpa kategori. Produknya tidak ikut terhapus.</p>
     <form action="kategori.html" method="post" class="flex flex-wrap gap-2 justify-end mt-2">
-      <a href="#" class="h-11 px-4 inline-flex items-center border border-field bg-white rounded-lg text-sm font-medium">Batal</a>
-      <button type="submit" class="h-11 px-4 rounded-lg bg-danger text-white text-sm font-medium">Hapus kategori</button>
+      <a href="#" data-tutup class="h-11 px-4 inline-flex items-center gap-2 rounded-md text-[15px] font-medium transition-colors border border-field bg-white hover:bg-paper active:bg-line">Batal</a>
+      <button type="submit" class="h-11 px-4 inline-flex items-center gap-2 rounded-md text-[15px] font-medium transition-colors bg-danger text-white hover:bg-[#8F1E18]">Hapus kategori</button>
     </form>
   </div>
 </div>
-
 </body>
 </html>
