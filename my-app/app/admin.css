@@ -1,0 +1,61 @@
+/* Tema halaman admin: menu biru tua, aksen ungu, kartu putih di latar kebiruan.
+   Nama tokennya mengikuti komponen di src/components/ui. Warna toko (globals.css) diganti hanya di dalam .admin,
+   jadi halaman untuk pembeli tidak ikut berubah. */
+@theme {
+  --color-ungu-lembut: #ece8ff;
+  --color-latar: #f6f7fe;
+  --color-malam: #171c3e;
+}
+
+@theme inline {
+  --radius-md: var(--lengkung, 0.375rem); /* tombol dan isian */
+  --color-background: #fff;
+  --color-foreground: var(--color-ink);
+  --color-card: #fff;
+  --color-popover: #fff;
+  --color-popover-foreground: var(--color-ink);
+  --color-primary: var(--color-biru);
+  --color-primary-foreground: #fff;
+  --color-secondary: var(--color-abu);
+  --color-secondary-foreground: var(--color-ink);
+  --color-muted: var(--color-abu);
+  --color-muted-foreground: var(--color-redup);
+  --color-accent: var(--color-abu);
+  --color-accent-foreground: var(--color-ink);
+  --color-destructive: var(--color-danger);
+  --color-border: var(--color-line);
+  --color-input: var(--color-field);
+  --color-ring: var(--color-biru);
+}
+
+@layer base {
+  .admin {
+    --lengkung: 10px;
+    --color-ink: #14163b;
+    --color-body: #474a6b;
+    --color-redup: #62658a;
+    --color-abu: #f1f1fc;
+    --color-foto: #eeeef6;
+    --color-line: #e3e4f2;
+    --color-field: #8b8dae;
+    --color-biru: #6344e8;
+    font-family: var(--font-admin), system-ui, sans-serif;
+  }
+  html.admin body { --font-utama: var(--font-admin); } /* untuk menu, dialog, dan panel */
+  .admin * { border-color: var(--color-line); scrollbar-width: thin; }
+  /* Kepala halaman menempel, jadi halaman tidak boleh berubah lebar saat menu atau dialog terbuka */
+  html.admin body[data-scroll-locked] { overflow: unset !important; margin-right: 0 !important; }
+}
+
+@layer components {
+  .kartu { border: 1px solid var(--color-line); border-radius: 14px; background: #fff; }
+  .ungu { background-image: linear-gradient(100deg, #6e54f7, #5f3fe6); }
+
+  /* Di ponsel, semua yang disentuh paling kecil 44px */
+  @media (max-width: 767px) {
+    .admin :is(button:not([role='checkbox'], [role='radio']), a[data-slot], input:not([type='range'], [type='file'], [type='hidden']), [role^='menuitem'], [role='option']) { min-height: 44px; }
+    .admin button:not([role='checkbox'], [role='radio']) { min-width: 44px; }
+    .admin [data-slot='checkbox'] { position: relative; }
+    .admin [data-slot='checkbox']::before { content: ''; position: absolute; inset: -14px; }
+  }
+}
