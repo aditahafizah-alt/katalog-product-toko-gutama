@@ -2,18 +2,19 @@
 @import "tw-animate-css";
 @import "./admin.css";
 
-/* Tema Gutama: putih, hitam, dan abu netral supaya produk yang menonjol.
-   Satu aksen biru seragam sekolah untuk logo, tautan, dan tombol pesan. */
+/* Tema Gutama: putih dan abu-abu arang, sama dengan halaman admin, supaya produk yang menonjol.
+   Merah logo hanya untuk aksen kecil. Nama "biru" dipertahankan dari tema lama: sekarang warna utama (hitam). */
 @theme {
-  --color-ink: #1B1B1B;      /* teks utama */
-  --color-body: #40403E;     /* teks paragraf */
-  --color-redup: #666663;    /* teks sekunder */
-  --color-abu: #F4F4F4;      /* bidang dan hover */
-  --color-foto: #ECEDEE;     /* latar semua foto produk */
-  --color-line: #DADADA;     /* garis pemisah */
-  --color-field: #7F7F7B;    /* garis input & tombol */
-  --color-biru: #1B3A8C;
-  --color-biru-tua: #132B6B;
+  --color-ink: #0e0e10;      /* teks utama */
+  --color-body: #52525b;     /* teks paragraf */
+  --color-redup: #71717a;    /* teks sekunder */
+  --color-abu: #f4f4f5;      /* bidang dan hover */
+  --color-foto: #f2f2f3;     /* latar semua foto produk */
+  --color-line: #e4e4e7;     /* garis pemisah */
+  --color-field: #8a8a93;    /* garis input & tombol */
+  --color-biru: #0e0e10;
+  --color-biru-tua: #3f3f46;
+  --color-merah: #d42b2a;    /* merah logo, digelapkan supaya teks kecil terbaca (5:1 di atas putih) */
   --color-warn: #8A4B00;
   --color-waspada-lembut: #FFF3DC; /* bidang "perlu diisi" di admin */
   --color-danger: #B3261E;
@@ -21,13 +22,16 @@
 
 @theme inline {
   --font-sans: var(--font-utama), system-ui, sans-serif;
+  --font-judul: var(--font-judul-asli), var(--font-utama), system-ui, sans-serif;
 }
 
 @layer base {
   html { scroll-padding-top: 88px; -webkit-tap-highlight-color: transparent; }
   html:has(dialog[open]) { overflow: hidden; }
-  ::selection { background: #1B3A8C; color: #fff; }
+  ::selection { background: #0e0e10; color: #fff; }
   :focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+  /* Judul memakai huruf yang berbeda dari teks: Montserrat untuk judul, Inter untuk teks */
+  h1, h2, h3, .judul { font-family: var(--font-judul-asli), var(--font-utama), system-ui, sans-serif; }
   summary { list-style: none; }
   summary::-webkit-details-marker { display: none; }
 
@@ -38,8 +42,9 @@
 }
 
 @layer components {
-  /* Harga dan menu: huruf tebal yang dirapatkan supaya cepat terbaca */
-  .harga, .rapat { font-weight: 700; font-stretch: 84%; }
+  /* Harga: tebal dan rapat supaya cepat terbaca */
+  .harga { font-weight: 650; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+  .rapat { font-weight: 500; }
 }
 
 @media (prefers-reduced-motion: reduce) {

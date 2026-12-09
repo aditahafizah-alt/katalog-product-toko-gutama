@@ -6,7 +6,7 @@ import { BTN_GARIS, BTN_UTAMA } from '@/src/lib/gaya';
 
 type Props = { id: number; nama: string; harga: number; stok: number; noTelfon: string | null };
 
-const BTN_JUMLAH = 'inline-flex h-full w-11 items-center justify-center rounded-full max-sm:w-10 -outline-offset-2 hover:bg-line active:bg-field disabled:bg-transparent disabled:opacity-40';
+const BTN_JUMLAH = 'inline-flex h-full w-11 items-center justify-center rounded-xl max-sm:w-10 -outline-offset-2 hover:bg-line active:bg-field disabled:bg-transparent disabled:opacity-40';
 
 export default function FormPesan({ id, nama, harga, stok, noTelfon }: Props) {
   const [jumlah, setJumlah] = useState(1);
@@ -32,7 +32,7 @@ export default function FormPesan({ id, nama, harga, stok, noTelfon }: Props) {
   return (
     <>
       <div className="flex gap-3">
-        <div className="flex h-13 shrink-0 items-center rounded-full bg-abu">
+        <div className="flex h-13 shrink-0 items-center rounded-xl bg-abu">
           <button type="button" onClick={() => ubah(jumlah - 1)} disabled={jumlah <= 1} aria-label="Kurangi jumlah" className={BTN_JUMLAH}><Ikon nama="kurang" ukuran={16} /></button>
           <input
             id="jumlah"
@@ -58,9 +58,9 @@ export default function FormPesan({ id, nama, harga, stok, noTelfon }: Props) {
       </p>
 
       <div className="mt-4 flex gap-3">
-        <button type="button" onClick={bagikan} aria-label="Bagikan produk" title="Bagikan produk" className={`${BTN_GARIS} h-11 w-11 shrink-0 border-line`}><Ikon nama="bagikan" /></button>
+        <button type="button" onClick={bagikan} aria-label="Bagikan produk" title="Bagikan produk" className={`${BTN_GARIS} h-11 w-11 shrink-0`}><Ikon nama="bagikan" /></button>
         {noTelfon && (
-          <a href={linkWa(noTelfon, `Halo admin Gutama, saya mau tanya tentang ${nama} (kode ${id}):`)} className={`${BTN_GARIS} h-11 flex-1 border-line text-[14px]`}>Tanya ukuran dan warna</a>
+          <a href={linkWa(noTelfon, `Halo admin Gutama, saya mau tanya tentang ${nama} (kode ${id}):`)} className={`${BTN_GARIS} h-11 flex-1 text-[14px]`}>Tanya ukuran dan warna</a>
         )}
       </div>
       <p className="min-h-6 pt-1 text-[13px]" aria-live="polite">{infoBagikan}</p>

@@ -21,14 +21,14 @@ export default async function Beranda() {
 
       <section aria-labelledby="judul-kategori" className={`${WRAP} py-10 sm:py-14`}>
         <h2 id="judul-kategori" className={`${JUDUL_BAGIAN} mb-5 sm:mb-7`}>Cari berdasarkan kategori</h2>
-        <ul className="grid grid-cols-4 gap-x-2 gap-y-6 sm:gap-x-4 lg:grid-cols-8">
+        <ul className="grid grid-cols-4 gap-x-2.5 gap-y-5 sm:gap-x-4 lg:grid-cols-8">
           {jenis.flatMap((j) => j.kategori).map((k) => (
             <li key={k.id}>
-              <Link href={`/katalog?kategori=${k.id}`} className="group flex flex-col items-center gap-2.5 text-center">
-                <span className="relative isolate block aspect-square w-full max-w-[112px] overflow-hidden rounded-full bg-foto">
-                  <FotoProduk src={produk.find((p) => p.idKategori === k.id)?.gambar} alt="" sizes="112px" className="mix-blend-multiply transition-opacity group-hover:opacity-80" />
+              <Link href={`/katalog?kategori=${k.id}`} className="group flex flex-col gap-2.5">
+                <span className="relative isolate block aspect-square w-full overflow-hidden rounded-2xl bg-foto">
+                  <FotoProduk src={produk.find((p) => p.idKategori === k.id)?.gambar} alt="" sizes="(min-width: 1024px) 140px, 25vw" className="mix-blend-multiply transition-transform duration-500 ease-out group-hover:scale-[1.06]" />
                 </span>
-                <span className="text-[13px] leading-snug text-balance underline-offset-4 group-hover:underline group-active:text-biru sm:text-[14px]">{k.nama}</span>
+                <span className="text-[13px] leading-snug font-medium text-balance underline-offset-4 group-hover:underline sm:text-[14px]">{k.nama}</span>
               </Link>
             </li>
           ))}
@@ -39,7 +39,7 @@ export default async function Beranda() {
         <section key={b.id} aria-label={b.judul}>
           <Banner b={b} />
           {b.produk.length > 0 && (
-            <div className={`${WRAP} pt-5 pb-14 sm:pt-6 sm:pb-20`}>
+            <div className={`${WRAP} pt-6 pb-14 sm:pt-8 sm:pb-20`}>
               <div className={GRID_PRODUK}>
                 {b.produk.map((p) => <KartuProduk key={p.id} p={p} />)}
               </div>
@@ -50,10 +50,11 @@ export default async function Beranda() {
 
       <section id="cara-pesan" aria-labelledby="judul-cara" className={`${WRAP} pt-14 sm:pt-20`}>
         <h2 id="judul-cara" className={JUDUL_BAGIAN}>Cara pesan</h2>
-        <ol className="mt-5 grid gap-x-10 gap-y-5 border-t border-line pt-5 md:grid-cols-3">
+        <ol className="mt-6 grid gap-3 md:grid-cols-3 md:gap-4">
           {LANGKAH.map((l, i) => (
-            <li key={l.judul}>
-              <h3 className="text-[16px] font-semibold">{i + 1}. {l.judul}</h3>
+            <li key={l.judul} className="rounded-2xl bg-abu p-6">
+              <span aria-hidden="true" className="flex size-9 items-center justify-center rounded-full bg-ink text-sm font-semibold text-white">{i + 1}</span>
+              <h3 className="mt-5 text-[17px] font-semibold tracking-tight">{l.judul}</h3>
               <p className="mt-1.5 max-w-[40ch] leading-relaxed text-body">{l.isi}</p>
             </li>
           ))}

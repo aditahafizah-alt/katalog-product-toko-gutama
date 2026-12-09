@@ -63,7 +63,7 @@ export default async function HalamanLogin() {
         <div className="sticky top-3 m-3 hidden h-[calc(100dvh-1.5rem)] self-start overflow-hidden rounded-3xl bg-abu lg:block">
           <Image src={FOTO.src} alt="" fill preload sizes="55vw" className="object-cover animate-in fade-in zoom-in-105 duration-1000 motion-reduce:animate-none" style={{ objectPosition: FOTO.fokus }} />
           <div className={`absolute inset-x-0 p-10 xl:p-12 ${FOTO.terang ? 'top-0 text-ink' : 'bottom-0 bg-linear-to-t from-black/75 via-black/30 to-transparent pt-40 text-white xl:pt-48'}`}>
-            <p className="max-w-md text-[34px] leading-[1.1] font-semibold tracking-[-0.02em] text-balance">Setiap pasang, tertata rapi.</p>
+            <p className="judul max-w-md text-[34px] leading-[1.1] font-semibold tracking-[-0.02em] text-balance">Setiap pasang, tertata rapi.</p>
             <p className={`mt-3 max-w-sm text-[15px] leading-relaxed ${FOTO.terang ? 'text-body' : 'text-white/75'}`}>Atur katalog Gutama dari satu tempat: produk, kategori, banner, dan data toko.</p>
           </div>
         </div>

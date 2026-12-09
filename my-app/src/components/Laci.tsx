@@ -25,8 +25,8 @@ export default function Laci({ terbuka, onTutup, judul, children, kaki }: Props)
     >
       <div className="flex h-full flex-col">
         <div className="flex h-16 shrink-0 items-center justify-between border-b border-line pr-2 pl-5">
-          <h2 className="text-[18px]">{judul}</h2>
-          <button type="button" onClick={onTutup} aria-label={`Tutup ${judul.toLowerCase()}`} className="inline-flex h-11 w-11 items-center justify-center rounded-full hover:bg-abu active:bg-line">
+          <h2 className="text-[18px] font-semibold tracking-tight">{judul}</h2>
+          <button type="button" onClick={onTutup} aria-label={`Tutup ${judul.toLowerCase()}`} className="inline-flex h-11 w-11 items-center justify-center rounded-xl hover:bg-abu active:bg-line">
             <Ikon nama="tutup" ukuran={22} />
           </button>
         </div>

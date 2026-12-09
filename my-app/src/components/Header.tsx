@@ -17,8 +17,8 @@ type Props = {
   info: React.ReactNode;
 };
 
-const IKON = 'inline-flex h-11 w-11 items-center justify-center rounded-full hover:bg-ink/10 active:bg-ink/20';
-const MENULINK = 'flex min-h-11 items-center underline-offset-4 hover:underline active:text-biru';
+const IKON = 'inline-flex h-11 w-11 items-center justify-center rounded-xl hover:bg-ink/10 active:bg-ink/20';
+const MENULINK = 'flex min-h-11 items-center underline-offset-4 hover:underline';
 
 // Gaya navbar ditentukan dari alamat, bukan dari isi halaman: Next menyimpan halaman sebelumnya
 // dalam keadaan tersembunyi, jadi penanda di dalam beranda masih terbaca di halaman lain.
@@ -73,13 +73,13 @@ function Navbar({ jenis, produk, wa, info, beranda }: Props & { beranda: boolean
             <Pencarian produk={produk} onTutup={tutupCari} />
           ) : (
             <>
-              <nav aria-label="Jenis produk" className="rapat hidden items-center gap-7 text-[16px] whitespace-nowrap uppercase md:flex">
+              <nav aria-label="Jenis produk" className="hidden items-center gap-1 text-[15px] font-medium whitespace-nowrap md:flex">
                 {jenis.map((j) => (
-                  <Link key={j.id} href={`/katalog?jenis=${j.id}`} className="inline-flex min-h-11 items-center decoration-2 underline-offset-8 hover:underline">{j.nama}</Link>
+                  <Link key={j.id} href={`/katalog?jenis=${j.id}`} className={`inline-flex min-h-10 items-center rounded-xl px-3.5 transition-colors ${transparan ? 'hover:bg-white/15' : 'hover:bg-abu'}`}>{j.nama}</Link>
                 ))}
               </nav>
               <div className="ml-auto flex items-center gap-1">
-                <button type="button" data-buka-cari onClick={() => setTerbuka('cari')} className="mr-3 hidden h-11 w-[300px] items-center justify-between rounded-full border border-field bg-white px-4 text-[14px] text-redup hover:border-ink lg:flex">
+                <button type="button" data-buka-cari onClick={() => setTerbuka('cari')} className={`mr-2 hidden h-11 w-[300px] items-center justify-between rounded-xl px-4 text-[14px] transition-colors lg:flex ${transparan ? 'bg-white/15 text-white/85 ring-1 ring-white/25 backdrop-blur-md hover:bg-white/25' : 'bg-abu text-redup hover:bg-[#ececee]'}`}>
                   Cari kaus kaki, sarung tangan
                   <Ikon nama="cari" />
                 </button>
@@ -109,7 +109,7 @@ function Navbar({ jenis, produk, wa, info, beranda }: Props & { beranda: boolean
         <nav aria-label="Semua kategori">
           {jenis.map((j) => (
             <div key={j.id} className="mb-3 border-b border-line pb-3">
-              <Link href={`/katalog?jenis=${j.id}`} onClick={tutup} className={`${MENULINK} rapat text-[17px] uppercase`}>{j.nama}</Link>
+              <Link href={`/katalog?jenis=${j.id}`} onClick={tutup} className={`${MENULINK} text-[17px] font-semibold`}>{j.nama}</Link>
               {j.kategori.length > 1 && (
                 <ul>
                   {j.kategori.map((x) => (

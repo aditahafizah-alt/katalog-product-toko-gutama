@@ -91,7 +91,7 @@ function Tampilan({ jenis, produk, wa, params }: Props & { params: URLSearchPara
   return (
     <>
       <div className={WRAP}>
-        <div role="group" aria-label="Kategori" className="-mx-4 flex gap-6 overflow-x-auto px-4 [scrollbar-width:none] sm:mx-0 sm:gap-8 sm:px-0 [&::-webkit-scrollbar]:hidden">
+        <div role="group" aria-label="Kategori" className="-mx-4 flex gap-2 overflow-x-auto px-4 pt-5 [scrollbar-width:none] sm:mx-0 sm:px-0 sm:pt-7 [&::-webkit-scrollbar]:hidden">
           {subkategori.length > 1 ? (
             <>
               <Tab aktif={!kategoriAktif} onClick={() => pilihJenis(jenisAktif?.id ?? '')}>Semua {jenisAktif?.nama.toLowerCase()}</Tab>
@@ -104,7 +104,7 @@ function Tampilan({ jenis, produk, wa, params }: Props & { params: URLSearchPara
             </>
           )}
         </div>
-        <h1 className="pt-4 pb-5 text-[26px] leading-tight wrap-anywhere sm:pt-5 sm:pb-8 sm:text-[32px]">{judul}</h1>
+        <h1 className="pt-6 pb-4 text-[30px] leading-[1.05] font-semibold tracking-[-0.03em] wrap-anywhere sm:pt-8 sm:pb-6 sm:text-[44px]">{judul}</h1>
       </div>
 
       {/* Tetap terlihat di bawah navbar saat digulir */}

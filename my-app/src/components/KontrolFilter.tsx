@@ -4,7 +4,7 @@ type PropsTab = { aktif: boolean; onClick: () => void; children: React.ReactNode
 
 export function Tab({ aktif, onClick, children }: PropsTab) {
   return (
-    <button type="button" aria-pressed={aktif} onClick={onClick} className={`h-12 shrink-0 border-b-2 text-[15px] whitespace-nowrap -outline-offset-2 transition-colors ${aktif ? 'border-ink' : 'border-transparent text-redup hover:text-ink active:border-line'}`}>
+    <button type="button" aria-pressed={aktif} onClick={onClick} className={`h-10 shrink-0 rounded-full px-4 text-[14px] font-medium whitespace-nowrap transition-colors max-sm:h-11 ${aktif ? 'bg-ink text-white' : 'bg-abu text-body hover:bg-[#e9e9eb] hover:text-ink'}`}>
       {children}
     </button>
   );
@@ -32,7 +32,7 @@ export function Pilihan({ nama, judul, nilai, opsi, onUbah }: PropsPilihan) {
     <fieldset className="mb-6 border-b border-line pb-4">
       <legend className="pb-1 text-[16px] font-semibold">{judul}</legend>
       {opsi.map((o) => (
-        <label key={o.nilai} className={`flex min-h-11 items-center gap-3 hover:text-biru ${o.anak ? 'pl-8' : ''}`}>
+        <label key={o.nilai} className={`flex min-h-11 items-center gap-3 hover:text-body ${o.anak ? 'pl-8' : ''}`}>
           <input type="radio" name={nama} value={o.nilai} checked={nilai === o.nilai} onChange={() => onUbah(o.nilai)} className="h-5 w-5 shrink-0 accent-ink" />
           {o.label}
         </label>
