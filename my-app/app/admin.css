@@ -1,10 +1,10 @@
-/* Tema halaman admin: menu biru tua, aksen ungu, kartu putih di latar kebiruan.
+/* Tema halaman admin: putih dan abu-abu arang, sama dengan halaman login.
    Nama tokennya mengikuti komponen di src/components/ui. Warna toko (globals.css) diganti hanya di dalam .admin,
    jadi halaman untuk pembeli tidak ikut berubah. */
 @theme {
-  --color-ungu-lembut: #ece8ff;
-  --color-latar: #f6f7fe;
-  --color-malam: #171c3e;
+  --color-ungu-lembut: #f4f4f5; /* nama lama, sekarang abu netral */
+  --color-latar: #fafafa;
+  --color-malam: #0e0e10;
 }
 
 @theme inline {
@@ -31,14 +31,14 @@
 @layer base {
   .admin {
     --lengkung: 10px;
-    --color-ink: #14163b;
-    --color-body: #474a6b;
-    --color-redup: #62658a;
-    --color-abu: #f1f1fc;
-    --color-foto: #eeeef6;
-    --color-line: #e3e4f2;
-    --color-field: #8b8dae;
-    --color-biru: #6344e8;
+    --color-ink: #0e0e10;
+    --color-body: #52525b;
+    --color-redup: #71717a;
+    --color-abu: #f4f4f5;
+    --color-foto: #f2f2f3;
+    --color-line: #e4e4e7;
+    --color-field: #8a8a93;
+    --color-biru: #0e0e10;
     font-family: var(--font-admin), system-ui, sans-serif;
   }
   html.admin body { --font-utama: var(--font-admin); } /* untuk menu, dialog, dan panel */
@@ -48,8 +48,8 @@
 }
 
 @layer components {
-  .kartu { border: 1px solid var(--color-line); border-radius: 14px; background: #fff; }
-  .ungu { background-image: linear-gradient(100deg, #6e54f7, #5f3fe6); }
+  .kartu { border: 1px solid var(--color-line); border-radius: 16px; background: #fff; }
+  .ungu { background-color: var(--color-malam); } /* nama lama, sekarang hitam */
 
   /* Di ponsel, semua yang disentuh paling kecil 44px */
   @media (max-width: 767px) {

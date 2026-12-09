@@ -1,4 +1,5 @@
 'use client';
+import { Pencil, Plus, Trash2 } from 'lucide-react';
 import type { ColumnDef } from '@tanstack/react-table';
 import Link from 'next/link';
 import { useMemo } from 'react';
@@ -62,8 +63,8 @@ export default function KelolaKategori({ kategori, jenis }: Props) {
       cell: ({ row: { original: k } }) => (
         <div className="flex justify-end gap-1 max-sm:flex-col">
           {/* Yang masih berisi produk tidak bisa dihapus, jadi tombolnya baru muncul setelah kosong */}
-          {k.produk === 0 && <Button variant="ghost" onClick={() => setHapus({ nama: k.nama, akibat: 'Kategori ini tidak berisi produk. Banner yang menuju ke sini akan membuka semua produk.', aksi: () => hapusKategori(k.id) })} className="px-3 max-sm:px-1 text-destructive hover:text-destructive">Hapus<span className="sr-only"> {k.nama}</span></Button>}
-          <Button variant="ghost" onClick={() => bukaFormulir(k.id)} className="px-3 max-sm:px-1 text-biru hover:text-biru">Ubah<span className="sr-only"> {k.nama}</span></Button>
+          {k.produk === 0 && <Button variant="ghost" onClick={() => setHapus({ nama: k.nama, akibat: 'Kategori ini tidak berisi produk. Banner yang menuju ke sini akan membuka semua produk.', aksi: () => hapusKategori(k.id) })} className="px-3 max-sm:px-1 text-destructive hover:text-destructive"><Trash2 className="max-sm:hidden" />Hapus<span className="sr-only"> {k.nama}</span></Button>}
+          <Button variant="ghost" onClick={() => bukaFormulir(k.id)} className="px-3 max-sm:px-1 text-biru hover:text-biru"><Pencil className="max-sm:hidden" />Ubah<span className="sr-only"> {k.nama}</span></Button>
         </div>
       ),
       enableSorting: false,
@@ -76,7 +77,7 @@ export default function KelolaKategori({ kategori, jenis }: Props) {
   return (
     <>
       <KepalaHalaman ket="Kategori menjadi pilihan di katalog toko. Yang belum berisi produk tidak terlihat oleh pembeli.">
-        {jenis.length > 0 && <Button onClick={() => bukaFormulir('baru')} className="h-11 px-6">Tambah kategori</Button>}
+        {jenis.length > 0 && <Button onClick={() => bukaFormulir('baru')} className="h-11 px-6"><Plus />Tambah kategori</Button>}
       </KepalaHalaman>
       <TabelData
         data={kategori}

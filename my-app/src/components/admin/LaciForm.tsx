@@ -1,4 +1,5 @@
 'use client';
+import { Check, LoaderCircle, Trash2 } from 'lucide-react';
 import { useRef, type FormEvent, type ReactNode, type Ref } from 'react';
 import { Button } from '@/src/components/ui/button';
 import { Dialog, DialogClose, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from '@/src/components/ui/dialog';
@@ -77,9 +78,9 @@ export function IsiLaci({ form, kirim, label, menyimpan, pesan, hapus, children 
       <SheetFooter className="border-t border-line px-6">
         <Pesan pesan={pesan} />
         <div className="flex items-center gap-2">
-          {hapus && <Button type="button" variant="ghost" onClick={hapus} className="-ms-3 h-11 px-3 text-destructive hover:text-destructive">Hapus</Button>}
+          {hapus && <Button type="button" variant="ghost" onClick={hapus} className="-ms-3 h-11 px-3 text-destructive hover:text-destructive"><Trash2 />Hapus</Button>}
           <SheetClose asChild><Button type="button" variant="ghost" className="ms-auto h-11 max-[359px]:hidden">Batal</Button></SheetClose>
-          <Button type="submit" disabled={menyimpan} className="h-11 px-6 max-[359px]:ms-auto">{menyimpan ? 'Menyimpan…' : label}</Button>
+          <Button type="submit" disabled={menyimpan} className="h-11 px-6 max-[359px]:ms-auto">{menyimpan ? <><LoaderCircle className="animate-spin" />Menyimpan…</> : <><Check />{label}</>}</Button>
         </div>
       </SheetFooter>
     </form>
@@ -93,7 +94,7 @@ export function IsiJendela({ form, kirim, label, menyimpan, pesan, children }: P
       <Pesan pesan={pesan} />
       <DialogFooter>
         <DialogClose asChild><Button type="button" variant="outline">Batal</Button></DialogClose>
-        <Button type="submit" disabled={menyimpan}>{menyimpan ? 'Menyimpan…' : label}</Button>
+        <Button type="submit" disabled={menyimpan}>{menyimpan ? <><LoaderCircle className="animate-spin" />Menyimpan…</> : <><Check />{label}</>}</Button>
       </DialogFooter>
     </form>
   );

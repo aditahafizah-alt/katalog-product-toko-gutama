@@ -1,4 +1,5 @@
 'use client';
+import { LoaderCircle, Trash2 } from 'lucide-react';
 import { useId, useLayoutEffect, useState, useTransition } from 'react';
 import { toast } from 'sonner';
 import { AlertDialog, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from '@/src/components/ui/alert-dialog';
@@ -73,7 +74,7 @@ export default function DialogHapus({ data, tutup }: { data: Hapus | null; tutup
         <p role="alert" className="text-sm font-medium text-destructive empty:hidden">{pesan}</p>
         <AlertDialogFooter>
           <AlertDialogCancel>Batal</AlertDialogCancel>
-          <Button variant="destructive" onClick={hapus} disabled={menghapus || Boolean(isi?.ketik && ketikan.trim().toUpperCase() !== isi.ketik)}>{menghapus ? 'Menghapus…' : 'Hapus'}</Button>
+          <Button variant="destructive" onClick={hapus} disabled={menghapus || Boolean(isi?.ketik && ketikan.trim().toUpperCase() !== isi.ketik)}>{menghapus ? <><LoaderCircle className="animate-spin" />Menghapus…</> : <><Trash2 />Hapus</>}</Button>
         </AlertDialogFooter>
       </AlertDialogContent>
     </AlertDialog>

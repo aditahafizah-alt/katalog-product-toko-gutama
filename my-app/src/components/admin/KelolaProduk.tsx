@@ -1,6 +1,6 @@
 'use client';
 import type { ColumnDef } from '@tanstack/react-table';
-import { Ellipsis } from 'lucide-react';
+import { Download, Ellipsis, FolderInput, PackageCheck, Plus, Trash2 } from 'lucide-react';
 import Link from 'next/link';
 import { useMemo, useState, type FormEvent } from 'react';
 import { toast } from 'sonner';
@@ -105,8 +105,8 @@ export default function KelolaProduk({ produk, pilihan }: Props) {
   return (
     <>
       <KepalaHalaman ket="Centang beberapa produk untuk mengubahnya sekaligus.">
-        <Button variant="outline" onClick={() => unduhProduk(produk)} className="h-11">Unduh CSV</Button>
-        <Button onClick={() => bukaFormulir('baru')} className="h-11 px-6">Tambah produk</Button>
+        <Button variant="outline" onClick={() => unduhProduk(produk)} className="h-11"><Download />Unduh CSV</Button>
+        <Button onClick={() => bukaFormulir('baru')} className="h-11 px-6"><Plus />Tambah produk</Button>
       </KepalaHalaman>
 
       <TabelData
@@ -131,14 +131,14 @@ export default function KelolaProduk({ produk, pilihan }: Props) {
             <>
               <StokMassal id={id} selesai={selesai} />
               <DropdownMenu>
-                <DropdownMenuTrigger asChild><Button variant="ghost" className={DI_BILAH}>Pindahkan</Button></DropdownMenuTrigger>
+                <DropdownMenuTrigger asChild><Button variant="ghost" className={DI_BILAH}><FolderInput />Pindahkan</Button></DropdownMenuTrigger>
                 <DropdownMenuContent side="top" sideOffset={14} className="max-h-80">
                   <DropdownMenuLabel>Pindahkan ke kategori</DropdownMenuLabel>
                   {semuaKategori.map((k) => <DropdownMenuItem key={k.id} onSelect={() => pindah(k)}>{k.nama}</DropdownMenuItem>)}
                 </DropdownMenuContent>
               </DropdownMenu>
-              <Button variant="ghost" onClick={() => unduhProduk(terpilih)} className={`${DI_BILAH} max-sm:hidden`}>Unduh CSV</Button>
-              <Button variant="ghost" onClick={() => setHapus({ nama: `${id.length} produk`, akibat: AKIBAT_HAPUS, ketik: 'HAPUS', aksi: () => hapusBanyak(id), selesai })} className={DI_BILAH}>Hapus</Button>
+              <Button variant="ghost" onClick={() => unduhProduk(terpilih)} className={`${DI_BILAH} max-sm:hidden`}><Download />Unduh CSV</Button>
+              <Button variant="ghost" onClick={() => setHapus({ nama: `${id.length} produk`, akibat: AKIBAT_HAPUS, ketik: 'HAPUS', aksi: () => hapusBanyak(id), selesai })} className={DI_BILAH}><Trash2 />Hapus</Button>
             </>
           );
         }}
@@ -169,7 +169,7 @@ function StokMassal({ id, selesai }: { id: number[]; selesai: () => void }) {
 
   return (
     <Popover open={buka} onOpenChange={(b) => { setPesan(''); setBuka(b); }}>
-      <PopoverTrigger asChild><Button variant="ghost" className={DI_BILAH}>Samakan stok</Button></PopoverTrigger>
+      <PopoverTrigger asChild><Button variant="ghost" className={DI_BILAH}><PackageCheck />Samakan stok</Button></PopoverTrigger>
       <PopoverContent side="top" sideOffset={14} className="w-64">
         <form onSubmit={simpan} noValidate className="grid gap-2">
           <Label htmlFor="stok-massal">Stok untuk {id.length} produk</Label>

@@ -7,6 +7,7 @@ import Laci from './Laci';
 import Pencarian from './Pencarian';
 import { BTN_GARIS, WRAP } from '@/src/lib/gaya';
 import type { Jenis, Produk } from '@/src/lib/katalog';
+import Logo from '@/src/components/Logo';
 
 type Props = {
   jenis: Jenis[];
@@ -64,8 +65,8 @@ function Navbar({ jenis, produk, wa, info, beranda }: Props & { beranda: boolean
       {!beranda && info}
       <header ref={header} className={`sticky top-0 z-40 border-b ${transparan ? 'border-transparent bg-linear-to-b from-black/60 to-transparent bg-clip-padding text-white' : 'border-line bg-white'}`}>
         <div className={`${WRAP} flex h-16 items-center gap-4 lg:gap-10`}>
-          <Link href="/" aria-label="Gutama, ke beranda" className={`shrink-0 bg-biru px-2.5 py-2 text-[17px] leading-none font-extrabold text-white ${cari ? 'max-sm:hidden' : ''}`}>
-            GUTAMA
+          <Link href="/" aria-label="Gutama, ke beranda" className={`flex min-h-11 shrink-0 items-center text-[18px] ${cari ? 'max-sm:hidden' : ''}`}>
+            <Logo ukuran={36} />
           </Link>
 
           {cari ? (

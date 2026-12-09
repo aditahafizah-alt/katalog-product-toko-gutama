@@ -1,5 +1,5 @@
 'use client';
-import { Layers } from 'lucide-react';
+import { ArrowRight, Layers, Pencil, Plus, Trash2 } from 'lucide-react';
 import Link from 'next/link';
 import { toast } from 'sonner';
 import { hapusJenis, simpanJenis } from '@/app/admin/kategori/aksi';
@@ -22,7 +22,7 @@ export default function KelolaJenis({ jenis }: { jenis: Jenis[] }) {
   return (
     <>
       <KepalaHalaman ket="Jenis barang menjadi menu di bagian atas toko. Setiap jenis berisi beberapa kategori.">
-        <Button onClick={() => bukaFormulir('baru')} className="h-11 px-6">Tambah jenis</Button>
+        <Button onClick={() => bukaFormulir('baru')} className="h-11 px-6"><Plus />Tambah jenis</Button>
       </KepalaHalaman>
 
       {jenis.length === 0 && <p className="kartu px-6 py-16 text-center text-redup">Belum ada jenis barang. Mulai dari “Tambah jenis”, contohnya Kaus kaki, lalu isi kategorinya.</p>}
@@ -43,11 +43,11 @@ export default function KelolaJenis({ jenis }: { jenis: Jenis[] }) {
               </ul>
             ) : <p className="mt-4 border-t border-line pt-3 text-redup">Belum ada kategori di dalamnya.</p>}
             <div className="mt-auto flex gap-2 pt-4">
-              <Button variant="outline" onClick={() => bukaFormulir(j.id)}>Ubah<span className="sr-only"> jenis {j.nama}</span></Button>
+              <Button variant="outline" onClick={() => bukaFormulir(j.id)}><Pencil />Ubah<span className="sr-only"> jenis {j.nama}</span></Button>
               {/* Yang masih berisi kategori tidak bisa dihapus, jadi tombolnya baru muncul setelah kosong */}
               {j.kategori.length === 0
-                ? <Button variant="ghost" onClick={() => setHapus({ nama: j.nama, akibat: 'Jenis barang ini tidak berisi kategori, jadi toko tidak berubah.', aksi: () => hapusJenis(j.id) })} className="text-destructive hover:text-destructive">Hapus<span className="sr-only"> jenis {j.nama}</span></Button>
-                : <Button asChild variant="ghost" className="text-biru hover:text-biru"><Link href={`/admin/kategori?jenis=${j.id}`}>Atur kategori<span className="sr-only"> {j.nama}</span></Link></Button>}
+                ? <Button variant="ghost" onClick={() => setHapus({ nama: j.nama, akibat: 'Jenis barang ini tidak berisi kategori, jadi toko tidak berubah.', aksi: () => hapusJenis(j.id) })} className="text-destructive hover:text-destructive"><Trash2 />Hapus<span className="sr-only"> jenis {j.nama}</span></Button>
+                : <Button asChild variant="ghost" className="text-biru hover:text-biru"><Link href={`/admin/kategori?jenis=${j.id}`}>Atur kategori<span className="sr-only"> {j.nama}</span><ArrowRight /></Link></Button>}
             </div>
           </li>
         ))}

@@ -1,4 +1,5 @@
 'use client';
+import { ArrowUpRight, Pencil, Plus, Trash2 } from 'lucide-react';
 import Link from 'next/link';
 import { hapusBanner } from '@/app/admin/banner/aksi';
 import FotoProduk from '@/src/components/FotoProduk';
@@ -34,16 +35,16 @@ export default function KelolaBanner({ banner, jenis }: Props) {
 
   const tombol = (b: BannerAdmin, i: number) => (
     <div className="flex gap-2">
-      <Button variant="outline" onClick={() => bukaFormulir(b.id)}>Ubah<span className="sr-only"> {b.judul}</span></Button>
-      <Button variant="ghost" onClick={() => setHapus({ nama: `banner “${b.judul}”`, akibat: akibatHapus(banner, i), aksi: () => hapusBanner(b.id) })} className="text-ink">Hapus<span className="sr-only"> {b.judul}</span></Button>
+      <Button variant="outline" onClick={() => bukaFormulir(b.id)}><Pencil />Ubah<span className="sr-only"> {b.judul}</span></Button>
+      <Button variant="ghost" onClick={() => setHapus({ nama: `banner “${b.judul}”`, akibat: akibatHapus(banner, i), aksi: () => hapusBanner(b.id) })} className="text-ink"><Trash2 />Hapus<span className="sr-only"> {b.judul}</span></Button>
     </div>
   );
 
   return (
     <>
       <KepalaHalaman ket="Urutannya sama dengan yang dilihat pembeli. Banner baru masuk paling bawah.">
-        <Button asChild variant="outline" className="h-11"><Link href="/" prefetch={false}>Lihat beranda</Link></Button>
-        <Button onClick={() => bukaFormulir('baru')} className="h-11 px-6">Tambah banner</Button>
+        <Button asChild variant="outline" className="h-11"><Link href="/" prefetch={false}>Lihat beranda<ArrowUpRight /></Link></Button>
+        <Button onClick={() => bukaFormulir('baru')} className="h-11 px-6"><Plus />Tambah banner</Button>
       </KepalaHalaman>
 
       {pembuka ? (

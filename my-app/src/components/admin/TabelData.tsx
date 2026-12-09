@@ -4,9 +4,7 @@ import {
   flexRender, getCoreRowModel, getFacetedRowModel, getFacetedUniqueValues, getFilteredRowModel, getPaginationRowModel, getSortedRowModel, useReactTable,
   type Column, type ColumnDef, type ColumnFiltersState, type RowData, type SortingState, type Table as TabelTanstack, type Updater, type VisibilityState,
 } from '@tanstack/react-table';
-import {
-  ArrowDown, ArrowUp, CheckIcon, ChevronDown, ChevronLeft, ChevronRight, ChevronsUpDown, X, type LucideIcon,
-} from 'lucide-react';
+import { ArrowDown, ArrowUp, CheckIcon, ChevronDown, ChevronLeft, ChevronRight, ChevronsUpDown, Columns3, RotateCcw, X, type LucideIcon } from 'lucide-react';
 import { useMemo, useState, type ReactNode } from 'react';
 import { Button } from '@/src/components/ui/button';
 import { Checkbox } from '@/src/components/ui/checkbox';
@@ -126,7 +124,7 @@ export default function TabelData<T extends { id: number; nama: string }>({ data
         <div className="flex flex-1 flex-wrap items-center gap-2">
           <Input type="search" aria-label={`Cari ${satuan}`} placeholder={`Cari ${satuan}`} value={kata} onChange={(e) => { setKata(e.target.value); keAwal(); }} className="w-full sm:w-64" />
           {saringan.map((s) => <SaringanKolom key={s.kolom} kolom={tabel.getColumn(s.kolom)} judul={s.judul} pilihan={s.pilihan} />)}
-          {disaring && <Button variant="ghost" onClick={kosongkan}>Kosongkan</Button>}
+          {disaring && <Button variant="ghost" onClick={kosongkan}><X />Kosongkan</Button>}
         </div>
         <PilihanKolom tabel={tabel} />
       </div>
@@ -153,7 +151,7 @@ export default function TabelData<T extends { id: number; nama: string }>({ data
             {baris.length === 0 && (
               <TableRow className="hover:bg-transparent">
                 <TableCell colSpan={semuaKolom.length} className="h-40 text-center whitespace-normal text-muted-foreground">
-                  {data.length === 0 ? kosong : <>Tidak ada {satuan} yang cocok.<br /><Button variant="outline" size="sm" onClick={kosongkan} className="mt-3 text-foreground">Tampilkan semua</Button></>}
+                  {data.length === 0 ? kosong : <>Tidak ada {satuan} yang cocok.<br /><Button variant="outline" size="sm" onClick={kosongkan} className="mt-3 text-foreground"><RotateCcw />Tampilkan semua</Button></>}
                 </TableCell>
               </TableRow>
             )}
@@ -225,7 +223,7 @@ function SaringanKolom<T>({ kolom, judul, pilihan }: Omit<Saringan, 'kolom'> & {
 function PilihanKolom<T>({ tabel }: { tabel: TabelTanstack<T> }) {
   return (
     <DropdownMenu modal={false}>
-      <DropdownMenuTrigger asChild><Button variant="ghost" className="ms-auto hidden lg:flex">Atur kolom</Button></DropdownMenuTrigger>
+      <DropdownMenuTrigger asChild><Button variant="ghost" className="ms-auto hidden lg:flex"><Columns3 />Atur kolom</Button></DropdownMenuTrigger>
       <DropdownMenuContent align="end" className="w-44">
         <DropdownMenuLabel>Kolom yang tampil</DropdownMenuLabel>
         <DropdownMenuSeparator />

@@ -134,7 +134,7 @@ function Tampilan({ jenis, produk, wa, params }: Props & { params: URLSearchPara
           <section aria-label="Daftar produk" className="flex flex-col items-start gap-3 border-t border-line py-12">
             <h2 className="text-[20px]">Belum ada produk yang cocok</h2>
             <p className="max-w-[56ch] leading-relaxed text-body">Coba pilih harga lain atau ganti kata pencarian.</p>
-            <button type="button" onClick={hapusFilter} className={`${BTN_GARIS} mt-2 h-12 px-8`}>Tampilkan semua produk</button>
+            <button type="button" onClick={hapusFilter} className={`${BTN_GARIS} mt-2 h-12 px-8`}><Ikon nama="semua" />Tampilkan semua produk</button>
           </section>
         )}
 
@@ -159,7 +159,7 @@ function Tampilan({ jenis, produk, wa, params }: Props & { params: URLSearchPara
         judul="Filter"
         kaki={
           <>
-            <button type="button" onClick={hapusFilter} disabled={jumlahFilter === 0} className={`${BTN_GARIS} h-12 flex-1 disabled:pointer-events-none disabled:opacity-40`}>Hapus filter</button>
+            <button type="button" onClick={hapusFilter} disabled={jumlahFilter === 0} className={`${BTN_GARIS} h-12 flex-1 disabled:pointer-events-none disabled:opacity-40`}><Ikon nama="tutup" />Hapus filter</button>
             <button type="button" onClick={() => setFilterTerbuka(false)} className={`${BTN_UTAMA} h-12 flex-1`}>Lihat {hasil.length} produk</button>
           </>
         }
