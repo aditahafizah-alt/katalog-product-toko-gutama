@@ -37,27 +37,29 @@ export default async function HalamanLogin() {
   return (
     <Bingkai>
       <main style={netral} className="grid flex-1 bg-white text-ink lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
-        <div className="flex min-h-dvh flex-col px-6 py-6 sm:px-12 sm:py-8">
-          <Link href="/" className="inline-flex min-h-11 w-fit items-center text-[17px]">
-            <Logo ukuran={36} />
-          </Link>
-
-          <div className="mx-auto flex w-full max-w-[380px] flex-1 flex-col justify-center py-12 animate-in fade-in slide-in-from-bottom-3 duration-700 motion-reduce:animate-none">
-            <p className="mb-5 inline-flex w-fit items-center gap-2 rounded-full border px-3 py-1 text-[13px] font-medium text-body">
-              <span aria-hidden="true" className="size-1.5 rounded-full bg-emerald-500" />Panel admin
-            </p>
-            <h1 className="text-[40px] leading-[1.05] font-semibold tracking-[-0.03em]">Selamat datang kembali</h1>
-            <p className="mt-3 mb-9 text-[15px] leading-relaxed text-body">Masuk untuk mengelola produk, kategori, banner, dan data toko.</p>
-            <FormLogin />
-            <p className="mt-6 flex gap-2.5 rounded-xl bg-abu px-4 py-3 text-[13px] leading-relaxed text-body">
-              <Info aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-redup" />
-              <span>Hanya akun yang dibuat oleh admin yang bisa masuk. Belum punya akun? Minta admin toko untuk membuatkannya.</span>
-            </p>
+        <div className="flex min-h-dvh flex-col px-6 py-6 sm:px-12 sm:py-8 pendek:sm:py-5">
+          {/* Logo dan tautan kembali sebaris di atas, supaya tinggi layar laptop habis untuk formulir */}
+          <div className="flex items-center justify-between gap-4">
+            <Link href="/" className="inline-flex min-h-11 w-fit items-center text-[17px]">
+              <Logo ukuran={36} />
+            </Link>
+            <Link href="/" className="group inline-flex min-h-11 items-center gap-1.5 text-sm text-redup transition-colors hover:text-ink">
+              <ArrowLeft aria-hidden="true" className="size-4 transition-transform group-hover:-translate-x-0.5" />Kembali ke toko
+            </Link>
           </div>
 
-          <Link href="/" className="group inline-flex min-h-11 w-fit items-center gap-1.5 text-sm text-redup transition-colors hover:text-ink">
-            <ArrowLeft aria-hidden="true" className="size-4 transition-transform group-hover:-translate-x-0.5" />Kembali ke toko
-          </Link>
+          <div className="mx-auto flex w-full max-w-[380px] flex-1 flex-col justify-center py-12 pendek:py-4 animate-in fade-in slide-in-from-bottom-3 duration-700 motion-reduce:animate-none">
+            <p className="mb-5 inline-flex w-fit items-center gap-2 rounded-full border px-3 py-1 text-[13px] font-medium text-body pendek:hidden">
+              <span aria-hidden="true" className="size-1.5 rounded-full bg-emerald-500" />Login Admin
+            </p>
+            <h1 className="text-[40px] leading-[1.05] font-semibold tracking-[-0.03em] pendek:text-[32px]">Selamat datang kembali</h1>
+            <p className="mt-3 mb-9 text-[15px] leading-relaxed text-body pendek:mt-2 pendek:mb-6">Masuk untuk mengelola produk, kategori, banner, dan data toko.</p>
+            <FormLogin />
+            <p className="mt-6 flex gap-2.5 rounded-xl pendek:mt-4 bg-abu px-4 py-3 text-[13px] leading-relaxed text-body">
+              <Info aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-redup" />
+              <span>Hanya akun akun yang sudah terdaftar yang bisa masuk. Belum punya akun? Minta dibuatkan admin toko.</span>
+            </p>
+          </div>
         </div>
 
         <div className="sticky top-3 m-3 hidden h-[calc(100dvh-1.5rem)] self-start overflow-hidden rounded-3xl bg-abu lg:block">

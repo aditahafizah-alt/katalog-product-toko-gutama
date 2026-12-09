@@ -13,7 +13,7 @@ const IKON = 'pointer-events-none absolute inset-s-4 top-1/2 size-[18px] -transl
 export default function FormLogin() {
   const [hasil, aksi, memproses] = useActionState(login, null);
   return (
-    <form action={aksi} className="grid gap-5">
+    <form action={aksi} className="grid gap-5 pendek:gap-4">
       <div className="grid gap-2">
         <Label htmlFor="email">Nama pengguna atau email</Label>
         <div className="relative">

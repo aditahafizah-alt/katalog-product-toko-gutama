@@ -2,6 +2,9 @@
 @import "tw-animate-css";
 @import "./admin.css";
 
+/* Layar pendek seperti laptop 1366x768 (tinggi area halaman sekitar 650px): jarak dirapatkan supaya muat */
+@custom-variant pendek (@media (max-height: 820px));
+
 /* Tema Gutama: putih dan abu-abu arang, sama dengan halaman admin, supaya produk yang menonjol.
    Merah logo hanya untuk aksen kecil. Nama "biru" dipertahankan dari tema lama: sekarang warna utama (hitam). */
 @theme {
@@ -30,8 +33,9 @@
   html:has(dialog[open]) { overflow: hidden; }
   ::selection { background: #0e0e10; color: #fff; }
   :focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
-  /* Judul memakai huruf yang berbeda dari teks: Montserrat untuk judul, Inter untuk teks */
-  h1, h2, h3, .judul { font-family: var(--font-judul-asli), var(--font-utama), system-ui, sans-serif; }
+  /* Judul memakai huruf yang berbeda dari teks: DM Serif Display untuk judul, Inter untuk teks.
+     DM Serif Display hanya 400, jadi tebal tiruan dari browser dimatikan supaya hurufnya tidak menebal palsu. */
+  h1, h2, h3, .judul { font-family: var(--font-judul-asli), Georgia, serif; font-synthesis-weight: none; }
   summary { list-style: none; }
   summary::-webkit-details-marker { display: none; }
 
