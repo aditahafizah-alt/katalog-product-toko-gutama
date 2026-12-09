@@ -1,24 +1,49 @@
 /** Tema Gutama. Setelah mengubah class di HTML, jalankan: npm run build:css */
 module.exports = {
-  content: ['./*.html', './produk/*.html', './admin/*.html', './assets/app.js'],
+  content: ["./*.html", "./produk/*.html", "./admin/*.html", "./assets/app.js"],
   theme: {
     extend: {
       fontFamily: {
-        sans: ['Jost', 'system-ui', 'sans-serif']
+        sans: ["Jost", "system-ui", "sans-serif"],
       },
+
       colors: {
-        ink: '#18181B',      // teks & tombol utama
-        body: '#3F3D39',     // teks paragraf
-        muted: '#66625C',    // teks sekunder (6:1 di putih)
-        paper: '#F5F2EC',    // latar hangat & latar foto
-        line: '#E4DFD6',     // garis pemisah dekoratif
-        field: '#8A857C',    // garis input & tombol (3,6:1 di putih)
-        bata: { DEFAULT: '#9C3F26', dark: '#7E321E' }, // satu aksen brand
-        wa: { DEFAULT: '#18794A', dark: '#11633B' },   // khusus tombol WhatsApp
-        ok: { DEFAULT: '#1E7146', soft: '#E3F2E9' },
-        warn: { DEFAULT: '#8A5300', soft: '#FCF0DA' },
-        danger: { DEFAULT: '#B3261E', soft: '#FCE9E7' }
-      }
-    }
-  }
+        ink: "#292D29",
+        body: "#454B45",
+        muted: "#737970",
+        paper: "#F5F3EB",
+        line: "#E3E6DF",
+        field: "#A9B5A6",
+
+        // Warna utama Gutama
+        bata: {
+          DEFAULT: "#526B57",
+          dark: "#3E5543",
+          soft: "#E9EEE6",
+        },
+
+        // Tombol WhatsApp
+        wa: {
+          DEFAULT: "#25D366",
+          dark: "#1DA851",
+        },
+
+        // Warna aksen
+        ok: {
+          DEFAULT: "#718775",
+          soft: "#E5ECE4",
+        },
+
+        warn: {
+          DEFAULT: "#A47B42",
+          soft: "#F5EEDC",
+        },
+
+        danger: {
+          DEFAULT: "#B3261E",
+          soft: "#FCE9E7",
+        },
+      },
+    },
+  },
 };

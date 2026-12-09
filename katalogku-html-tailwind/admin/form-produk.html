@@ -12,76 +12,171 @@
 <script src="../assets/app.js" defer></script>
 </head>
 <body class="bg-paper font-sans text-ink antialiased">
-<a href="#isi" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 bg-white px-4 py-3 rounded-md font-medium">Langsung ke isi</a>
+<a href="#isi" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 bg-white px-5 py-2.5 rounded-full border border-line font-medium">Langsung ke isi</a>
 <div class="min-h-screen lg:flex">
-  <aside class="hidden lg:flex w-56 shrink-0 sticky top-0 h-screen flex-col gap-8 bg-white border-r border-line px-4 py-6">
-    <p class="px-3"><span class="font-semibold text-[18px] tracking-[0.32em] leading-none">GUTAMA</span><span class="block text-sm text-muted mt-2">Admin</span></p>
-    <nav aria-label="Admin" class="flex flex-col gap-1 text-[15px]"><a href="dashboard.html" class="min-h-11 px-3 flex items-center rounded-md hover:bg-paper active:bg-line">Ringkasan</a><a href="produk.html" aria-current="page" class="min-h-11 px-3 flex items-center rounded-md bg-ink text-white">Produk</a><a href="kategori.html" class="min-h-11 px-3 flex items-center rounded-md hover:bg-paper active:bg-line">Kategori</a></nav>
-    <div class="mt-auto flex flex-col gap-1 text-[15px]">
-      <a href="../index.html" class="min-h-11 px-3 flex items-center gap-2 rounded-md hover:bg-paper"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Lihat website</a>
-      <a href="login.html" class="min-h-11 px-3 flex items-center gap-2 rounded-md hover:bg-paper"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 16l-4-4 4-4M6 12h10"/></svg>Keluar</a>
+  <aside class="hidden lg:flex w-64 shrink-0 sticky top-0 h-screen flex-col bg-white border-r border-line px-5 py-7">
+    <div class="px-2 mb-9">
+      <a href="dashboard.html" class="inline-flex items-center justify-center rounded-lg border border-ink/20 bg-white px-3.5 py-1.5 text-lg font-bold tracking-[0.22em] text-ink uppercase">
+        GUTAMA
+      </a>
+      <p class="text-[11px] uppercase tracking-[0.2em] text-muted mt-2.5 px-0.5">
+        Admin Panel
+      </p>
+    </div>
+
+    <p class="px-3 mb-3 text-[11px] font-semibold tracking-[0.2em] text-muted uppercase">
+      Menu Utama
+    </p>
+
+    <nav aria-label="Admin" class="flex flex-col gap-1.5 text-sm">
+      <a href="dashboard.html" class="min-h-11 px-4 flex items-center gap-3 rounded-full text-body hover:bg-paper transition-colors">Dashboard</a>
+      <a href="produk.html" aria-current="page" class="min-h-11 px-4 flex items-center gap-3 rounded-full bg-bata text-white font-medium tracking-wide">Produk</a>
+      <a href="kategori.html" class="min-h-11 px-4 flex items-center gap-3 rounded-full text-body hover:bg-paper transition-colors">Kategori</a>
+    </nav>
+
+    <div class="mt-auto flex flex-col gap-1.5 border-t border-line pt-5 text-sm">
+      <a href="../index.html" class="min-h-11 px-4 flex items-center gap-2.5 rounded-full text-body hover:bg-paper transition-colors"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Lihat Website</a>
+      <a href="login.html" class="min-h-11 px-4 flex items-center gap-2.5 rounded-full text-danger hover:bg-paper transition-colors"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 16l-4-4 4-4M6 12h10"/></svg>Keluar</a>
     </div>
   </aside>
-  <header class="lg:hidden sticky top-0 z-30 bg-white border-b border-line">
+
+  <header class="lg:hidden sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-line">
     <div class="px-4 h-16 flex items-center gap-3">
-      <span class="font-semibold text-[18px] tracking-[0.32em] leading-none">GUTAMA</span><span class="text-sm text-muted">Admin</span>
+      <span class="inline-flex items-center rounded-md border border-ink/20 bg-white px-2.5 py-1 text-sm font-bold tracking-[0.2em] text-ink uppercase">GUTAMA</span>
+      <span class="text-xs uppercase tracking-widest text-muted">Admin</span>
       <details class="ml-auto">
-        <summary class="h-11 px-3 inline-flex items-center gap-2 rounded-md border border-field hover:bg-paper"><span class="ikon-buka"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span><span class="ikon-tutup"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span>Menu</summary>
-        <nav aria-label="Admin (seluler)" class="absolute left-0 right-0 top-full bg-white border-b border-line p-3 flex flex-col gap-1 text-[16px] shadow-[0_12px_24px_-12px_rgba(24,24,27,.25)]">
-          <a href="dashboard.html" class="min-h-12 px-3 flex items-center rounded-md hover:bg-paper">Ringkasan</a><a href="produk.html" aria-current="page" class="min-h-12 px-3 flex items-center rounded-md bg-paper font-medium">Produk</a><a href="kategori.html" class="min-h-12 px-3 flex items-center rounded-md hover:bg-paper">Kategori</a>
-          <a href="../index.html" class="min-h-12 px-3 flex items-center gap-2 rounded-md hover:bg-paper border-t border-line mt-1"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Lihat website</a>
-          <a href="login.html" class="min-h-12 px-3 flex items-center gap-2 rounded-md hover:bg-paper"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 16l-4-4 4-4M6 12h10"/></svg>Keluar</a>
+        <summary class="list-none cursor-pointer h-10 px-4 inline-flex items-center gap-2 rounded-full border border-line text-xs font-medium uppercase tracking-wider hover:bg-paper"><span class="ikon-buka"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span><span class="ikon-tutup"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span>Menu</summary>
+        <nav aria-label="Admin (seluler)" class="absolute left-0 right-0 top-full bg-white border-b border-line p-3 flex flex-col gap-1 text-sm shadow-[0_12px_24px_-12px_rgba(24,24,27,.25)]">
+          <a href="dashboard.html" class="min-h-11 px-4 flex items-center rounded-full hover:bg-paper">Dashboard</a>
+          <a href="produk.html" aria-current="page" class="min-h-11 px-4 flex items-center rounded-full bg-bata text-white font-medium">Produk</a>
+          <a href="kategori.html" class="min-h-11 px-4 flex items-center rounded-full hover:bg-paper">Kategori</a>
+          <a href="../index.html" class="min-h-11 px-4 flex items-center gap-2 rounded-full hover:bg-paper border-t border-line mt-1 pt-2"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Lihat Website</a>
+          <a href="login.html" class="min-h-11 px-4 flex items-center gap-2 rounded-full text-danger hover:bg-paper"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 16l-4-4 4-4M6 12h10"/></svg>Keluar</a>
         </nav>
       </details>
     </div>
   </header>
+
   <main id="isi" class="flex-1 min-w-0">
-    <form id="form-produk" action="produk.html" method="post" enctype="multipart/form-data" class="max-w-[1180px] px-4 sm:px-8 pt-8 flex flex-col gap-6">
-      <div class="flex flex-col gap-1">
-        <nav aria-label="Breadcrumb" class="text-sm text-muted"><a href="produk.html" class="hover:underline underline-offset-4">Produk</a> / <span class="text-ink">Edit produk</span></nav>
-        <h1 class="text-[30px] sm:text-[36px] font-medium leading-tight">Sneakers Kanvas Classic</h1>
+    <div class="hidden lg:flex items-center justify-between border-b border-line bg-white px-10 h-20">
+      <p class="text-xs font-medium tracking-[0.2em] text-muted uppercase">
+        ADMIN GUTAMA / PRODUK / EDIT PRODUK
+      </p>
+      <a href="produk.html" class="text-xs font-medium uppercase tracking-wider text-muted hover:text-ink transition-colors">
+        ← Kembali ke Daftar Produk
+      </a>
+    </div>
+
+    <form id="form-produk" action="produk.html" method="post" enctype="multipart/form-data" class="max-w-[1200px] mx-auto px-4 sm:px-7 lg:px-10 pt-8 flex flex-col gap-6">
+      <div class="bg-white border border-line rounded-2xl p-6 flex flex-col gap-1.5">
+        <nav aria-label="Breadcrumb" class="text-xs uppercase tracking-[0.18em] text-muted"><a href="produk.html" class="hover:text-ink underline-offset-4">Produk</a> / <span class="text-bata font-semibold">Edit produk</span></nav>
+        <h1 class="text-2xl sm:text-3xl font-medium tracking-tight mt-1">Sneakers Kanvas Classic</h1>
         <p class="text-sm text-muted">Semua kolom wajib diisi, kecuali yang bertanda opsional.</p>
       </div>
+
       <div class="grid xl:grid-cols-[1fr_320px] gap-5 items-start">
         <div class="flex flex-col gap-5 min-w-0">
-          <section aria-labelledby="h-info" class="bg-white border border-line rounded-lg p-5 sm:p-6 flex flex-col gap-4"><h2 id="h-info" class="text-xl font-medium">Informasi produk</h2><div class="flex flex-col gap-2"><label for="nama" class="text-[15px]">Nama produk</label><input id="nama" name="nama" required value="Sneakers Kanvas Classic" aria-describedby="nama-err" class="peer h-11 w-full rounded-md border border-field bg-white px-3 text-base focus:outline-none focus:border-ink focus:ring-1 focus:ring-ink [&:user-invalid]:border-danger"><span id="nama-err" class="hidden peer-[:user-invalid]:block text-sm text-danger">Isi nama produk agar pembeli bisa menemukannya.</span></div><div class="grid sm:grid-cols-2 gap-4"><div class="flex flex-col gap-2"><label for="sku" class="text-[15px]">SKU</label><input id="sku" name="sku" required value="SP-0003" class="h-11 w-full rounded-md border border-field bg-white px-3 text-base focus:outline-none focus:border-ink focus:ring-1 focus:ring-ink"></div><div class="flex flex-col gap-2"><label for="kat" class="text-[15px]">Kategori</label><select id="kat" name="kategori" required class="h-11 w-full rounded-md border border-field bg-white px-3 text-base focus:outline-none focus:border-ink focus:ring-1 focus:ring-ink"><option value="hijab">Hijab</option><option value="aksesoris">Aksesoris</option><option value="kaus-kaki">Kaus kaki</option><option value="tali-sepatu">Tali sepatu</option><option value="sepatu" selected>Sepatu</option></select></div></div><div class="flex flex-col gap-2"><label for="desk" class="text-[15px]">Deskripsi</label><textarea id="desk" name="deskripsi" required rows="3" class="w-full rounded-md border border-field p-3 text-base leading-relaxed focus:outline-none focus:border-ink focus:ring-1 focus:ring-ink">Sneakers kanvas low-top yang gampang dipadukan dengan apa saja.</textarea></div></section>
-          <section aria-labelledby="h-harga" class="bg-white border border-line rounded-lg p-5 sm:p-6 flex flex-col gap-4"><h2 id="h-harga" class="text-xl font-medium">Harga dan stok</h2><div class="grid sm:grid-cols-3 gap-4"><div class="flex flex-col gap-2"><label for="harga" class="text-[15px]">Harga</label><div class="flex items-center h-11 rounded-md border border-field bg-white focus-within:border-ink focus-within:ring-1 focus-within:ring-ink"><span class="pl-3 text-muted">Rp</span><input id="harga" name="harga" required inputmode="numeric" value="189.000" placeholder="" class="flex-1 min-w-0 h-full bg-transparent px-2 text-base focus:outline-none"></div></div><div class="flex flex-col gap-2"><label for="coret" class="text-[15px]">Harga coret (opsional)</label><div class="flex items-center h-11 rounded-md border border-field bg-white focus-within:border-ink focus-within:ring-1 focus-within:ring-ink"><span class="pl-3 text-muted">Rp</span><input id="coret" name="harga_coret" inputmode="numeric" value="" placeholder="kosongkan jika tidak promo" class="flex-1 min-w-0 h-full bg-transparent px-2 text-base focus:outline-none"></div></div><div class="flex flex-col gap-2"><label for="stok" class="text-[15px]">Stok</label><input id="stok" name="stok" required type="number" min="0" value="14" class="h-11 w-full rounded-md border border-field bg-white px-3 text-base focus:outline-none focus:border-ink focus:ring-1 focus:ring-ink"><span class="text-sm text-muted">Stok 0 otomatis disembunyikan dari website.</span></div></div></section>
-          <section aria-labelledby="h-foto" class="bg-white border border-line rounded-lg p-5 sm:p-6 flex flex-col gap-4"><h2 id="h-foto" class="text-xl font-medium">Foto produk</h2><div class="flex flex-wrap gap-3"><figure class="flex flex-col gap-1"><span class="relative block w-24 h-24 shrink-0 bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/267326/pexels-photo-267326.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=120" alt="" width="44" height="44" class="absolute inset-0 w-full h-full object-cover" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span><figcaption class="text-sm text-muted">Foto utama</figcaption></figure><figure class="flex flex-col gap-1"><span class="relative block w-24 h-24 shrink-0 bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/5310739/pexels-photo-5310739.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=120" alt="" width="44" height="44" class="absolute inset-0 w-full h-full object-cover" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span><figcaption class="text-sm text-muted">Foto 2</figcaption></figure><figure class="flex flex-col gap-1"><span class="relative block w-24 h-24 shrink-0 bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/8813317/pexels-photo-8813317.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=120" alt="" width="44" height="44" class="absolute inset-0 w-full h-full object-cover" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span><figcaption class="text-sm text-muted">Foto 3</figcaption></figure></div><div class="flex flex-col gap-2"><label for="foto" class="text-[15px]">Tambah foto</label><input id="foto" type="file" name="foto[]" accept="image/jpeg,image/png" multiple class="text-[15px] file:mr-3 file:h-11 file:px-4 file:rounded-md file:border file:border-field file:bg-white file:text-[15px] hover:file:bg-paper"><span class="text-sm text-muted">JPG atau PNG, maksimal 2 MB per foto.</span></div></section>
-          <section aria-labelledby="h-varian" class="bg-white border border-line rounded-lg p-5 sm:p-6 flex flex-col gap-4"><h2 id="h-varian" class="text-xl font-medium">Varian</h2><div class="flex flex-col gap-2"><p class="text-[15px]">Warna</p><ul id="daftar-warna" class="flex flex-wrap gap-2"><li class="h-11 pl-3 inline-flex items-center gap-2 rounded-md border border-field"><input type="hidden" name="warna[]" value="Putih"><span data-nama-warna>Putih</span><button type="button" data-hapus-item aria-label="Hapus warna Putih" class="w-11 h-11 shrink-0 rounded-md flex items-center justify-center text-muted hover:bg-paper hover:text-ink"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></li><li class="h-11 pl-3 inline-flex items-center gap-2 rounded-md border border-field"><input type="hidden" name="warna[]" value="Hitam"><span data-nama-warna>Hitam</span><button type="button" data-hapus-item aria-label="Hapus warna Hitam" class="w-11 h-11 shrink-0 rounded-md flex items-center justify-center text-muted hover:bg-paper hover:text-ink"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></li><li class="h-11 pl-3 inline-flex items-center gap-2 rounded-md border border-field"><input type="hidden" name="warna[]" value="Krem"><span data-nama-warna>Krem</span><button type="button" data-hapus-item aria-label="Hapus warna Krem" class="w-11 h-11 shrink-0 rounded-md flex items-center justify-center text-muted hover:bg-paper hover:text-ink"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></li></ul><label for="warna-baru" class="text-sm text-muted pt-2">Warna baru</label><div class="flex gap-2 max-w-[420px]"><input id="warna-baru" placeholder="contoh: Navy" aria-describedby="err-warna" class="h-11 w-full rounded-md border border-field bg-white px-3 text-base focus:outline-none focus:border-ink focus:ring-1 focus:ring-ink"><button type="button" id="tambah-warna" class="h-11 px-4 inline-flex items-center gap-2 rounded-md text-[15px] font-medium transition-colors border border-field bg-white hover:bg-paper active:bg-line shrink-0">Tambah</button></div><p id="err-warna" hidden class="text-sm text-danger">Tulis nama warnanya dulu.</p></div><fieldset class="flex flex-col gap-2 pt-2"><legend class="text-[15px] mb-2">Ukuran tersedia</legend><div class="flex flex-wrap gap-2"><label><input type="checkbox" name="ukuran[]" value="37" checked class="peer sr-only"><span class="h-11 w-12 flex items-center justify-center rounded-md border border-field hover:bg-paper peer-checked:bg-ink peer-checked:text-white peer-checked:border-ink peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-ink">37</span></label><label><input type="checkbox" name="ukuran[]" value="38" checked class="peer sr-only"><span class="h-11 w-12 flex items-center justify-center rounded-md border border-field hover:bg-paper peer-checked:bg-ink peer-checked:text-white peer-checked:border-ink peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-ink">38</span></label><label><input type="checkbox" name="ukuran[]" value="39" checked class="peer sr-only"><span class="h-11 w-12 flex items-center justify-center rounded-md border border-field hover:bg-paper peer-checked:bg-ink peer-checked:text-white peer-checked:border-ink peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-ink">39</span></label><label><input type="checkbox" name="ukuran[]" value="40" checked class="peer sr-only"><span class="h-11 w-12 flex items-center justify-center rounded-md border border-field hover:bg-paper peer-checked:bg-ink peer-checked:text-white peer-checked:border-ink peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-ink">40</span></label><label><input type="checkbox" name="ukuran[]" value="41" checked class="peer sr-only"><span class="h-11 w-12 flex items-center justify-center rounded-md border border-field hover:bg-paper peer-checked:bg-ink peer-checked:text-white peer-checked:border-ink peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-ink">41</span></label><label><input type="checkbox" name="ukuran[]" value="42" checked class="peer sr-only"><span class="h-11 w-12 flex items-center justify-center rounded-md border border-field hover:bg-paper peer-checked:bg-ink peer-checked:text-white peer-checked:border-ink peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-ink">42</span></label><label><input type="checkbox" name="ukuran[]" value="43" checked class="peer sr-only"><span class="h-11 w-12 flex items-center justify-center rounded-md border border-field hover:bg-paper peer-checked:bg-ink peer-checked:text-white peer-checked:border-ink peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-ink">43</span></label><label><input type="checkbox" name="ukuran[]" value="44" class="peer sr-only"><span class="h-11 w-12 flex items-center justify-center rounded-md border border-field hover:bg-paper peer-checked:bg-ink peer-checked:text-white peer-checked:border-ink peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-ink">44</span></label></div><span class="text-sm text-muted">Ukuran yang tidak dicentang tampil sebagai habis di website.</span></fieldset></section>
-          <section aria-labelledby="h-spek" class="bg-white border border-line rounded-lg p-5 sm:p-6 flex flex-col gap-4"><h2 id="h-spek" class="text-xl font-medium">Spesifikasi (opsional)</h2><div class="flex gap-2 text-sm text-muted" aria-hidden="true"><span id="spek-k" class="flex-[1_1_140px]">Nama</span><span id="spek-v" class="flex-[2_1_200px]">Nilai</span><span class="w-11 shrink-0"></span></div><div id="daftar-spek" class="flex flex-col gap-2"><div class="flex gap-2 items-center"><input name="spek_nama[]" aria-labelledby="spek-k" value="Bahan atas" class="h-11 w-full rounded-md border border-field bg-white px-3 text-base focus:outline-none focus:border-ink focus:ring-1 focus:ring-ink flex-[1_1_140px] w-auto min-w-0"><input name="spek_nilai[]" aria-labelledby="spek-v" value="Kanvas katun" class="h-11 w-full rounded-md border border-field bg-white px-3 text-base focus:outline-none focus:border-ink focus:ring-1 focus:ring-ink flex-[2_1_200px] w-auto min-w-0"><button type="button" data-hapus-item aria-label="Hapus baris Bahan atas" class="w-11 h-11 shrink-0 rounded-md flex items-center justify-center text-muted hover:bg-paper hover:text-ink"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="flex gap-2 items-center"><input name="spek_nama[]" aria-labelledby="spek-k" value="Sol" class="h-11 w-full rounded-md border border-field bg-white px-3 text-base focus:outline-none focus:border-ink focus:ring-1 focus:ring-ink flex-[1_1_140px] w-auto min-w-0"><input name="spek_nilai[]" aria-labelledby="spek-v" value="Karet" class="h-11 w-full rounded-md border border-field bg-white px-3 text-base focus:outline-none focus:border-ink focus:ring-1 focus:ring-ink flex-[2_1_200px] w-auto min-w-0"><button type="button" data-hapus-item aria-label="Hapus baris Sol" class="w-11 h-11 shrink-0 rounded-md flex items-center justify-center text-muted hover:bg-paper hover:text-ink"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="flex gap-2 items-center"><input name="spek_nama[]" aria-labelledby="spek-k" value="Insole" class="h-11 w-full rounded-md border border-field bg-white px-3 text-base focus:outline-none focus:border-ink focus:ring-1 focus:ring-ink flex-[1_1_140px] w-auto min-w-0"><input name="spek_nilai[]" aria-labelledby="spek-v" value="Busa, bisa dilepas" class="h-11 w-full rounded-md border border-field bg-white px-3 text-base focus:outline-none focus:border-ink focus:ring-1 focus:ring-ink flex-[2_1_200px] w-auto min-w-0"><button type="button" data-hapus-item aria-label="Hapus baris Insole" class="w-11 h-11 shrink-0 rounded-md flex items-center justify-center text-muted hover:bg-paper hover:text-ink"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div><button type="button" id="tambah-spek" class="h-11 px-4 inline-flex items-center gap-2 rounded-md text-[15px] font-medium transition-colors border border-field bg-white hover:bg-paper active:bg-line self-start"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Tambah baris</button></section>
-        </div>
-        <div class="flex flex-col gap-5 xl:sticky xl:top-8">
-          <section aria-labelledby="h-tampil" class="bg-white border border-line rounded-lg p-5 sm:p-6 flex flex-col gap-4"><h2 id="h-tampil" class="text-xl font-medium">Tampilan di website</h2><label class="flex items-center justify-between gap-4 min-h-11"><span class="flex flex-col"><span>Tampilkan di website</span><span class="text-sm text-muted">Matikan untuk menyembunyikan dari pembeli</span></span><input type="checkbox" role="switch" name="tampil" checked class="peer sr-only"><span aria-hidden="true" class="relative shrink-0 w-12 h-7 rounded-full bg-field peer-checked:bg-ok peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-ink after:absolute after:top-1 after:left-1 after:w-5 after:h-5 after:rounded-full after:bg-white after:transition-all peer-checked:after:left-6"></span></label><label class="flex items-center gap-3 min-h-11 border-t border-line pt-2"><input type="checkbox" name="label_baru" class="w-5 h-5 accent-ink">Beri label “Baru”</label></section>
-          <section aria-labelledby="h-pv" class="bg-white border border-line rounded-lg p-5 sm:p-6 flex flex-col gap-3">
-            <h2 id="h-pv" class="text-xl font-medium">Pratinjau di katalog</h2>
-            <div class="max-w-[220px]"><span class="relative block aspect-[4/5] bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/267326/pexels-photo-267326.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" alt="" width="600" height="750" class="absolute inset-0 w-full h-full object-cover" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
-              <p id="pv-nama" class="pt-3 text-[15px]">Sneakers Kanvas Classic</p><p id="pv-harga" class="text-[15px] font-medium">Rp189.000</p><p class="text-sm text-muted">3 warna</p></div>
+          <section aria-labelledby="h-info" class="bg-white border border-line rounded-2xl p-5 sm:p-6 flex flex-col gap-4">
+            <h2 id="h-info" class="text-lg font-medium">Informasi produk</h2>
+            <div class="flex flex-col gap-2">
+              <label for="nama" class="text-sm font-medium">Nama produk</label>
+              <input id="nama" name="nama" required value="Sneakers Kanvas Classic" aria-describedby="nama-err" class="peer h-11 w-full rounded-xl border border-field bg-white px-3.5 text-sm focus:outline-none focus:border-bata [&:user-invalid]:border-danger">
+              <span id="nama-err" class="hidden peer-[:user-invalid]:block text-xs text-danger">Isi nama produk agar pembeli bisa menemukannya.</span>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="flex flex-col gap-2">
+                <label for="sku" class="text-sm font-medium">SKU</label>
+                <input id="sku" name="sku" required value="SP-0003" class="h-11 w-full rounded-xl border border-field bg-white px-3.5 text-sm focus:outline-none focus:border-bata">
+              </div>
+              <div class="flex flex-col gap-2">
+                <label for="kat" class="text-sm font-medium">Kategori</label>
+                <select id="kat" name="kategori" required class="h-11 w-full rounded-xl border border-field bg-white px-3.5 text-sm focus:outline-none focus:border-bata">
+                  <option value="hijab">Hijab</option>
+                  <option value="aksesoris">Aksesoris</option>
+                  <option value="kaus-kaki">Kaus kaki</option>
+                  <option value="tali-sepatu">Tali sepatu</option>
+                  <option value="sepatu" selected>Sepatu</option>
+                </select>
+              </div>
+            </div>
+            <div class="flex flex-col gap-2">
+              <label for="desk" class="text-sm font-medium">Deskripsi</label>
+              <textarea id="desk" name="deskripsi" required rows="3" class="w-full rounded-xl border border-field p-3.5 text-sm leading-relaxed focus:outline-none focus:border-bata">Sneakers kanvas low-top yang gampang dipadukan dengan apa saja.</textarea>
+            </div>
           </section>
-          <section aria-labelledby="h-hapus" class="bg-white border border-line rounded-lg p-5 sm:p-6 flex flex-col items-start gap-2">
-            <h2 id="h-hapus" class="text-xl font-medium">Hapus produk</h2>
-            <p class="text-[15px] text-body mb-2">Produk hilang dari katalog dan tidak bisa dikembalikan.</p>
-            <a href="#hapus-produk" class="h-11 px-4 inline-flex items-center gap-2 rounded-md text-[15px] font-medium transition-colors border border-danger text-danger hover:bg-danger-soft"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>Hapus produk ini</a>
+
+          <section aria-labelledby="h-harga" class="bg-white border border-line rounded-2xl p-5 sm:p-6 flex flex-col gap-4">
+            <h2 id="h-harga" class="text-lg font-medium">Harga dan stok</h2>
+            <div class="grid sm:grid-cols-3 gap-4">
+              <div class="flex flex-col gap-2">
+                <label for="harga" class="text-sm font-medium">Harga</label>
+                <div class="flex items-center h-11 rounded-xl border border-field bg-white focus-within:border-bata">
+                  <span class="pl-3.5 text-sm text-muted">Rp</span>
+                  <input id="harga" name="harga" required inputmode="numeric" value="189.000" placeholder="" class="flex-1 min-w-0 h-full bg-transparent px-2 text-sm focus:outline-none">
+                </div>
+              </div>
+              <div class="flex flex-col gap-2">
+                <label for="coret" class="text-sm font-medium">Harga coret (opsional)</label>
+                <div class="flex items-center h-11 rounded-xl border border-field bg-white focus-within:border-bata">
+                  <span class="pl-3.5 text-sm text-muted">Rp</span>
+                  <input id="coret" name="harga_coret" inputmode="numeric" value="" placeholder="Kosongkan jika tidak promo" class="flex-1 min-w-0 h-full bg-transparent px-2 text-sm placeholder:text-muted focus:outline-none">
+                </div>
+              </div>
+              <div class="flex flex-col gap-2">
+                <label for="stok" class="text-sm font-medium">Stok</label>
+                <input id="stok" name="stok" required type="number" min="0" value="14" class="h-11 w-full rounded-xl border border-field bg-white px-3.5 text-sm focus:outline-none focus:border-bata">
+                <span class="text-xs text-muted">Stok 0 otomatis disembunyikan dari website.</span>
+              </div>
+            </div>
           </section>
-        </div>
-      </div>
-      <div class="sticky bottom-0 -mx-4 sm:-mx-8 px-4 sm:px-8 py-3 bg-white border-t border-line flex flex-wrap gap-2 justify-end">
-        <a href="produk.html" class="h-11 px-4 inline-flex items-center gap-2 rounded-md text-[15px] font-medium transition-colors border border-field bg-white hover:bg-paper active:bg-line">Batal</a>
-        <button type="submit" class="h-11 px-4 inline-flex items-center gap-2 rounded-md text-[15px] font-medium transition-colors bg-ink text-white hover:bg-bata active:bg-bata-dark">Simpan perubahan</button>
-      </div>
-    </form>
-    <template id="tpl-warna"><li class="h-11 pl-3 inline-flex items-center gap-2 rounded-md border border-field"><input type="hidden" name="warna[]"><span data-nama-warna></span><button type="button" data-hapus-item aria-label="Hapus warna" class="w-11 h-11 shrink-0 rounded-md flex items-center justify-center text-muted hover:bg-paper hover:text-ink"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></li></template>
-    <template id="tpl-spek"><div class="flex gap-2 items-center"><input name="spek_nama[]" aria-labelledby="spek-k" value="" class="h-11 w-full rounded-md border border-field bg-white px-3 text-base focus:outline-none focus:border-ink focus:ring-1 focus:ring-ink flex-[1_1_140px] w-auto min-w-0"><input name="spek_nilai[]" aria-labelledby="spek-v" value="" class="h-11 w-full rounded-md border border-field bg-white px-3 text-base focus:outline-none focus:border-ink focus:ring-1 focus:ring-ink flex-[2_1_200px] w-auto min-w-0"><button type="button" data-hapus-item aria-label="Hapus baris" class="w-11 h-11 shrink-0 rounded-md flex items-center justify-center text-muted hover:bg-paper hover:text-ink"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></template>
-  </main>
-</div>
-<div id="hapus-produk" class="dialog hidden target:flex fixed inset-0 z-50 bg-ink/50 items-start justify-center pt-32 px-4">
-  <div role="alertdialog" aria-modal="true" aria-labelledby="hapus-produk-judul" aria-describedby="hapus-produk-info" class="w-full max-w-[440px] bg-white rounded-lg p-6 flex flex-col gap-4">
-    <h2 id="hapus-produk-judul" class="text-xl font-medium">Hapus “<span data-judul>Sneakers Kanvas Classic</span>”?</h2>
-    <p id="hapus-produk-info" data-info class="text-[15px] leading-relaxed text-body">Produk ini akan hilang dari katalog. Tindakan ini tidak bisa dibatalkan.</p>
-    <form action="produk.html" method="post" class="flex flex-wrap gap-2 justify-end mt-2">
-      <a href="#" data-tutup class="h-11 px-4 inline-flex items-center gap-2 rounded-md text-[15px] font-medium transition-colors border border-field bg-white hover:bg-paper active:bg-line">Batal</a>
-      <button type="submit" class="h-11 px-4 inline-flex items-center gap-2 rounded-md text-[15px] font-medium transition-colors bg-danger text-white hover:bg-[#8F1E18]">Hapus produk</button>
-    </form>
-  </div>
-</div>
-</body>
-</html>
+
+          <section aria-labelledby="h-foto" class="bg-white border border-line rounded-2xl p-5 sm:p-6 flex flex-col gap-4">
+            <h2 id="h-foto" class="text-lg font-medium">Foto produk</h2>
+            <div class="flex flex-wrap gap-3">
+              <figure class="flex flex-col gap-1.5">
+                <span class="relative block w-24 h-24 shrink-0 rounded-xl border border-line bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/267326/pexels-photo-267326.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=120" alt="" width="96" height="96" class="absolute inset-0 w-full h-full object-cover" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+                <figcaption class="text-xs text-muted">Foto utama</figcaption>
+              </figure>
+              <figure class="flex flex-col gap-1.5">
+                <span class="relative block w-24 h-24 shrink-0 rounded-xl border border-line bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/5310739/pexels-photo-5310739.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=120" alt="" width="96" height="96" class="absolute inset-0 w-full h-full object-cover" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+                <figcaption class="text-xs text-muted">Foto 2</figcaption>
+              </figure>
+              <figure class="flex flex-col gap-1.5">
+                <span class="relative block w-24 h-24 shrink-0 rounded-xl border border-line bg-paper overflow-hidden"><img src="https://images.pexels.com/photos/8813317/pexels-photo-8813317.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=120" alt="" width="96" height="96" class="absolute inset-0 w-full h-full object-cover" loading="lazy" onerror="this.hidden=true;this.parentElement.dataset.gagal='Foto belum bisa dimuat'"></span>
+                <figcaption class="text-xs text-muted">Foto 3</figcaption>
+              </figure>
+            </div>
+            <div class="flex flex-col gap-2">
+              <label for="foto" class="text-sm font-medium">Tambah foto</label>
+              <input id="foto" type="file" name="foto[]" accept="image/jpeg,image/png" multiple class="text-sm file:mr-3 file:h-10 file:px-4 file:rounded-full file:border file:border-field file:bg-white file:text-xs file:font-medium hover:file:bg-paper">
+              <span class="text-xs text-muted">JPG atau PNG, maksimal 2 MB per foto.</span>
+            </div>
+          </section>
+
+          <section aria-labelledby="h-varian" class="bg-white border border-line rounded-2xl p-5 sm:p-6 flex flex-col gap-4">
+            <h2 id="h-varian" class="text-lg font-medium">Varian</h2>
+            <div class="flex flex-col gap-2">
+              <p class="text-sm font-medium">Warna</p>
+              <ul id="daftar-warna" class="flex flex-wrap gap-2">
+                <li class="h-10 pl-3.5 pr-1 inline-flex items-center gap-1.5 rounded-full border border-field bg-paper/50 text-sm"><input type="hidden" name="warna[]" value="Putih"><span data-nama-warna>Putih</span><button type="button" data-hapus-item aria-label="Hapus warna Putih" class="w-8 h-8 shrink-0 rounded-full flex items-center justify-center text-muted hover:bg-white hover:text-ink"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></li>
+                <li class="h-10 pl-3.5 pr-1 inline-flex items-center gap-1.5 rounded-full border border-field bg-paper/50 text-sm"><input type="hidden" name="warna[]" value="Hitam"><span data-nama-warna>Hitam</span><button type="button" data-hapus-item aria-label="Hapus warna Hitam" class="w-8 h-8 shrink-0 rounded-full flex items-center justify-center text-muted hover:bg-white hover:text-ink"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></li>
+                <li class="h-10 pl-3.5 pr-1 inline-flex items-center gap-1.5 rounded-full border border-field bg-paper/50 text-sm"><input type="hidden" name="warna[]" value="Krem"><span data-nama-warna>Krem</span><button type="button" data-hapus-item aria-label="Hapus warna Krem" class="w-8 h-8 shrink-0 rounded-full flex items-center justify-center text-muted hover:bg-white hover:text-ink"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></li>
+              </ul>
+              <label for="warna-baru" class="text-xs uppercase tracking-wider text-muted pt-2">Warna baru</label>
+              <div class="flex gap-2 max-w-[420px]">
+                <input id="warna-baru" placeholder="Contoh: Navy" aria-describedby="err-warna" class="h-11 w-full rounded-full border border-field bg-white px-4 text-sm focus:outline-none focus:border-bata">
+                <button type="button" id="tambah-warna" class="h-11 px-5 inline-flex items-center gap-2 rounded-full text-sm font-medium transition-colors border border-field bg-white hover:bg-paper shrink-0">Tambah</button>
+              </div>
+              <p id="err-warna" hidden class="text-xs text-danger">Tulis nama warnanya dulu.</p>
+            </div>
+
+            <fieldset class="flex flex-col gap-2 pt-2">
+              <legend class="text-sm font-medium mb-2">Ukuran tersedia</legend>
+              <div class="flex flex-wrap gap-2">
+                <label><input type="checkbox" name="ukuran[]" value="37" checked class="peer sr-only"><span class="h-10 w-12 flex items-center justify-center rounded-xl border border-field text-sm hover:bg-paper peer-checked:bg-bata peer-checked:text-white peer-checked:border-bata transition-colors">37</span></label>
+                <label><input type="checkbox" name="ukuran[]" value="38" checked class="peer sr-only"><span class="h-10 w-12 flex items-center justify-center rounded-xl border border-field text-sm hover:bg-paper peer-checked:bg-bata peer-checked:text-white peer-checked:border-bata transition-colors">38</span></label>
+                <label><input type="checkbox" name="ukuran[]" value="39" checked class="peer sr-only"><span class="h-10 w-12 flex items-center justify-center rounded-xl border border-field text-sm hover:bg-paper peer-checked:bg-bata peer-checked:text-white peer-checked:border-bata transition-colors">39</span></label>
+                <label><input type="checkbox" name="ukuran[]" value="40" checked class="peer sr-only"><span class="h-10 w-12 flex items-center justify-center rounded-xl border border-field text-sm hover:bg-paper peer-checked:bg-bata peer-checked:text-white peer-checked:border-bata transition-colors">40</span></label>
+                <label><input type="checkbox" name="ukuran[]" value="41" checked class="peer sr-only"><span class="h-10 w-12 flex items-center justify-center rounded-xl border border-field text-sm hover:bg-paper peer-checked:bg-bata peer-checked:text-white peer-checked:border-bata transition-colors">41</span></label>
+                <label><input type="checkbox" name="ukuran[]" value="42" checked class="peer sr-only"><span class="h-10 w-12 flex items-center justify-center rounded-xl border border-field text-sm hover:bg-paper peer-checked:bg-bata peer-checked:text-white peer-checked:border-bata transition-colors">42</span></label>
+                <label><input type="checkbox" name="ukuran[]" value="43" checked class="peer sr-only"><span class="h-10 w-12 flex items-center justify-center rounded-xl border border-field text-
